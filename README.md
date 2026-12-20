@@ -1,25 +1,23 @@
-# 3013-Algorithms
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./images/cmps-3013-header-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./images/cmps-3013-header.png">
+  <img src="./images/cmps-3013-header.png" width="100%" alt="Midwestern State University — CMPS 3013 Advanced Structures and Algorithms in C++">
+</picture>
 
-|                                                                         |     |                                                                         |
-| ----------------------------------------------------------------------- | --- | ----------------------------------------------------------------------- |
-| <img src="https://images2.imgbox.com/cf/72/1rVot2oi_o.png" width="200"> |     | <img src="https://images2.imgbox.com/46/07/hq4ABrFS_o.png" width="200"> |
+# 3013-Algorithms
 
 ### Roster
 
 ### General Course Info
-
-- **Section 201:**
-- **Days:** MW
-- **Time:** 1400 - 1520
-- **Location:** Dillard 306
-- [**Semester:**](https://msutexas.edu/registrar/calendars.php) Tuesday January 21<sup>st</sup> - Friday May 9<sup>th</sup>
-- [**Holidays:**](https://msutexas.edu/registrar/calendars.php)
-  - **Spring Break** Mon Mar 10<sup>th</sup> - Fri Mar 14<sup>th</sup>
-  - **Easter** Thu Apr 17<sup>th</sup> - Fri Apr 18<sup>th</sup>
-- [**Last Day for “W”:**](https://msutexas.edu/registrar/calendars.php) Wed Apr 30<sup>th</sup>
-- [**Last Day of Class:**](https://msutexas.edu/registrar/calendars.php) Fri May 9<sup>th</sup>
-- [**Final Exam:**](https://msutexas.edu/registrar/schedule/finalexamschedule.php)
-  - Wed May 14<sup>th</sup> from 1745 - 1945
+- __Days:__ MW 3:30 p.m. - 4:50 p.m. 
+- [__Location:__](https://msutexas.edu/about/_assets/files/maps/campus-map-legend.pdf) BO 313
+- [__Semester:__](https://msutexas.edu/registrar/schedule/spring/index.php) Tuesday January 19<sup>th</sup> - Friday May 7<sup>th</sup>, 2027
+- [__Holidays:__](https://msutexas.edu/registrar/calendars) 
+  - __Spring Break__ Monday March 15<sup>th</sup> - Friday March 19<sup>th</sup>
+  - __Good Friday__ Friday March 26<sup>th</sup>
+- [__Last Day for “W”:__](https://msutexas.edu/registrar/calendars) Wednesday March 3<sup>rd</sup>
+- [__Last Day of Class:__](https://msutexas.edu/registrar/calendars) Friday May 7<sup>th</sup>
+- [__Final Exam:__](https://msutexas.edu/registrar/schedule/finalexamschedule.php) Monday May 10<sup>th</sup> 3:30 p.m. - 4:50 p.m.
 
 ## Office Hours
 
@@ -129,13 +127,13 @@ So ultimately based on class input and questions that come up in discussion, I m
 
 ## Grading
 
-| Categories                        | Weight |     | Letter Grade | Grade Range |
-| :-------------------------------- | :----: | :-: | :----------: | :---------- |
-| Exams (3)<sup>**1**</sup>         | ⇦ 40%  |     |     A ⇨      | 90-100      |
-| Miscellaneous (3)<sup>**2**</sup> | ⇦ 25%  |     |     B ⇨      | 80-89       |
-| Final<sup>**3**</sup>             | ⇦ 20%  |     |     C ⇨      | 70-79       |
-| Github Portfolio                  | ⇦ 10%  |     |     D ⇨      | 60-69       |
-| Participation<sup>**4**</sup>     | ⇦ 05%  |     |     F ⇨      | below 60    |
+| Categories                        | Weight |       | Letter Grade | Grade Range |
+| :-------------------------------- | :----: | :---: | :----------: | :---------- |
+| Exams (3)<sup>**1**</sup>         | ⇦ 40%  |       |     A ⇨      | 90-100      |
+| Miscellaneous (3)<sup>**2**</sup> | ⇦ 25%  |       |     B ⇨      | 80-89       |
+| Final<sup>**3**</sup>             | ⇦ 20%  |       |     C ⇨      | 70-79       |
+| Github Portfolio                  | ⇦ 10%  |       |     D ⇨      | 60-69       |
+| Participation<sup>**4**</sup>     | ⇦ 05%  |       |     F ⇨      | below 60    |
 
 > **Note<sup>1</sup>** - Missed exams cannot be made up. I have other ways of adjusting the grading scale if an exam is missed.
 >
