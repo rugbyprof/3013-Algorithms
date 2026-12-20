@@ -4,12 +4,25 @@
   <img src="./images/cmps-3013-header.png" width="100%" alt="Midwestern State University — CMPS 3013 Advanced Structures and Algorithms in C++">
 </picture>
 
+<!-- 
 ![Alt text](./images/cmps-3013-header-dark.png#gh-light-mode-only)
-![Alt text](./images/cmps-3013-header.png#gh-dark-mode-only)
+![Alt text](./images/cmps-3013-header.png#gh-dark-mode-only) -->
 
-# 3013-Algorithms
+## Contact Information
 
-### Roster
+- **Instructor:** Dr. Terry Griffin
+- **Office:** Bolin Hall 124-F
+- **Office Phone:** (940) 397-4439
+- **Email:** terry.griffin@msutexas.edu
+
+## Office Hours
+
+<p align="center">
+<a href="./images/Griffin_Office_Spring_2027.svg" target="_blank"><img src="./images/Griffin_Office_Spring_2027.svg" alt="image host" width="600"/></a>
+</p>
+
+
+# Course Overview
 
 ### General Course Info
 - __Days:__ MW 3:30 p.m. - 4:50 p.m. 
