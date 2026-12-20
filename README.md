@@ -4,6 +4,9 @@
   <img src="./images/cmps-3013-header.png" width="100%" alt="Midwestern State University — CMPS 3013 Advanced Structures and Algorithms in C++">
 </picture>
 
+![Alt text](./images/cmps-3013-header-dark.png#gh-light-mode-only)
+![Alt text](./images/cmps-3013-header.png#gh-dark-mode-only)
+
 # 3013-Algorithms
 
 ### Roster
