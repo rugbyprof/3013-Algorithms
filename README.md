@@ -116,64 +116,84 @@ So based on class input and questions that come up in discussion, I may jump aro
 
 **Algorithm Categories:** Backtracking · Brute Force · Dynamic Programming · Greedy Algorithms · Recursion
 
+#### Linear Structures, Complexity, Sorting (Exam 1)
+
 - [ ] Array Based vs List Based Structures
 - [ ] [Array Based Implementations](https://opendatastructures.org/ods-cpp/2_Array_Based_Lists.html)
+  - [ ] Resizing and Amortized Cost
 - [ ] Complexity
-  - [ ] Introduction
+  - [ ] Introduction (Big-O, Ω, Θ)
+  - [ ] Brute Force as a Baseline
   - [ ] Will be discussed with each data structure
 - [ ] Linked List Types
   - [ ] [Singly Linked List](https://opendatastructures.org/ods-cpp/3_1_Singly_Linked_List.html)
   - [ ] [Doubly Linked List](https://opendatastructures.org/ods-cpp/3_2_Doubly_Linked_List.html)
   - [ ] [Circular List](https://www.geeksforgeeks.org/circular-linked-list/)
 - [ ] Stack, Queue, Priority Queue, Deque
+- [ ] Recursion
 - [ ] Array Based Binary Search
-- [ ] Binary Trees
-  - [ ] Components
-  - [ ] Array Based
-- [ ] Binary Heap (Array Based)
-- [ ] Fibonacci Heap (**Possibly**)
-- [ ] Binary Tree Implementation (List Based)
-- [ ] Trie
-- [ ] Balanced Trees
-  - [ ] AVL
-  - [ ] Red Black (**Possibly**)
-- [ ] [Hash Tables](https://opendatastructures.org/ods-cpp/5_Hash_Tables.html)
-- [ ] Graphs
-  - [ ] Array Based and List Based Implementations
-  - [ ] [Basic Graph Algorithms](http://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf)
-  - [ ] [DFS (Depth-First Search)](http://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf)
-  - [ ] [BFS (Breadth-First Search)](https://opendatastructures.org/ods-cpp/12_3_Graph_Traversal.html)
-  - [ ] [Minimum Spanning Trees](http://jeffe.cs.illinois.edu/teaching/algorithms/book/07-mst.pdf)
-    - [ ] Prim's Algorithm (Minimum Spanning Tree)
-    - [ ] Kruskal's Algorithm (Minimum Spanning Tree)
-  - [ ] [Shortest Path](http://jeffe.cs.illinois.edu/teaching/algorithms/book/08-sssp.pdf)
-    - [ ] Dijkstra's Algorithm (One Way Shortest Path)
-    - [ ] A-Star Algorithm (**Possibly**)
 - [ ] Sorting
   - [ ] O(n^2)
     - [ ] Bubble Sort
     - [ ] Selection Sort
     - [ ] Insertion Sort
-  - [ ] O(n lg n)
+  - [ ] O(n lg n) (Divide and Conquer)
     - [ ] Merge Sort
     - [ ] Quick Sort
   - [ ] Other
     - [ ] Counting Sort
     - [ ] Radix Sort
 
+#### Trees (Exam 2)
+
+- [ ] Binary Trees
+  - [ ] Components and Traversals
+  - [ ] Array Based
+- [ ] Binary Heap (Array Based)
+  - [ ] Heap Sort
+- [ ] Fibonacci Heap (**Possibly**)
+- [ ] Binary Search Tree Implementation (List Based)
+- [ ] Balanced Trees
+  - [ ] AVL
+  - [ ] Red Black (**Possibly**)
+- [ ] Trie
+
+#### Hashing and Graphs (Exam 3)
+
+- [ ] [Hash Tables](https://opendatastructures.org/ods-cpp/5_Hash_Tables.html)
+- [ ] Graphs
+  - [ ] Array Based and List Based Implementations
+  - [ ] [Basic Graph Algorithms](http://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf)
+  - [ ] [DFS (Depth-First Search)](http://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf)
+  - [ ] [BFS (Breadth-First Search)](https://opendatastructures.org/ods-cpp/12_3_Graph_Traversal.html)
+  - [ ] Topological Sort
+  - [ ] [Minimum Spanning Trees](http://jeffe.cs.illinois.edu/teaching/algorithms/book/07-mst.pdf) (Greedy)
+    - [ ] Union-Find (Disjoint Sets)
+    - [ ] Kruskal's Algorithm (Minimum Spanning Tree)
+    - [ ] Prim's Algorithm (Minimum Spanning Tree)
+
+#### Shortest Paths and Algorithm Strategies (Final Exam)
+
+- [ ] [Shortest Path](http://jeffe.cs.illinois.edu/teaching/algorithms/book/08-sssp.pdf)
+  - [ ] Dijkstra's Algorithm (One Way Shortest Path)
+  - [ ] A-Star Algorithm (**Possibly**)
+- [ ] Dynamic Programming
+- [ ] Backtracking
+
 ## Course Calendar
 
-Tentative. Exam dates will be announced in class. Holidays, the last day for a "W" and the final exam are listed in General Course Info.
+Tentative. See [SCHEDULE.md](./SCHEDULE.md) for the week by week topic calendar. Holidays, the last day for a "W" and the final exam are also listed in General Course Info.
 
-| Week | Dates           | Due / Assessment                     |
-| ---: | :-------------- | :----------------------------------- |
-|    1 | Jan 20          | Course begins (first MW class)       |
-|    — | Weekly          | Quizzes or homeworks                 |
-|    — | TBA             | **Exam 1**                           |
-|    — | TBA             | **Exam 2**                           |
-|    — | Mar 15 – Mar 19 | *Spring Break*                       |
-|    — | TBA             | **Exam 3**                           |
-|    — | See above       | **Final Exam** (General Course Info) |
+| Week | Dates           | Due / Assessment                   |
+| ---: | :-------------- | :--------------------------------- |
+|    1 | Wed Jan 20      | Course begins (first MW class)     |
+|    — | Weekly          | Quizzes or homeworks               |
+|    6 | Wed Feb 24      | **Exam 1**                         |
+|    — | Mar 15 – Mar 19 | *Spring Break*                     |
+|   10 | Wed Mar 31      | **Exam 2**                         |
+|   13 | Wed Apr 21      | **Exam 3**                         |
+|   14 | Wed Apr 28      | Last day for a "W"                 |
+|    — | Wed May 12      | **Final Exam** 5:45 – 7:45 p.m.    |
 
 ---
 

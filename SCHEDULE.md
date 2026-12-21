@@ -17,10 +17,10 @@
 | ---: | :--------- | :------------------------------------------------------------------------------------------------ | :------------- |
 |    1 | Wed Jan 20 | Course intro. Array-based vs list-based structures                                                |                |
 |    2 | Mon Jan 25 | [Array-based implementations](https://opendatastructures.org/ods-cpp/2_Array_Based_Lists.html): ArrayStack, ArrayDeque, resizing, amortized cost |                |
-|      | Wed Jan 27 | Complexity intro: Big-O, Ω, Θ, counting operations, brute force as a baseline                     |                |
+|      | Wed Jan 27 | Complexity intro: Big-O, Ω, Θ, counting operations, brute force as a baseline                     | P01 assigned   |
 |    3 | Mon Feb 1  | Linked lists: [singly](https://opendatastructures.org/ods-cpp/3_1_Singly_Linked_List.html), [doubly](https://opendatastructures.org/ods-cpp/3_2_Doubly_Linked_List.html), [circular](https://www.geeksforgeeks.org/circular-linked-list/) |                |
 |      | Wed Feb 3  | Stack, Queue, Deque, Priority Queue (array vs list versions, and what each costs)                 |                |
-|    4 | Mon Feb 8  | Recursion. Array-based binary search (iterative and recursive), simple recurrences                |                |
+|    4 | Mon Feb 8  | Recursion. Array-based binary search (iterative and recursive), simple recurrences                | P01 due        |
 |      | Wed Feb 10 | O(n²) sorts: bubble, selection, insertion                                                         |                |
 |    5 | Mon Feb 15 | O(n lg n) sorts: merge sort, quick sort (divide & conquer)                                        |                |
 |      | Wed Feb 17 | Counting sort, radix sort. Why comparison sorts can't beat n lg n                                 |                |
