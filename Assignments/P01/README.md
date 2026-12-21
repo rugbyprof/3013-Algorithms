@@ -1,3 +1,22 @@
+<details>
+<summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
+
+```yaml
+is_due: true
+id: P01
+name: P01
+title: Resizing Array Stack
+description: Dynamic array resizing costs
+category: Assignments
+date_due:
+  month: 2
+  day: 8
+  year: 2027
+  hour: 1530
+```
+
+</details>
+
 ## P01 - Resizing Array Stack
 
 #### Assigned: Wed Jan 27, 2027
@@ -21,11 +40,11 @@ Most of the grade is the analysis (Part 3), not the stack. Anyone (or anything) 
 
 Get these from the [starter](./starter/) folder:
 
-| File             | What to do with it                                         |
-| :--------------- | :--------------------------------------------------------- |
-| `ArrayStack.hpp` | Fill in every function marked `TODO`                       |
-| `main.cpp`       | Write the experiments described in Part 2                  |
-| `test_stack.cpp` | **Do not modify.** Your stack must pass every check        |
+| File             | What to do with it                                  |
+| :--------------- | :-------------------------------------------------- |
+| `ArrayStack.hpp` | Fill in every function marked `TODO`                |
+| `main.cpp`       | Write the experiments described in Part 2           |
+| `test_stack.cpp` | **Do not modify.** Your stack must pass every check |
 
 ## Part 1: The Stack
 
@@ -164,15 +183,15 @@ You may use AI tools as the syllabus allows: to explain, debug, or help you unde
 
 ## Grading
 
-| Part                                                              | Points |
-| :---------------------------------------------------------------- | -----: |
-| Stack passes all 26 checks in `test_stack.cpp`                    |     25 |
-| Rule of three done correctly (destructor, copy, assignment)       |     10 |
-| Growth rules and shrink rule match the spec (counts are correct)  |     10 |
-| Experiments run and produce both tables and both CSV files        |     15 |
-| Analysis questions (5 points each)                                |     30 |
-| Program headers, comments, and formatting                         |     10 |
-| **Total**                                                         | **100**|
-| Bonus: `std::vector` growth                                       |     +5 |
+| Part                                                             |  Points |
+| :--------------------------------------------------------------- | ------: |
+| Stack passes all 26 checks in `test_stack.cpp`                   |      25 |
+| Rule of three done correctly (destructor, copy, assignment)      |      10 |
+| Growth rules and shrink rule match the spec (counts are correct) |      10 |
+| Experiments run and produce both tables and both CSV files       |      15 |
+| Analysis questions (5 points each)                               |      30 |
+| Program headers, comments, and formatting                        |      10 |
+| **Total**                                                        | **100** |
+| Bonus: `std::vector` growth                                      |      +5 |
 
 A program that does not compile earns no credit for Parts 1 and 2 (see the syllabus: your programs must work).
