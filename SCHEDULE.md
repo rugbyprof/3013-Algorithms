@@ -5,9 +5,9 @@
 - **Meets:** MW 3:30 – 4:50 p.m., BO 313 (29 class meetings)
 - **No class:** Mon Jan 18 (MLK Day, before the semester starts) · Spring Break Mar 15 – 19
 - **Last day for a "W":** Wed Apr 28
-- **Final Exam:** Mon May 10, 3:30 – 4:50 p.m. (comprehensive)
+- **Final Exam:** Wed May 12, 5:45 – 7:45 p.m. (comprehensive)
 
-**Algorithm strategies** are covered as they come up: *brute force* (wk 2), *recursion / divide & conquer* (wks 4–5), *greedy* (wks 12–13), *dynamic programming* and *backtracking* (wks 14–15).
+**Algorithm strategies** are covered as they come up: *brute force* (wk 2), *recursion / divide & conquer* (wks 4–5), *greedy* (wks 12 and 14), *dynamic programming* and *backtracking* (wks 14–15).
 
 ---
 
@@ -60,7 +60,7 @@
 |      | Wed Apr 28 | Dynamic programming: memoization vs tabulation (Fibonacci, knapsack or LCS)                                        | Last day for a "W"    |
 |   15 | Mon May 3  | Backtracking (N-Queens, subsets). Comparing strategies: brute force, greedy, DP, backtracking                     |                       |
 |      | Wed May 5  | Final review                                                                                                       | Final study guide     |
-|    — | Mon May 10 | **Final Exam**, 3:30 – 4:50 p.m.                                                                                   | Comprehensive         |
+|    — | Wed May 12 | **Final Exam**, 5:45 – 7:45 p.m.                                                                                   | Comprehensive         |
 
 ---
 
