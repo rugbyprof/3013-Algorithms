@@ -9,4 +9,4 @@
 | Yes | [Q02](./Q02/) | Array-Based Lists & Big-O | ArrayStack, ArrayDeque, Big-O/Omega/Theta, counting loops, brute force | Feb 3rd @ 4:30 PM | 44 |
 | Yes | [P01](./P01/) | Resizing Array Stack | Dynamic array resizing costs | Feb 8th @ 3:30 PM | 49 |
 
-<sup>Last Updated: 2026-12-21 (Mon @ 17:47)</sup>
+<sup>Last Updated: 2026-12-21 (Mon @ 19:00)</sup>

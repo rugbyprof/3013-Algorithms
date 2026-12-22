@@ -9,6 +9,16 @@
 
 **Algorithm strategies** are covered as they come up: *brute force* (wk 2), *recursion / divide & conquer* (wks 4–5), *greedy* (wks 12 and 14), *dynamic programming* and *backtracking* (wks 14–15).
 
+>[!IMPORTANT]
+> **Due-date rule:** everything is due on a **class day**, uploaded to your course repo by **11:59 p.m.** A week's worksheet is due the **following Tuesday**.
+>
+> **Programs (P01–P03):** bring a **printed copy of your program's README** to class on the due date. It must contain a detailed discussion of your solution and instructions for building and running it. Upload the code and README to your repo by 11:59 p.m. that day.
+>
+> **Quizzes** (when given) take the **last 10–15 minutes of class on Thursdays**, in weeks without an exam.
+>
+> This schedule is tentative. Class questions may change the pace; exam dates are firm once confirmed in class, and each exam has a study guide.
+
+
 ---
 
 ### Unit 1: Linear Structures, Complexity, Sorting

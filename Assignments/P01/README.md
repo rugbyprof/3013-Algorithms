@@ -181,6 +181,9 @@ Add a function to `main.cpp` that pushes 1,000,000 ints into a `std::vector<int>
 
 You may use AI tools as the syllabus allows: to explain, debug, or help you understand. You are responsible for every line you submit, and **I may ask you to explain your `resize`, `pop`, or copy constructor in person**. Your analysis must be about your data and in your words.
 
+> [!IMPORTANT]
+> Your code should be uploaded to your course repo placed in a **Programs** folder. Example: **`your_repository/Programs/P01`**
+
 ## Grading
 
 | Part                                                             |  Points |
