@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="410" viewBox="0 0 1160 410" role="img" aria-labelledby="title">
+<title id="title">15 becomes the left child of 16. The first unbalanced ancestor is 7.</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="290" y="32" text-anchor="middle" fill="#79032b" font-size="25" font-weight="700">After inserting 16</text>
+<line x1="117.85714285714283" y1="168" x2="255.57142857142856" y2="90" stroke="#7892a6" stroke-width="4"/>
+<line x1="49" y1="246" x2="117.85714285714283" y2="168" stroke="#7892a6" stroke-width="4"/>
+<line x1="186.71428571428572" y1="246" x2="117.85714285714283" y2="168" stroke="#7892a6" stroke-width="4"/>
+<line x1="393.2857142857143" y1="168" x2="255.57142857142856" y2="90" stroke="#7892a6" stroke-width="4"/>
+<line x1="324.42857142857144" y1="246" x2="393.2857142857143" y2="168" stroke="#7892a6" stroke-width="4"/>
+<line x1="462.14285714285717" y1="246" x2="393.2857142857143" y2="168" stroke="#7892a6" stroke-width="4"/>
+<line x1="531" y1="324" x2="462.14285714285717" y2="246" stroke="#7892a6" stroke-width="4"/>
+<g><title>Key 4, balance factor 1</title><circle cx="255.57142857142856" cy="90" r="32" fill="#e1ebf2"/>
+<text x="255.57142857142856" y="99" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">4</text>
+</g>
+<g><title>Key 2, balance factor 0</title><circle cx="117.85714285714283" cy="168" r="32" fill="#e1ebf2"/>
+<text x="117.85714285714283" y="177" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">2</text>
+</g>
+<g><title>Key 1, balance factor 0</title><circle cx="49" cy="246" r="32" fill="#e1ebf2"/>
+<text x="49" y="255" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">1</text>
+</g>
+<g><title>Key 3, balance factor 0</title><circle cx="186.71428571428572" cy="246" r="32" fill="#e1ebf2"/>
+<text x="186.71428571428572" y="255" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">3</text>
+</g>
+<g><title>Key 6, balance factor 1</title><circle cx="393.2857142857143" cy="168" r="32" fill="#e1ebf2"/>
+<text x="393.2857142857143" y="177" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">6</text>
+</g>
+<g><title>Key 5, balance factor 0</title><circle cx="324.42857142857144" cy="246" r="32" fill="#e1ebf2"/>
+<text x="324.42857142857144" y="255" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">5</text>
+</g>
+<g><title>Key 7, balance factor 1</title><circle cx="462.14285714285717" cy="246" r="32" fill="#e1ebf2"/>
+<text x="462.14285714285717" y="255" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">7</text>
+</g>
+<g><title>Key 16, balance factor 0</title><circle cx="531" cy="324" r="32" fill="#ffc344"/>
+<text x="531" y="333" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">16</text>
+</g>
+<text x="290" y="394" text-anchor="middle" fill="#416078" font-size="23" font-weight="600">The tree is still balanced</text>
+<path d="M580 6v390" stroke="#d3dce3" stroke-width="2"/>
+<text x="870" y="32" text-anchor="middle" fill="#79032b" font-size="25" font-weight="700">After inserting 15</text>
+<line x1="689.25" y1="148.5" x2="809.75" y2="90" stroke="#7892a6" stroke-width="4"/>
+<line x1="629" y1="207" x2="689.25" y2="148.5" stroke="#7892a6" stroke-width="4"/>
+<line x1="749.5" y1="207" x2="689.25" y2="148.5" stroke="#7892a6" stroke-width="4"/>
+<line x1="930.25" y1="148.5" x2="809.75" y2="90" stroke="#7892a6" stroke-width="4"/>
+<line x1="870" y1="207" x2="930.25" y2="148.5" stroke="#7892a6" stroke-width="4"/>
+<line x1="990.5" y1="207" x2="930.25" y2="148.5" stroke="#7892a6" stroke-width="4"/>
+<line x1="1111" y1="265.5" x2="990.5" y2="207" stroke="#7892a6" stroke-width="4"/>
+<line x1="1050.75" y1="324" x2="1111" y2="265.5" stroke="#7892a6" stroke-width="4"/>
+<g><title>Key 4, balance factor 2</title><circle cx="809.75" cy="90" r="24.57" fill="#e1ebf2"/>
+<text x="809.75" y="99" text-anchor="middle" fill="#16283a" font-size="24.57" font-weight="700">4</text>
+</g>
+<g><title>Key 2, balance factor 0</title><circle cx="689.25" cy="148.5" r="24.57" fill="#e1ebf2"/>
+<text x="689.25" y="157.5" text-anchor="middle" fill="#16283a" font-size="24.57" font-weight="700">2</text>
+</g>
+<g><title>Key 1, balance factor 0</title><circle cx="629" cy="207" r="24.57" fill="#e1ebf2"/>
+<text x="629" y="216" text-anchor="middle" fill="#16283a" font-size="24.57" font-weight="700">1</text>
+</g>
+<g><title>Key 3, balance factor 0</title><circle cx="749.5" cy="207" r="24.57" fill="#e1ebf2"/>
+<text x="749.5" y="216" text-anchor="middle" fill="#16283a" font-size="24.57" font-weight="700">3</text>
+</g>
+<g><title>Key 6, balance factor 2</title><circle cx="930.25" cy="148.5" r="24.57" fill="#e1ebf2"/>
+<text x="930.25" y="157.5" text-anchor="middle" fill="#16283a" font-size="24.57" font-weight="700">6</text>
+</g>
+<g><title>Key 5, balance factor 0</title><circle cx="870" cy="207" r="24.57" fill="#e1ebf2"/>
+<text x="870" y="216" text-anchor="middle" fill="#16283a" font-size="24.57" font-weight="700">5</text>
+</g>
+<g><title>Key 7, balance factor 2</title><circle cx="990.5" cy="207" r="24.57" fill="#e1ebf2"/>
+<text x="990.5" y="216" text-anchor="middle" fill="#16283a" font-size="24.57" font-weight="700">7</text>
+</g>
+<g><title>Key 16, balance factor -1</title><circle cx="1111" cy="265.5" r="24.57" fill="#e1ebf2"/>
+<text x="1111" y="274.5" text-anchor="middle" fill="#16283a" font-size="24.57" font-weight="700">16</text>
+</g>
+<g><title>Key 15, balance factor 0</title><circle cx="1050.75" cy="324" r="24.57" fill="#ffc344"/>
+<text x="1050.75" y="333" text-anchor="middle" fill="#16283a" font-size="24.57" font-weight="700">15</text>
+</g>
+<text x="870" y="394" text-anchor="middle" fill="#416078" font-size="23" font-weight="600">Where is the first imbalance?</text>
+</g></svg>

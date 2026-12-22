@@ -1,0 +1,77 @@
+/* @theme msu */
+@import 'default';
+
+/* Change the three brand colors here. All measurements target 1280 x 720. */
+section {
+  --wine: #79032b;
+  --gold: #ffc039;
+  --ink: #182637;
+  --gray: #455968;
+  --paper: #fff;
+  font-family: Arial, "Liberation Sans", sans-serif;
+  font-size: 30px;
+  line-height: 1.35;
+  padding: 45px 56px 74px;
+  width:1280px; height:720px;
+  background:var(--paper);
+  color:var(--ink);
+  justify-content:center;
+  letter-spacing:0;
+}
+section h1, section h2, section h3 { color:var(--wine); line-height:1.12; letter-spacing:-.025em; font-weight:700; }
+section h1 { font-size:64px; margin:0 0 30px; }
+section h2 { font-size:46px; margin:0 0 32px; }
+section h3 { font-size:33px; margin:0 0 10px; }
+section p { margin: 10px 0; }
+section p:has(>img:only-child) { text-align:center; line-height:0; }
+section img { display:inline-block; max-width:100%; background:transparent; }
+section strong { color:var(--wine); }
+section blockquote { margin:22px 0 0; border-left:7px solid var(--gold); color:var(--ink); padding:0 0 0 22px; font-weight:600; }
+section blockquote::before, section blockquote::after { display:none; }
+section pre { font-size:25px; line-height:1.35; padding:20px 24px; background:#f2f5f8; color:#182637; border:none; }
+section code { font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace; }
+section footer, section::after {position:absolute; bottom:21px; color:var(--gray); font:600 17px/1.2 Arial,sans-serif; letter-spacing:.035em; }
+section footer {left:56px;}
+section::after {right:56px;}
+section table { display:table; width:100%; font-size:26px; margin:15px 0 24px; border-collapse:collapse; }
+section table th, section table td { border:0; padding:15px 16px; text-align:left; }
+section table th { background:var(--ink); color:white; font-size:23px; }
+section table tr {background:white; border:none; border-bottom:1px solid #bdccd5;}
+section table tr:nth-child(2n) { background:#edf2f6; }
+section.dark, section.title, section.cover { background:#0d1117; color:#fdfaf5; }
+section.dark h1, section.dark h2, section.dark h3, section.title h1, section.title h2, section.cover h1 {color:#fffaf3;}
+section.dark strong, section.title strong, section.cover p, section.title h3 {color:var(--gold);}
+section.dark footer, section.dark::after, section.dark blockquote {color:#d5dce6;}
+section.dark table {color:var(--ink);}
+section.dark table strong {color:var(--wine);}
+section.title h1 {font-size:78px; max-width:1100px; margin:18px 0 24px;}
+section.title h3 {font:700 25px/1.2 Arial,sans-serif; letter-spacing:.06em;}
+section.cover {padding:0 0 33px; justify-content:flex-start;}
+section.cover p:first-of-type {margin:0;}
+section.cover img {width:1280px; max-height:427px;}
+section.cover h1 {margin:40px 56px 11px; font-size:60px;}
+section.cover p:last-of-type {margin:8px 58px; font-size:34px;}
+/* Split layout. Place one ordinary Markdown image after the heading. */
+section.split, section.trace {display:flex; flex-direction:column; position:relative; padding-left:683px; padding-right:56px; padding-top:122px; font-size:28px;}
+section.split h2, section.trace h2 {position:absolute; top:40px; left:56px; right:56px; margin:0;}
+section.split > p:first-of-type, section.trace > p:first-of-type {position:absolute; left:56px; top:190px; width:592px; margin:0;}
+section.split > p:first-of-type img, section.trace > p:first-of-type img {width:592px; max-height:390px; object-fit:contain; }
+section.split h3 {margin:24px 0 8px;}
+section.split pre {font-size:22px; padding:15px;}
+/* Trace adds a wide diagram as the last paragraph below the two columns. */
+section.trace { padding-top:118px; padding-bottom:230px; font-size:26px; }
+section.trace > p:first-of-type {top:110px;}
+section.trace > p:last-of-type {position:absolute; left:56px; top:489px; width:1168px; margin:0; }
+section.trace > p:last-of-type img {width:1168px; max-height:130px; object-fit:contain;}
+section.trace table {font-size:26px; margin:0 0 18px;}
+section.trace table td,section.trace table th {padding:10px 12px;}
+section.trace table th {font-size:22px;}
+section.trace table tr:last-child td:last-child {font-weight:700; color:var(--wine);}
+section.trace > p strong {font-size:31px;}
+section.trace > p {margin:6px 0;}
+section.pair {font-size:26px;}
+section.pair h2 {margin-bottom:21px;}
+section.pair blockquote {font-size:25px; margin-top:17px;}
+section.pair p {margin:16px 0;}
+section.compact {font-size:27px;}
+section.compact h2 {margin-bottom:18px;}

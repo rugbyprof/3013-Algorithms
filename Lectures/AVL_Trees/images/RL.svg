@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="410" viewBox="0 0 1160 410" role="img" aria-labelledby="title">
+<title id="title">RL double rotation. Right at 30 then Left at 10.</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="193.33333333333334" y="32" text-anchor="middle" fill="#79032b" font-size="25" font-weight="700">Inside case</text>
+<line x1="287.33333333333337" y1="207" x2="99.33333333333334" y2="104" stroke="#7892a6" stroke-width="4"/>
+<line x1="193.33333333333334" y1="310" x2="287.33333333333337" y2="207" stroke="#7892a6" stroke-width="4"/>
+<g><title>Key 10, balance factor 2</title><circle cx="99.33333333333334" cy="104" r="32" fill="#79032b"/>
+<text x="99.33333333333334" y="113" text-anchor="middle" fill="white" font-size="29" font-weight="700">10</text>
+</g>
+<g><title>Key 30, balance factor -1</title><circle cx="287.33333333333337" cy="207" r="32" fill="#e1ebf2"/>
+<text x="287.33333333333337" y="216" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">30</text>
+</g>
+<g><title>Key 20, balance factor 0</title><circle cx="193.33333333333334" cy="310" r="32" fill="#ffc344"/>
+<text x="193.33333333333334" y="319" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">20</text>
+</g>
+<text x="193.33333333333334" y="394" text-anchor="middle" fill="#416078" font-size="23" font-weight="600">The path changes direction</text>
+<path d="M386.6666666666667 6v390" stroke="#d3dce3" stroke-width="2"/>
+<text x="580" y="32" text-anchor="middle" fill="#79032b" font-size="25" font-weight="700">Right at 30</text>
+<line x1="580" y1="207" x2="486" y2="104" stroke="#7892a6" stroke-width="4"/>
+<line x1="674" y1="310" x2="580" y2="207" stroke="#7892a6" stroke-width="4"/>
+<g><title>Key 10, balance factor 2</title><circle cx="486" cy="104" r="32" fill="#79032b"/>
+<text x="486" y="113" text-anchor="middle" fill="white" font-size="29" font-weight="700">10</text>
+</g>
+<g><title>Key 20, balance factor 1</title><circle cx="580" cy="207" r="32" fill="#ffc344"/>
+<text x="580" y="216" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">20</text>
+</g>
+<g><title>Key 30, balance factor 0</title><circle cx="674" cy="310" r="32" fill="#e1ebf2"/>
+<text x="674" y="319" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">30</text>
+</g>
+<text x="580" y="394" text-anchor="middle" fill="#416078" font-size="23" font-weight="600">The path now runs straight</text>
+<path d="M773.3333333333334 6v390" stroke="#d3dce3" stroke-width="2"/>
+<text x="966.6666666666667" y="32" text-anchor="middle" fill="#79032b" font-size="25" font-weight="700">Left at 10</text>
+<line x1="872.6666666666667" y1="258.5" x2="966.6666666666667" y2="155.5" stroke="#7892a6" stroke-width="4"/>
+<line x1="1060.6666666666667" y1="258.5" x2="966.6666666666667" y2="155.5" stroke="#7892a6" stroke-width="4"/>
+<g><title>Key 20, balance factor 0</title><circle cx="966.6666666666667" cy="155.5" r="32" fill="#ffc344"/>
+<text x="966.6666666666667" y="164.5" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">20</text>
+</g>
+<g><title>Key 10, balance factor 0</title><circle cx="872.6666666666667" cy="258.5" r="32" fill="#79032b"/>
+<text x="872.6666666666667" y="267.5" text-anchor="middle" fill="white" font-size="29" font-weight="700">10</text>
+</g>
+<g><title>Key 30, balance factor 0</title><circle cx="1060.6666666666667" cy="258.5" r="32" fill="#e1ebf2"/>
+<text x="1060.6666666666667" y="267.5" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">30</text>
+</g>
+<text x="966.6666666666667" y="394" text-anchor="middle" fill="#416078" font-size="23" font-weight="600">All three factors are zero</text>
+</g></svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 370" width="592" height="370" role="img" aria-labelledby="title">
+<title id="title">Tree with positions index 1 holds 13, index 2 holds 7, index 3 holds 17, index 4 holds 3, index 5 holds 11, index 7 holds 23, index 9 holds 5</title>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="592" height="370" fill="#ffffff"/>
+<path fill="none" stroke="#92a6b4" stroke-width="4" d="M296 49 L145 140"/>
+<path fill="none" stroke="#79032b" stroke-width="5" d="M296 49 L447 140"/>
+<path fill="none" stroke="#92a6b4" stroke-width="4" d="M145 140 L70 231"/>
+<path fill="none" stroke="#92a6b4" stroke-width="4" d="M145 140 L220 231"/>
+<path fill="none" stroke="#79032b" stroke-width="5" d="M447 140 L522 231"/>
+<path fill="none" stroke="#92a6b4" stroke-width="4" d="M70 231 L126 322"/>
+<circle cx="296" cy="49" r="36" fill="#79032b"/>
+<text x="296" y="59.85" text-anchor="middle" font-weight="700" font-size="31" fill="#ffffff">13</text>
+<circle cx="145" cy="140" r="36" fill="#e6edf2"/>
+<text x="145" y="150.85" text-anchor="middle" font-weight="700" font-size="31" fill="#182637">7</text>
+<circle cx="447" cy="140" r="36" fill="#79032b"/>
+<text x="447" y="150.85" text-anchor="middle" font-weight="700" font-size="31" fill="#ffffff">17</text>
+<circle cx="70" cy="231" r="36" fill="#e6edf2"/>
+<text x="70" y="241.85" text-anchor="middle" font-weight="700" font-size="31" fill="#182637">3</text>
+<circle cx="220" cy="231" r="36" fill="#e6edf2"/>
+<text x="220" y="241.85" text-anchor="middle" font-weight="700" font-size="31" fill="#182637">11</text>
+<circle cx="522" cy="231" r="36" fill="#79032b"/>
+<text x="522" y="241.85" text-anchor="middle" font-weight="700" font-size="31" fill="#ffffff">23</text>
+<circle cx="126" cy="322" r="36" fill="#e6edf2"/>
+<text x="126" y="332.85" text-anchor="middle" font-weight="700" font-size="31" fill="#182637">5</text>
+</g></svg>

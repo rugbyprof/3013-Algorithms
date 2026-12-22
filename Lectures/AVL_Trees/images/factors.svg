@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="410" viewBox="0 0 1160 410" role="img" aria-labelledby="title">
+<title id="title">The left tree is left heavy, the middle tree is balanced, and the right tree is right heavy.</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="193.33333333333334" y="32" text-anchor="middle" fill="#79032b" font-size="25" font-weight="700">Taller on the left</text>
+<line x1="146.33333333333334" y1="258.5" x2="240.33333333333334" y2="155.5" stroke="#7892a6" stroke-width="4"/>
+<g><title>Key 20, balance factor -1</title><circle cx="240.33333333333334" cy="155.5" r="32" fill="#79032b"/>
+<text x="240.33333333333334" y="164.5" text-anchor="middle" fill="white" font-size="29" font-weight="700">20</text>
+</g>
+<g><title>Key 10, balance factor 0</title><circle cx="146.33333333333334" cy="258.5" r="32" fill="#e1ebf2"/>
+<text x="146.33333333333334" y="267.5" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">10</text>
+</g>
+<text x="193.33333333333334" y="394" text-anchor="middle" fill="#416078" font-size="23" font-weight="600">BF(20) = 0 − 1 = −1</text>
+<path d="M386.6666666666667 6v390" stroke="#d3dce3" stroke-width="2"/>
+<text x="580" y="32" text-anchor="middle" fill="#79032b" font-size="25" font-weight="700">Equal heights</text>
+<line x1="486" y1="258.5" x2="580" y2="155.5" stroke="#7892a6" stroke-width="4"/>
+<line x1="674" y1="258.5" x2="580" y2="155.5" stroke="#7892a6" stroke-width="4"/>
+<g><title>Key 20, balance factor 0</title><circle cx="580" cy="155.5" r="32" fill="#79032b"/>
+<text x="580" y="164.5" text-anchor="middle" fill="white" font-size="29" font-weight="700">20</text>
+</g>
+<g><title>Key 10, balance factor 0</title><circle cx="486" cy="258.5" r="32" fill="#e1ebf2"/>
+<text x="486" y="267.5" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">10</text>
+</g>
+<g><title>Key 30, balance factor 0</title><circle cx="674" cy="258.5" r="32" fill="#e1ebf2"/>
+<text x="674" y="267.5" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">30</text>
+</g>
+<text x="580" y="394" text-anchor="middle" fill="#416078" font-size="23" font-weight="600">BF(20) = 1 − 1 = 0</text>
+<path d="M773.3333333333334 6v390" stroke="#d3dce3" stroke-width="2"/>
+<text x="966.6666666666667" y="32" text-anchor="middle" fill="#79032b" font-size="25" font-weight="700">Taller on the right</text>
+<line x1="1013.6666666666667" y1="258.5" x2="919.6666666666667" y2="155.5" stroke="#7892a6" stroke-width="4"/>
+<g><title>Key 20, balance factor 1</title><circle cx="919.6666666666667" cy="155.5" r="32" fill="#79032b"/>
+<text x="919.6666666666667" y="164.5" text-anchor="middle" fill="white" font-size="29" font-weight="700">20</text>
+</g>
+<g><title>Key 30, balance factor 0</title><circle cx="1013.6666666666667" cy="258.5" r="32" fill="#e1ebf2"/>
+<text x="1013.6666666666667" y="267.5" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">30</text>
+</g>
+<text x="966.6666666666667" y="394" text-anchor="middle" fill="#416078" font-size="23" font-weight="600">BF(20) = 1 − 0 = +1</text>
+</g></svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="410" viewBox="0 0 1160 410" role="img" aria-labelledby="title">
+<title id="title">Left at 20 and right at 50 promote 30. Key 25 becomes the right child of 20.</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="290" y="32" text-anchor="middle" fill="#79032b" font-size="25" font-weight="700">Left at 20</text>
+<line x1="337" y1="168" x2="431" y2="90" stroke="#7892a6" stroke-width="4"/>
+<line x1="149" y1="246" x2="337" y2="168" stroke="#7892a6" stroke-width="4"/>
+<line x1="55" y1="324" x2="149" y2="246" stroke="#7892a6" stroke-width="4"/>
+<line x1="243" y1="324" x2="149" y2="246" stroke="#7892a6" stroke-width="4"/>
+<line x1="525" y1="168" x2="431" y2="90" stroke="#7892a6" stroke-width="4"/>
+<g><title>Key 50, balance factor -2</title><circle cx="431" cy="90" r="32" fill="#79032b"/>
+<text x="431" y="99" text-anchor="middle" fill="white" font-size="29" font-weight="700">50</text>
+</g>
+<g><title>Key 30, balance factor -2</title><circle cx="337" cy="168" r="32" fill="#ffc344"/>
+<text x="337" y="177" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">30</text>
+</g>
+<g><title>Key 20, balance factor 0</title><circle cx="149" cy="246" r="32" fill="#e1ebf2"/>
+<text x="149" y="255" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">20</text>
+</g>
+<g><title>Key 10, balance factor 0</title><circle cx="55" cy="324" r="32" fill="#e1ebf2"/>
+<text x="55" y="333" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">10</text>
+</g>
+<g><title>Key 25, balance factor 0</title><circle cx="243" cy="324" r="32" fill="#e1ebf2"/>
+<text x="243" y="333" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">25</text>
+</g>
+<g><title>Key 70, balance factor 0</title><circle cx="525" cy="168" r="32" fill="#e1ebf2"/>
+<text x="525" y="177" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">70</text>
+</g>
+<text x="290" y="394" text-anchor="middle" fill="#416078" font-size="23" font-weight="600">25 moves to the right of 20</text>
+<path d="M580 6v390" stroke="#d3dce3" stroke-width="2"/>
+<text x="870" y="32" text-anchor="middle" fill="#79032b" font-size="25" font-weight="700">Right at 50</text>
+<line x1="729" y1="207" x2="917" y2="104" stroke="#7892a6" stroke-width="4"/>
+<line x1="635" y1="310" x2="729" y2="207" stroke="#7892a6" stroke-width="4"/>
+<line x1="823" y1="310" x2="729" y2="207" stroke="#7892a6" stroke-width="4"/>
+<line x1="1011" y1="207" x2="917" y2="104" stroke="#7892a6" stroke-width="4"/>
+<line x1="1105" y1="310" x2="1011" y2="207" stroke="#7892a6" stroke-width="4"/>
+<g><title>Key 30, balance factor 0</title><circle cx="917" cy="104" r="32" fill="#ffc344"/>
+<text x="917" y="113" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">30</text>
+</g>
+<g><title>Key 20, balance factor 0</title><circle cx="729" cy="207" r="32" fill="#e1ebf2"/>
+<text x="729" y="216" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">20</text>
+</g>
+<g><title>Key 10, balance factor 0</title><circle cx="635" cy="310" r="32" fill="#e1ebf2"/>
+<text x="635" y="319" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">10</text>
+</g>
+<g><title>Key 25, balance factor 0</title><circle cx="823" cy="310" r="32" fill="#e1ebf2"/>
+<text x="823" y="319" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">25</text>
+</g>
+<g><title>Key 50, balance factor 1</title><circle cx="1011" cy="207" r="32" fill="#79032b"/>
+<text x="1011" y="216" text-anchor="middle" fill="white" font-size="29" font-weight="700">50</text>
+</g>
+<g><title>Key 70, balance factor 0</title><circle cx="1105" cy="310" r="32" fill="#e1ebf2"/>
+<text x="1105" y="319" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">70</text>
+</g>
+<text x="870" y="394" text-anchor="middle" fill="#416078" font-size="23" font-weight="600">30 becomes the root</text>
+</g></svg>

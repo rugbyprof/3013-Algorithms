@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 422" width="1168" height="422" role="img" aria-labelledby="title">
+<title id="title">The parent of index 7 is 3. The children of index 5 are 10 and 11.</title>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1168" height="422" fill="#ffffff"/>
+<g transform="translate(0,120)">
+<rect x="0" y="0" width="1168" height="126" fill="#acbdca"/>
+<rect x="1" y="1" width="112" height="71" fill="#182637"/>
+<rect x="1" y="73" width="112" height="52" fill="#182637"/>
+<text x="57" y="44.75" text-anchor="middle" font-weight="700" font-size="25" fill="#ffffff">Value</text>
+<text x="57" y="107.05" text-anchor="middle" font-weight="700" font-size="23" fill="#ffffff">Index</text>
+<rect x="114" y="1" width="86.75" height="71" fill="#dbe3e9"/>
+<rect x="114" y="73" width="86.75" height="52" fill="#dbe3e9"/>
+<text x="157" y="47.2" text-anchor="middle" font-weight="700" font-size="32" fill="#455968">X</text>
+<text x="157" y="107.4" text-anchor="middle" font-weight="400" font-size="24" fill="#455968">0</text>
+<rect x="201.75" y="1" width="86.75" height="71" fill="#ffffff"/>
+<rect x="201.75" y="73" width="86.75" height="52" fill="#f1f5f7"/>
+<text x="244.75" y="47.2" text-anchor="middle" font-weight="700" font-size="32" fill="#182637"></text>
+<text x="244.75" y="107.4" text-anchor="middle" font-weight="400" font-size="24" fill="#455968">1</text>
+<rect x="289.5" y="1" width="86.75" height="71" fill="#ffffff"/>
+<rect x="289.5" y="73" width="86.75" height="52" fill="#f1f5f7"/>
+<text x="332.5" y="47.2" text-anchor="middle" font-weight="700" font-size="32" fill="#182637"></text>
+<text x="332.5" y="107.4" text-anchor="middle" font-weight="400" font-size="24" fill="#455968">2</text>
+<rect x="377.25" y="1" width="86.75" height="71" fill="#ffffff"/>
+<rect x="377.25" y="73" width="86.75" height="52" fill="#f1f5f7"/>
+<text x="420.25" y="47.2" text-anchor="middle" font-weight="700" font-size="32" fill="#182637"></text>
+<text x="420.25" y="107.4" text-anchor="middle" font-weight="400" font-size="24" fill="#455968">3</text>
+<rect x="465" y="1" width="86.75" height="71" fill="#ffffff"/>
+<rect x="465" y="73" width="86.75" height="52" fill="#f1f5f7"/>
+<text x="508" y="47.2" text-anchor="middle" font-weight="700" font-size="32" fill="#182637"></text>
+<text x="508" y="107.4" text-anchor="middle" font-weight="400" font-size="24" fill="#455968">4</text>
+<rect x="552.75" y="1" width="86.75" height="71" fill="#ffffff"/>
+<rect x="552.75" y="73" width="86.75" height="52" fill="#f1f5f7"/>
+<text x="595.75" y="47.2" text-anchor="middle" font-weight="700" font-size="32" fill="#182637"></text>
+<text x="595.75" y="107.4" text-anchor="middle" font-weight="400" font-size="24" fill="#455968">5</text>
+<rect x="640.5" y="1" width="86.75" height="71" fill="#ffffff"/>
+<rect x="640.5" y="73" width="86.75" height="52" fill="#f1f5f7"/>
+<text x="683.5" y="47.2" text-anchor="middle" font-weight="700" font-size="32" fill="#182637"></text>
+<text x="683.5" y="107.4" text-anchor="middle" font-weight="400" font-size="24" fill="#455968">6</text>
+<rect x="728.25" y="1" width="86.75" height="71" fill="#ffffff"/>
+<rect x="728.25" y="73" width="86.75" height="52" fill="#f1f5f7"/>
+<text x="771.25" y="47.2" text-anchor="middle" font-weight="700" font-size="32" fill="#182637"></text>
+<text x="771.25" y="107.4" text-anchor="middle" font-weight="400" font-size="24" fill="#455968">7</text>
+<rect x="816" y="1" width="86.75" height="71" fill="#ffffff"/>
+<rect x="816" y="73" width="86.75" height="52" fill="#f1f5f7"/>
+<text x="859" y="47.2" text-anchor="middle" font-weight="700" font-size="32" fill="#182637"></text>
+<text x="859" y="107.4" text-anchor="middle" font-weight="400" font-size="24" fill="#455968">8</text>
+<rect x="903.75" y="1" width="86.75" height="71" fill="#ffffff"/>
+<rect x="903.75" y="73" width="86.75" height="52" fill="#f1f5f7"/>
+<text x="946.75" y="47.2" text-anchor="middle" font-weight="700" font-size="32" fill="#182637"></text>
+<text x="946.75" y="107.4" text-anchor="middle" font-weight="400" font-size="24" fill="#455968">9</text>
+<rect x="991.5" y="1" width="86.75" height="71" fill="#ffffff"/>
+<rect x="991.5" y="73" width="86.75" height="52" fill="#f1f5f7"/>
+<text x="1034.5" y="47.2" text-anchor="middle" font-weight="700" font-size="32" fill="#182637"></text>
+<text x="1034.5" y="107.4" text-anchor="middle" font-weight="400" font-size="24" fill="#455968">10</text>
+<rect x="1079.25" y="1" width="86.75" height="71" fill="#ffffff"/>
+<rect x="1079.25" y="73" width="86.75" height="52" fill="#f1f5f7"/>
+<text x="1122.25" y="47.2" text-anchor="middle" font-weight="700" font-size="32" fill="#182637"></text>
+<text x="1122.25" y="107.4" text-anchor="middle" font-weight="400" font-size="24" fill="#455968">11</text>
+</g>
+<path d="M771.25 120 V60 H420.25 V112" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M411.25 104 l9 16 l9 -16Z" fill="#79032b"/>
+<text x="595.75" y="43.75" text-anchor="middle" font-weight="700" font-size="25" fill="#79032b">Parent of 7</text>
+<path d="M605.75 246 V292 H1034.5 V254" fill="none" stroke="#195f70" stroke-width="4"/>
+<path d="M1025.5 262 l9 -16 l9 16Z" fill="#195f70"/>
+<text x="820.125" y="325.75" text-anchor="middle" font-weight="700" font-size="25" fill="#195f70">Left child of 5</text>
+<path d="M585.75 246 V365 H1122.25 V254" fill="none" stroke="#905000" stroke-width="4"/>
+<path d="M1113.25 262 l9 -16 l9 16Z" fill="#905000"/>
+<text x="854" y="398.75" text-anchor="middle" font-weight="700" font-size="25" fill="#905000">Right child of 5</text>
+</g></svg>

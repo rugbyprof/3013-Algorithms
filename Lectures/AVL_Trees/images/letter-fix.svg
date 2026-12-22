@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="410" viewBox="0 0 1160 410" role="img" aria-labelledby="title">
+<title id="title">Rotate left at M, then right at Q. The new root is N.</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="193.33333333333334" y="32" text-anchor="middle" fill="#79032b" font-size="25" font-weight="700">Start again</text>
+<line x1="106.73333333333335" y1="168" x2="279.93333333333334" y2="90" stroke="#7892a6" stroke-width="4"/>
+<line x1="49" y1="246" x2="106.73333333333335" y2="168" stroke="#7892a6" stroke-width="4"/>
+<line x1="164.46666666666667" y1="246" x2="106.73333333333335" y2="168" stroke="#7892a6" stroke-width="4"/>
+<line x1="222.20000000000002" y1="324" x2="164.46666666666667" y2="246" stroke="#7892a6" stroke-width="4"/>
+<line x1="337.6666666666667" y1="168" x2="279.93333333333334" y2="90" stroke="#7892a6" stroke-width="4"/>
+<g><title>Key Q, balance factor -2</title><circle cx="279.93333333333334" cy="90" r="32" fill="#79032b"/>
+<text x="279.93333333333334" y="99" text-anchor="middle" fill="white" font-size="29" font-weight="700">Q</text>
+</g>
+<g><title>Key M, balance factor 1</title><circle cx="106.73333333333335" cy="168" r="32" fill="#e1ebf2"/>
+<text x="106.73333333333335" y="177" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">M</text>
+</g>
+<g><title>Key A, balance factor 0</title><circle cx="49" cy="246" r="32" fill="#e1ebf2"/>
+<text x="49" y="255" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">A</text>
+</g>
+<g><title>Key N, balance factor 1</title><circle cx="164.46666666666667" cy="246" r="32" fill="#ffc344"/>
+<text x="164.46666666666667" y="255" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">N</text>
+</g>
+<g><title>Key P, balance factor 0</title><circle cx="222.20000000000002" cy="324" r="32" fill="#e1ebf2"/>
+<text x="222.20000000000002" y="333" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">P</text>
+</g>
+<g><title>Key Z, balance factor 0</title><circle cx="337.6666666666667" cy="168" r="32" fill="#e1ebf2"/>
+<text x="337.6666666666667" y="177" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">Z</text>
+</g>
+<text x="193.33333333333334" y="394" text-anchor="middle" fill="#416078" font-size="23" font-weight="600">N is the inside grandchild</text>
+<path d="M386.6666666666667 6v390" stroke="#d3dce3" stroke-width="2"/>
+<text x="580" y="32" text-anchor="middle" fill="#79032b" font-size="25" font-weight="700">Left at M</text>
+<line x1="551.1333333333333" y1="168" x2="666.6" y2="90" stroke="#7892a6" stroke-width="4"/>
+<line x1="493.4" y1="246" x2="551.1333333333333" y2="168" stroke="#7892a6" stroke-width="4"/>
+<line x1="435.66666666666663" y1="324" x2="493.4" y2="246" stroke="#7892a6" stroke-width="4"/>
+<line x1="608.8666666666667" y1="246" x2="551.1333333333333" y2="168" stroke="#7892a6" stroke-width="4"/>
+<line x1="724.3333333333334" y1="168" x2="666.6" y2="90" stroke="#7892a6" stroke-width="4"/>
+<g><title>Key Q, balance factor -2</title><circle cx="666.6" cy="90" r="32" fill="#79032b"/>
+<text x="666.6" y="99" text-anchor="middle" fill="white" font-size="29" font-weight="700">Q</text>
+</g>
+<g><title>Key N, balance factor -1</title><circle cx="551.1333333333333" cy="168" r="32" fill="#ffc344"/>
+<text x="551.1333333333333" y="177" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">N</text>
+</g>
+<g><title>Key M, balance factor -1</title><circle cx="493.4" cy="246" r="32" fill="#e1ebf2"/>
+<text x="493.4" y="255" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">M</text>
+</g>
+<g><title>Key A, balance factor 0</title><circle cx="435.66666666666663" cy="324" r="32" fill="#e1ebf2"/>
+<text x="435.66666666666663" y="333" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">A</text>
+</g>
+<g><title>Key P, balance factor 0</title><circle cx="608.8666666666667" cy="246" r="32" fill="#e1ebf2"/>
+<text x="608.8666666666667" y="255" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">P</text>
+</g>
+<g><title>Key Z, balance factor 0</title><circle cx="724.3333333333334" cy="168" r="32" fill="#e1ebf2"/>
+<text x="724.3333333333334" y="177" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">Z</text>
+</g>
+<text x="580" y="394" text-anchor="middle" fill="#416078" font-size="23" font-weight="600">N moves above M</text>
+<path d="M773.3333333333334 6v390" stroke="#d3dce3" stroke-width="2"/>
+<text x="966.6666666666667" y="32" text-anchor="middle" fill="#79032b" font-size="25" font-weight="700">Right at Q</text>
+<line x1="880.0666666666667" y1="207" x2="937.8000000000001" y2="104" stroke="#7892a6" stroke-width="4"/>
+<line x1="822.3333333333334" y1="310" x2="880.0666666666667" y2="207" stroke="#7892a6" stroke-width="4"/>
+<line x1="1053.2666666666667" y1="207" x2="937.8000000000001" y2="104" stroke="#7892a6" stroke-width="4"/>
+<line x1="995.5333333333334" y1="310" x2="1053.2666666666667" y2="207" stroke="#7892a6" stroke-width="4"/>
+<line x1="1111" y1="310" x2="1053.2666666666667" y2="207" stroke="#7892a6" stroke-width="4"/>
+<g><title>Key N, balance factor 0</title><circle cx="937.8000000000001" cy="104" r="32" fill="#ffc344"/>
+<text x="937.8000000000001" y="113" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">N</text>
+</g>
+<g><title>Key M, balance factor -1</title><circle cx="880.0666666666667" cy="207" r="32" fill="#e1ebf2"/>
+<text x="880.0666666666667" y="216" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">M</text>
+</g>
+<g><title>Key A, balance factor 0</title><circle cx="822.3333333333334" cy="310" r="32" fill="#e1ebf2"/>
+<text x="822.3333333333334" y="319" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">A</text>
+</g>
+<g><title>Key Q, balance factor 0</title><circle cx="1053.2666666666667" cy="207" r="32" fill="#79032b"/>
+<text x="1053.2666666666667" y="216" text-anchor="middle" fill="white" font-size="29" font-weight="700">Q</text>
+</g>
+<g><title>Key P, balance factor 0</title><circle cx="995.5333333333334" cy="310" r="32" fill="#e1ebf2"/>
+<text x="995.5333333333334" y="319" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">P</text>
+</g>
+<g><title>Key Z, balance factor 0</title><circle cx="1111" cy="310" r="32" fill="#e1ebf2"/>
+<text x="1111" y="319" text-anchor="middle" fill="#16283a" font-size="29" font-weight="700">Z</text>
+</g>
+<text x="966.6666666666667" y="394" text-anchor="middle" fill="#416078" font-size="23" font-weight="600">P moves to the left of Q</text>
+</g></svg>
