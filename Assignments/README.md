@@ -13,4 +13,4 @@
 | Yes | [W04](./W04/) | Recursion, Binary Search & O(n²) Sorts | Recursion and call counts, binary search, simple recurrences, bubble/selection/insertion sort | Feb 15th @ 3:30 PM | 52 |
 | Yes | [Q04](./Q04/) | Recursion, Binary Search & O(n²) Sorts | Recursion and call counts, binary search, simple recurrences, bubble/selection/insertion sort | Feb 17th @ 4:30 PM | 54 |
 
-<sup>Last Updated: 2026-12-25 (Fri @ 14:56)</sup>
+<sup>Last Updated: 2026-12-25 (Fri @ 15:10)</sup>

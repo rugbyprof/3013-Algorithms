@@ -3,10 +3,12 @@
 
 ```yaml
 is_due: false
-id: L07-Binary_Trees
-name: L07-Binary_Trees
+id: L07-Binary_Search_Trees
+name: L07-Binary_Search_Trees
 title: Binary Search Trees
-description: Finding one word in an unsorted list of 128,325 words can take 128,325 comparisons. A binary search tree needs only 17 comparisons. This lesson discussed how a binary search tree works.
+description: Finding one word in an unsorted list of 128,325 words can take 128,325
+  comparisons. A binary search tree needs only 17 comparisons. This lesson discussed
+  how a binary search tree works.
 category: Lectures
 date_due:
   month: 12

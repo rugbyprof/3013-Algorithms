@@ -5,8 +5,9 @@
 is_due: false
 id: L09-Compression_Algorithms
 name: L09-Compression_Algorithms
-title: NO TITLE
-description: NO DESCRIPTION
+title: Data compression
+description: Run-length encoding, Huffman coding, and LZW, traced by hand and measured
+  on real files.
 category: Lectures
 date_due:
   month: 12
@@ -17,7 +18,7 @@ date_due:
 
 </details>
 
-<details>
+<!-- <details>
 <summary>⚙️ Metadata</summary>
 
 ~~~yaml
@@ -28,7 +29,7 @@ title: Data compression
 description: Run-length encoding, Huffman coding, and LZW, traced by hand and measured on real files.
 category: Lectures
 ~~~
-</details>
+</details> -->
 
 # Data compression
 
@@ -68,11 +69,11 @@ Smaller files take less room on a disk and less time to send. The price is compu
 
 ### Lossless and lossy
 
-| | Lossless | Lossy |
-| --- | --- | --- |
-| After decompressing | Exactly the original | Close to the original |
-| Good for | Text, source code, spreadsheets | Photos, music, video |
-| Examples | ZIP, PNG, GIF | JPEG, MP3, H.264 |
+|                     | Lossless                        | Lossy                 |
+| ------------------- | ------------------------------- | --------------------- |
+| After decompressing | Exactly the original            | Close to the original |
+| Good for            | Text, source code, spreadsheets | Photos, music, video  |
+| Examples            | ZIP, PNG, GIF                   | JPEG, MP3, H.264      |
 
 You can lose a little color in a photo without noticing. You can't lose a digit in a bank balance. Everything in this lesson is lossless.
 
@@ -80,11 +81,11 @@ You can lose a little color in a photo without noticing. You can't lose a digit 
 
 Data can be compressed when it has a pattern that takes less space to describe than to write out. Each algorithm here looks for a different pattern.
 
-| Pattern | Example | Algorithm |
-| --- | --- | --- |
-| Long runs of one value | `WWWWWWWW` | Run-length encoding |
-| Some symbols are much more common | E and Z in English | Huffman coding |
-| Phrases repeat | `the`, `and`, `ing` | LZW |
+| Pattern                           | Example             | Algorithm           |
+| --------------------------------- | ------------------- | ------------------- |
+| Long runs of one value            | `WWWWWWWW`          | Run-length encoding |
+| Some symbols are much more common | E and Z in English  | Huffman coding      |
+| Phrases repeat                    | `the`, `and`, `ing` | LZW                 |
 
 ### No algorithm can shrink every file
 
@@ -138,9 +139,9 @@ ASCII uses 7 bits for every character, because 2<sup>7</sup> = 128 characters. F
 Huffman coding gives common symbols short codes and rare symbols long ones. Using a table of 26 letter frequencies in which E appears 120 times and Z appears twice, the results look like this:
 
 | Word | 7 bits per letter | Huffman |
-| --- | ---: | ---: |
-| ZULU | 28 | 22 |
-| MEEK | 28 | 18 |
+| ---- | ----------------: | ------: |
+| ZULU |                28 |      22 |
+| MEEK |                28 |      18 |
 
 David Huffman found the method in 1951 as a student at MIT. His professor, Robert Fano, let the class choose between a final exam and a term paper on finding the most efficient code. Huffman chose the paper, and his answer was better than the one Fano himself had worked on. It was published in 1952.
 
@@ -183,15 +184,15 @@ Here is a 65-letter message:
 
 ![The finished tree with each letter's code](./images/huffman-codes.svg)
 
-| Letter | Count | Code | Bits used |
-| --- | ---: | --- | ---: |
-| E | 29 | 0 | 29 × 1 = 29 |
-| P | 12 | 111 | 12 × 3 = 36 |
-| T | 8 | 101 | 8 × 3 = 24 |
-| N | 7 | 100 | 7 × 3 = 21 |
-| I | 5 | 1101 | 5 × 4 = 20 |
-| S | 4 | 1100 | 4 × 4 = 16 |
-| | | **Total** | **146** |
+| Letter | Count | Code      |   Bits used |
+| ------ | ----: | --------- | ----------: |
+| E      |    29 | 0         | 29 × 1 = 29 |
+| P      |    12 | 111       | 12 × 3 = 36 |
+| T      |     8 | 101       |  8 × 3 = 24 |
+| N      |     7 | 100       |  7 × 3 = 21 |
+| I      |     5 | 1101      |  5 × 4 = 20 |
+| S      |     4 | 1100      |  4 × 4 = 16 |
+|        |       | **Total** |     **146** |
 
 The message takes 520 bits at 8 bits per letter, or 195 at 3 bits per letter, which is the least you can use for six letters if every code is the same length. Huffman uses 146.
 
@@ -238,11 +239,11 @@ while (heap.size() > 1) {
 
 For *n* characters and *k* different symbols:
 
-| Step | Cost |
-| --- | --- |
-| Count the symbols | O(n) table updates |
-| Build the tree | O(k log k) |
-| Write the codes | O(size of the output in bits) |
+| Step              | Cost                          |
+| ----------------- | ----------------------------- |
+| Count the symbols | O(n) table updates            |
+| Build the tree    | O(k log k)                    |
+| Write the codes   | O(size of the output in bits) |
 
 There are at most 256 different bytes, so building the tree takes almost no time.
 
@@ -250,11 +251,11 @@ There are at most 256 different bytes, so building the tree takes almost no time
 
 **A `'1'` is not a bit.** A `char` takes 8 bits, so writing codes as the characters `'0'` and `'1'` makes the file bigger. An earlier program in this folder does both, and you can see the difference:
 
-| War and Peace | Bytes |
-| --- | ---: |
-| Original | 3,293,338 |
+| War and Peace               |      Bytes |
+| --------------------------- | ---------: |
+| Original                    |  3,293,338 |
 | Codes written as characters | 15,206,503 |
-| Codes packed into real bits | 1,900,813 |
+| Codes packed into real bits |  1,900,813 |
 
 [bits.hpp](./examples/bits.hpp) does the packing.
 
@@ -305,12 +306,12 @@ Compare entries 256 through 263 with the encoder's. They match exactly. The deco
 
 Being a step behind causes one problem. ABABABA encodes to `65 66 256 258`:
 
-| Read | Write | Add |
-| ---: | --- | --- |
-| 65 | A | |
-| 66 | B | 256 = AB |
-| 256 | AB | 257 = BA |
-| 258 | ? | 258 isn't in the dictionary yet |
+| Read | Write | Add                             |
+| ---: | ----- | ------------------------------- |
+|   65 | A     |                                 |
+|   66 | B     | 256 = AB                        |
+|  256 | AB    | 257 = BA                        |
+|  258 | ?     | 258 isn't in the dictionary yet |
 
 The encoder created 258 and used it in the very next step. The decoder can still work it out. Entry 258 is the previous phrase, AB, plus the first letter of the current phrase. But the current phrase *is* 258, which starts with AB, so its first letter is A. That makes it AB + A = **ABA**.
 
@@ -348,13 +349,13 @@ The full version in [lzw.hpp](./examples/lzw.hpp) also handles two practical det
 
 These sizes came from running [main.cpp](./examples/main.cpp). They include headers, and the program decompresses every result to check it against the original.
 
-| Input | Bytes | RLE | Huffman | LZW |
-| --- | ---: | ---: | ---: | ---: |
-| War and Peace | 3,293,338 | 195.1% | 57.7% | **38.8%** |
-| Moby Dick | 1,240,037 | 195.4% | 56.6% | **42.0%** |
-| Picture of a circle, 1 byte per pixel | 40,000 | **1.8%** | 12.5% | **1.8%** |
-| Random bytes | 40,000 | 199.2% | **103.2%** | 145.0% |
-| BANANABANDANA | 13 | 200.0% | 192.3% | **115.4%** |
+| Input                                 |     Bytes |      RLE |    Huffman |        LZW |
+| ------------------------------------- | --------: | -------: | ---------: | ---------: |
+| War and Peace                         | 3,293,338 |   195.1% |      57.7% |  **38.8%** |
+| Moby Dick                             | 1,240,037 |   195.4% |      56.6% |  **42.0%** |
+| Picture of a circle, 1 byte per pixel |    40,000 | **1.8%** |      12.5% |   **1.8%** |
+| Random bytes                          |    40,000 |   199.2% | **103.2%** |     145.0% |
+| BANANABANDANA                         |        13 |   200.0% |     192.3% | **115.4%** |
 
 - **Books:** some letters are more common than others, which helps Huffman. Whole words repeat too, which helps LZW more. There are almost no runs.
 - **The circle:** it is nearly all long runs. Huffman gets stuck at 12.5% because it can't use less than 1 bit for each 8-bit pixel.
@@ -363,24 +364,24 @@ These sizes came from running [main.cpp](./examples/main.cpp). They include head
 
 For comparison, `gzip -9` gets War and Peace to 36.7%.
 
-| | RLE | Huffman | LZW |
-| --- | --- | --- | --- |
-| Looks for | Runs | Uneven symbol counts | Repeated phrases |
-| Data structure | None | Heap and binary tree | Hash table |
-| Passes over the input | 1 | 2 | 1 |
-| Must store with the data | Nothing extra | The counts or codes | Nothing extra |
-| Good for | Simple images | Any uneven data | Text, source code |
+|                          | RLE           | Huffman              | LZW               |
+| ------------------------ | ------------- | -------------------- | ----------------- |
+| Looks for                | Runs          | Uneven symbol counts | Repeated phrases  |
+| Data structure           | None          | Heap and binary tree | Hash table        |
+| Passes over the input    | 1             | 2                    | 1                 |
+| Must store with the data | Nothing extra | The counts or codes  | Nothing extra     |
+| Good for                 | Simple images | Any uneven data      | Text, source code |
 
 LZW can begin sending output before it has seen the whole input. Our Huffman program can't, because it has to count everything first.
 
 ### Real formats combine them
 
-| Format | What it uses |
-| --- | --- |
+| Format         | What it uses                                                 |
+| -------------- | ------------------------------------------------------------ |
 | ZIP, gzip, PNG | LZ77 to replace repeated phrases, then Huffman on the result |
-| GIF | LZW |
-| JPEG | A lossy step, then run lengths of zeros, then Huffman |
-| MP3 | A lossy step, then Huffman |
+| GIF            | LZW                                                          |
+| JPEG           | A lossy step, then run lengths of zeros, then Huffman        |
+| MP3            | A lossy step, then Huffman                                   |
 
 ---
 
@@ -405,13 +406,13 @@ make run                    # trace the lecture examples, then compare the algor
 
 Good files to try: a program you wrote, a PNG image, and a ZIP file. Predict the results first.
 
-| File | What it does |
-| --- | --- |
-| [bits.hpp](./examples/bits.hpp) | Packs single bits into bytes and reads them back |
-| [rle.hpp](./examples/rle.hpp) | Run-length encoding |
+| File                                  | What it does                                      |
+| ------------------------------------- | ------------------------------------------------- |
+| [bits.hpp](./examples/bits.hpp)       | Packs single bits into bytes and reads them back  |
+| [rle.hpp](./examples/rle.hpp)         | Run-length encoding                               |
 | [huffman.hpp](./examples/huffman.hpp) | Huffman coding, with a header the decoder can use |
-| [lzw.hpp](./examples/lzw.hpp) | LZW |
-| [main.cpp](./examples/main.cpp) | Traces and the comparison table |
+| [lzw.hpp](./examples/lzw.hpp)         | LZW                                               |
+| [main.cpp](./examples/main.cpp)       | Traces and the comparison table                   |
 
 ---
 
@@ -459,23 +460,23 @@ Good files to try: a program you wrote, a PNG image, and a ZIP file. Predict the
 
 ## What's in this folder
 
-| Item | What it is |
-| --- | --- |
-| [slides.md](./slides.md) | The lecture, with speaker notes |
-| [examples/](./examples/) | The programs used in this lesson |
-| [images/](./images/) | Figures, generated by [tools/diagrams.mjs](./tools/diagrams.mjs) |
-| [compression.md](./compression.md) | Earlier short overview of several algorithms |
-| [Huffman/](./Huffman/) | Earlier Huffman material, described below |
+| Item                               | What it is                                                       |
+| ---------------------------------- | ---------------------------------------------------------------- |
+| [slides.md](./slides.md)           | The lecture, with speaker notes                                  |
+| [examples/](./examples/)           | The programs used in this lesson                                 |
+| [images/](./images/)               | Figures, generated by [tools/diagrams.mjs](./tools/diagrams.mjs) |
+| [compression.md](./compression.md) | Earlier short overview of several algorithms                     |
+| [Huffman/](./Huffman/)             | Earlier Huffman material, described below                        |
 
 ### Earlier Huffman programs
 
-| Item | Notes |
-| --- | --- |
-| [huffman_coding/](./Huffman/huffman_coding/) | Builds the tree with our own [Heap](./Huffman/huffman_coding/Heap.hpp) class instead of `priority_queue`, and reports code lengths. It analyzes a file but doesn't write a compressed one. |
-| [huffman_w_dot.cpp](./Huffman/huffman_coding/huffman_w_dot.cpp) | Prints the tree in Graphviz format so you can draw it |
-| [implementation_v1/](./Huffman/implementation_v1/) | The same class as `huffman_coding`, without the extras |
-| [implementation_v2/](./Huffman/implementation_v2/) | Compresses War and Peace both ways, as characters and as bits. Decompressing works only while the original file is still there, because the tree isn't saved. |
-| [Huffman_lecture.ppt](./Huffman/Huffman_lecture.ppt), [Huffman_lecture2.ppt](./Huffman/Huffman_lecture2.ppt) | The original PowerPoints. The slides use their example. |
+| Item                                                                                                         | Notes                                                                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [huffman_coding/](./Huffman/huffman_coding/)                                                                 | Builds the tree with our own [Heap](./Huffman/huffman_coding/Heap.hpp) class instead of `priority_queue`, and reports code lengths. It analyzes a file but doesn't write a compressed one. |
+| [huffman_w_dot.cpp](./Huffman/huffman_coding/huffman_w_dot.cpp)                                              | Prints the tree in Graphviz format so you can draw it                                                                                                                                      |
+| [implementation_v1/](./Huffman/implementation_v1/)                                                           | The same class as `huffman_coding`, without the extras                                                                                                                                     |
+| [implementation_v2/](./Huffman/implementation_v2/)                                                           | Compresses War and Peace both ways, as characters and as bits. Decompressing works only while the original file is still there, because the tree isn't saved.                              |
+| [Huffman_lecture.ppt](./Huffman/Huffman_lecture.ppt), [Huffman_lecture2.ppt](./Huffman/Huffman_lecture2.ppt) | The original PowerPoints. The slides use their example.                                                                                                                                    |
 
 ### Rebuilding the slides
 

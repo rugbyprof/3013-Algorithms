@@ -5,8 +5,8 @@
 is_due: false
 id: L08-Bubble_Selection_Insertion_Sorts
 name: L08-Bubble_Selection_Insertion_Sorts
-title: NO TITLE
-description: NO DESCRIPTION
+title: Bubble Selection and Insertions Sorts
+description: Trace and compare three in-place quadratic sorting algorithms.
 category: Lectures
 date_due:
   month: 12
@@ -17,7 +17,8 @@ date_due:
 
 </details>
 
-<details>
+
+<!-- <details>
 <summary>⚙️ Metadata</summary>
 
 ~~~yaml
@@ -28,7 +29,7 @@ title: Bubble, selection, and insertion sort
 description: Trace and compare three in-place quadratic sorting algorithms.
 category: Lectures
 ~~~
-</details>
+</details> -->
 
 # Bubble, selection, and insertion sort
 
@@ -48,14 +49,14 @@ After this lesson, you should be able to:
 
 ## Vocabulary
 
-| Term | Meaning |
-| --- | --- |
-| **comparison** | Tests whether two keys are in the wrong order |
-| **swap** | Exchanges two elements |
-| **shift** | Moves an element into a neighboring position |
-| **in-place** | Uses constant extra storage beyond the input array |
-| **stable** | Equal keys keep their original relative order |
-| **adaptive** | Can exploit useful existing order |
+| Term           | Meaning                                            |
+| -------------- | -------------------------------------------------- |
+| **comparison** | Tests whether two keys are in the wrong order      |
+| **swap**       | Exchanges two elements                             |
+| **shift**      | Moves an element into a neighboring position       |
+| **in-place**   | Uses constant extra storage beyond the input array |
+| **stable**     | Equal keys keep their original relative order      |
+| **adaptive**   | Can exploit useful existing order                  |
 
 We will sort <code>[2, 5, 1, 4, 3]</code> into ascending order. An inversion occurs when a left value is larger than a value to its right.
 
@@ -202,16 +203,16 @@ The inner loop runs once for each earlier larger value. Arrays with few inversio
 
 ## Comparison
 
-| Property | Bubble Sort | Selection Sort | Insertion Sort |
-| --- | --- | --- | --- |
-| Main movement | Swap inverted neighbors | Swap minimum into place | Shift larger prefix values, then insert key |
-| Sorted region grows at | Right end | Left end | Left end |
-| Best case | Θ(n), with early exit | Θ(n²) | Θ(n) |
-| Average / worst case | Θ(n²) / Θ(n²) | Θ(n²) / Θ(n²) | Θ(n²) / Θ(n²) |
-| Extra space | Θ(1) | Θ(1) | Θ(1) |
-| Stable? | Yes | No | Yes |
-| Adaptive? | Yes, with early exit | No | Yes |
-| Swaps | Up to Θ(n²) | At most n - 1 | Uses shifts rather than repeated swaps |
+| Property               | Bubble Sort             | Selection Sort          | Insertion Sort                              |
+| ---------------------- | ----------------------- | ----------------------- | ------------------------------------------- |
+| Main movement          | Swap inverted neighbors | Swap minimum into place | Shift larger prefix values, then insert key |
+| Sorted region grows at | Right end               | Left end                | Left end                                    |
+| Best case              | Θ(n), with early exit   | Θ(n²)                   | Θ(n)                                        |
+| Average / worst case   | Θ(n²) / Θ(n²)           | Θ(n²) / Θ(n²)           | Θ(n²) / Θ(n²)                               |
+| Extra space            | Θ(1)                    | Θ(1)                    | Θ(1)                                        |
+| Stable?                | Yes                     | No                      | Yes                                         |
+| Adaptive?              | Yes, with early exit    | No                      | Yes                                         |
+| Swaps                  | Up to Θ(n²)             | At most n - 1           | Uses shifts rather than repeated swaps      |
 
 ### Comparisons are not the whole story
 
@@ -219,12 +220,12 @@ Selection Sort makes Θ(n²) comparisons even on sorted input but uses few swaps
 
 ### Which should you choose?
 
-| Situation | Better fit | Reason |
-| --- | --- | --- |
-| Demonstrate adjacent swaps and loop bounds | Bubble Sort | Its local behavior is easy to trace |
-| Minimize swaps in a small collection | Selection Sort | At most one swap per outer pass |
-| Sort a small or nearly sorted range | Insertion Sort | Few inversions mean few shifts |
-| Sort a large, general-purpose collection | A library sort | Quadratic growth does not scale |
+| Situation                                  | Better fit     | Reason                              |
+| ------------------------------------------ | -------------- | ----------------------------------- |
+| Demonstrate adjacent swaps and loop bounds | Bubble Sort    | Its local behavior is easy to trace |
+| Minimize swaps in a small collection       | Selection Sort | At most one swap per outer pass     |
+| Sort a small or nearly sorted range        | Insertion Sort | Few inversions mean few shifts      |
+| Sort a large, general-purpose collection   | A library sort | Quadratic growth does not scale     |
 
 For general C++ use, prefer <code>std::sort</code>; use <code>std::stable_sort</code> when you need stability.
 
