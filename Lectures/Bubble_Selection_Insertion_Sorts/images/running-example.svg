@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 250" role="img" aria-labelledby="t d">
+<title id="t">The running array 2, 5, 1, 4, 3</title><desc id="d">Five numbered cards in an unsorted array.</desc><rect width="1100" height="250" fill="#fff"/>
+<text x="550" y="44" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#455968">Unsorted input</text>
+<g font-family="Arial" font-size="54" font-weight="700" text-anchor="middle" fill="#182637">
+<g transform="translate(90 75)"><rect width="150" height="110" rx="12" fill="#edf2f6" stroke="#182637" stroke-width="4"/><text x="75" y="72">2</text><text x="75" y="145" font-size="19" fill="#455968">index 0</text></g>
+<g transform="translate(285 75)"><rect width="150" height="110" rx="12" fill="#edf2f6" stroke="#182637" stroke-width="4"/><text x="75" y="72">5</text><text x="75" y="145" font-size="19" fill="#455968">index 1</text></g>
+<g transform="translate(480 75)"><rect width="150" height="110" rx="12" fill="#edf2f6" stroke="#182637" stroke-width="4"/><text x="75" y="72">1</text><text x="75" y="145" font-size="19" fill="#455968">index 2</text></g>
+<g transform="translate(675 75)"><rect width="150" height="110" rx="12" fill="#edf2f6" stroke="#182637" stroke-width="4"/><text x="75" y="72">4</text><text x="75" y="145" font-size="19" fill="#455968">index 3</text></g>
+<g transform="translate(870 75)"><rect width="150" height="110" rx="12" fill="#edf2f6" stroke="#182637" stroke-width="4"/><text x="75" y="72">3</text><text x="75" y="145" font-size="19" fill="#455968">index 4</text></g></g></svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 314" width="1168" height="314" role="img" aria-labelledby="t d">
+<title id="t">Insertion Sort, inserting 4</title><desc id="d">before: [1, 2, 5, 4, 3] key = 4 Lift it out; j = 3: [1, 2, 5, gap, 3] 5 &gt; 4? Yes, shift 5 right; j = 2: [1, 2, gap, 5, 3] 2 &gt; 4? No, stop; after: [1, 2, 4, 5, 3] a[2] = 4</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="8" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L7 3L0 6Z" fill="#79032b"/></marker></defs>
+<rect width="1168" height="314" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="212" y="20" text-anchor="middle" font-size="18" fill="#455968">0</text><text x="296" y="20" text-anchor="middle" font-size="18" fill="#455968">1</text><text x="380" y="20" text-anchor="middle" font-size="18" fill="#455968">2</text><text x="464" y="20" text-anchor="middle" font-size="18" fill="#455968">3</text><text x="548" y="20" text-anchor="middle" font-size="18" fill="#455968">4</text><text x="0" y="20" font-size="18" fill="#455968">index</text>
+<text x="0" y="66" fill="#455968" font-size="21">before</text>
+<rect x="173" y="34" width="78" height="48" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="212" y="67" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">1</text>
+<rect x="257" y="34" width="78" height="48" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="296" y="67" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">2</text>
+<rect x="341" y="34" width="78" height="48" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="380" y="67" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">5</text>
+<rect x="425" y="34" width="78" height="48" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="464" y="67" text-anchor="middle" font-size="27" font-weight="700" fill="#182637">4</text>
+<rect x="509" y="34" width="78" height="48" fill="#edf2f6" stroke="#182637" stroke-width="1.5"/><text x="548" y="67" text-anchor="middle" font-size="27" font-weight="700" fill="#182637">3</text>
+<text x="650" y="66" font-size="25" fill="#182637"><tspan font-weight="700">key = 4</tspan><tspan dx="14" fill="#79032b">Lift it out</tspan></text>
+<text x="0" y="136" fill="#455968" font-size="21">j = 3</text>
+<rect x="173" y="104" width="78" height="48" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="212" y="137" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">1</text>
+<rect x="257" y="104" width="78" height="48" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="296" y="137" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">2</text>
+<rect x="341" y="104" width="78" height="48" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="380" y="137" text-anchor="middle" font-size="27" font-weight="700" fill="#182637">5</text>
+<rect x="425" y="104" width="78" height="48" fill="#fff" stroke="#79032b" stroke-width="2.5" stroke-dasharray="7 5"/>
+<rect x="509" y="104" width="78" height="48" fill="#edf2f6" stroke="#182637" stroke-width="1.5"/><text x="548" y="137" text-anchor="middle" font-size="27" font-weight="700" fill="#182637">3</text>
+<path d="M380 155C380 172 464 172 464 156" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#a)"/>
+<text x="650" y="136" font-size="25" fill="#182637"><tspan font-weight="700">5 &gt; 4?</tspan><tspan dx="14" fill="#79032b">Yes, shift 5 right</tspan></text>
+<text x="0" y="206" fill="#455968" font-size="21">j = 2</text>
+<rect x="173" y="174" width="78" height="48" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="212" y="207" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">1</text>
+<rect x="257" y="174" width="78" height="48" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="296" y="207" text-anchor="middle" font-size="27" font-weight="700" fill="#182637">2</text>
+<rect x="341" y="174" width="78" height="48" fill="#fff" stroke="#79032b" stroke-width="2.5" stroke-dasharray="7 5"/>
+<rect x="425" y="174" width="78" height="48" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="464" y="207" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">5</text>
+<rect x="509" y="174" width="78" height="48" fill="#edf2f6" stroke="#182637" stroke-width="1.5"/><text x="548" y="207" text-anchor="middle" font-size="27" font-weight="700" fill="#182637">3</text>
+<text x="650" y="206" font-size="25" fill="#182637"><tspan font-weight="700">2 &gt; 4?</tspan><tspan dx="14" fill="#79032b">No, stop</tspan></text>
+<text x="0" y="276" fill="#455968" font-size="21">after</text>
+<rect x="173" y="244" width="78" height="48" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="212" y="277" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">1</text>
+<rect x="257" y="244" width="78" height="48" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="296" y="277" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">2</text>
+<rect x="341" y="244" width="78" height="48" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="380" y="277" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">4</text>
+<rect x="425" y="244" width="78" height="48" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="464" y="277" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">5</text>
+<rect x="509" y="244" width="78" height="48" fill="#edf2f6" stroke="#182637" stroke-width="1.5"/><text x="548" y="277" text-anchor="middle" font-size="27" font-weight="700" fill="#182637">3</text>
+<text x="650" y="276" font-size="25" fill="#182637"><tspan font-weight="700">a[2] = 4</tspan></text>
+</g></svg>

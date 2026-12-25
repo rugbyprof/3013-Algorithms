@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 350" role="img" aria-labelledby="t d">
+<title id="t">Comparison and movement tradeoffs</title><desc id="d">Rows compare the work patterns of Bubble, Selection, and Insertion Sort.</desc><rect width="1120" height="350" fill="#fff"/>
+<g font-family="Arial" fill="#182637"><text x="260" y="42" font-size="25" font-weight="700">Comparisons</text><text x="730" y="42" font-size="25" font-weight="700">Movement</text>
+<g font-size="28" font-weight="700" fill="#79032b"><text x="30" y="110">Bubble</text><text x="30" y="210">Selection</text><text x="30" y="310">Insertion</text></g>
+<g font-size="22"><text x="220" y="110">adjacent pairs on each pass</text><text x="220" y="210">entire remaining suffix</text><text x="220" y="310">leftward until key fits</text><text x="650" y="110">many neighbor swaps</text><text x="650" y="210">at most n − 1 swaps</text><text x="650" y="310">shift larger prefix values</text></g>
+<g fill="#79032b"><rect x="220" y="128" width="350" height="13"/><rect x="220" y="228" width="350" height="13"/><rect x="220" y="328" width="250" height="13"/></g><g fill="#ffc039"><rect x="650" y="128" width="330" height="13"/><rect x="650" y="228" width="90" height="13"/><rect x="650" y="328" width="230" height="13"/></g></g></svg>
