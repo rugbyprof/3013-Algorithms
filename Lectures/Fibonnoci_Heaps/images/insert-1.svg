@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 108" width="1168" height="108" role="img" aria-labelledby="t d">
+<title id="t">Three trees with one node each</title><desc id="d">Trees: 7 23 21</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="8" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L7 3L0 6Z" fill="#79032b"/></marker></defs>
+<rect width="1168" height="108" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M476 76H692" stroke="#455968" stroke-width="2" stroke-dasharray="3 6"/>
+<circle cx="476" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="476" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<circle cx="584" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="584" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">23</text>
+<circle cx="692" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="692" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">21</text>
+<text x="476" y="18" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">min</text>
+<path d="M476 24V47" stroke="#79032b" stroke-width="2.5" marker-end="url(#a)"/>
+</g></svg>

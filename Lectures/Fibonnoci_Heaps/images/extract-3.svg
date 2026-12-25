@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 422" width="1168" height="422" role="img" aria-labelledby="t d">
+<title id="t">After visiting 6 roots</title><desc id="d">Trees: 7(23 17(21)) 18(24) 52 38 30</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="8" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L7 3L0 6Z" fill="#79032b"/></marker></defs>
+<rect width="1168" height="422" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M368 34H841" stroke="#455968" stroke-width="2" stroke-dasharray="3 6"/>
+<path d="M368 34L327 114" stroke="#455968" stroke-width="2.5"/>
+<path d="M368 34L409 114" stroke="#455968" stroke-width="2.5"/>
+<circle cx="327" cy="114" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="327" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">23</text>
+<path d="M409 114L409 194" stroke="#455968" stroke-width="2.5"/>
+<circle cx="409" cy="194" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="409" y="202" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">21</text>
+<circle cx="409" cy="114" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="409" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">17</text>
+<circle cx="368" cy="34" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="368" y="42" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<path d="M517 34L517 114" stroke="#455968" stroke-width="2.5"/>
+<circle cx="517" cy="114" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="517" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">24</text>
+<circle cx="517" cy="34" r="26" fill="#ffc039" stroke="#79032b" stroke-width="3.5"/><text x="517" y="42" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">18</text>
+<circle cx="625" cy="34" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="625" y="42" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">52</text>
+<circle cx="733" cy="34" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="733" y="42" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">38</text>
+<circle cx="841" cy="34" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="841" y="42" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<text x="330" y="404" font-size="21" fill="#455968" text-anchor="end">tree of degree</text>
+<text x="366" y="404" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">0</text>
+<rect x="384" y="372" width="66" height="46" fill="#fff" stroke="#182637" stroke-width="1.5"/><text x="496" y="404" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">1</text>
+<rect x="514" y="372" width="66" height="46" fill="#edf2f6" stroke="#182637" stroke-width="1.5"/><text x="547" y="403" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">18</text>
+<text x="626" y="404" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">2</text>
+<rect x="644" y="372" width="66" height="46" fill="#edf2f6" stroke="#182637" stroke-width="1.5"/><text x="677" y="403" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<text x="756" y="404" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">3</text>
+<rect x="774" y="372" width="66" height="46" fill="#fff" stroke="#182637" stroke-width="1.5"/></g></svg>

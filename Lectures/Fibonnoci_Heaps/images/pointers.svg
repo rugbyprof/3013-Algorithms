@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 325" width="640" height="325" role="img" aria-labelledby="t d">
+<title id="t">Pointers in a Fibonacci heap</title><desc id="d">7 points to one child, 23. The children 23, 17, and 18 point back to 7 and to each other in a circle.</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="8" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L7 3L0 6Z" fill="#79032b"/></marker></defs>
+<rect width="640" height="325" fill="#fff"/><g font-family="Arial, Liberation Sans, sans-serif">
+<defs><marker id="k" markerWidth="9" markerHeight="8" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L7 3L0 6Z" fill="#182637"/></marker></defs><rect x="270" y="13" width="100" height="64" rx="7" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="320" y="44" font-size="26" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<text x="320" y="67" font-size="16" fill="#455968" text-anchor="middle" font-weight="700">degree 3</text>
+<rect x="60" y="183" width="100" height="64" rx="7" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="110" y="214" font-size="26" fill="#182637" text-anchor="middle" font-weight="700">23</text>
+<text x="110" y="237" font-size="16" fill="#455968" text-anchor="middle" font-weight="700">degree 0</text>
+<rect x="270" y="183" width="100" height="64" rx="7" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="320" y="214" font-size="26" fill="#182637" text-anchor="middle" font-weight="700">17</text>
+<text x="320" y="237" font-size="16" fill="#455968" text-anchor="middle" font-weight="700">degree 1</text>
+<rect x="480" y="183" width="100" height="64" rx="7" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="530" y="214" font-size="26" fill="#182637" text-anchor="middle" font-weight="700">18</text>
+<text x="530" y="237" font-size="16" fill="#455968" text-anchor="middle" font-weight="700">degree 2</text>
+<path d="M272 62L128 179" fill="none" stroke="#79032b" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="165" y="112" font-size="19" fill="#79032b" text-anchor="middle" font-weight="700">child</text>
+<path d="M320 180V81" fill="none" stroke="#182637" stroke-width="2.5" marker-end="url(#k)"/>
+<path d="M160 188L286 81" fill="none" stroke="#182637" stroke-width="2.5" marker-end="url(#k)"/>
+<path d="M500 180L368 78" fill="none" stroke="#182637" stroke-width="2.5" marker-end="url(#k)"/>
+<text x="490" y="125" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">parent</text>
+<path d="M164 215H266" fill="none" stroke="#79032b" stroke-width="2.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M374 215H476" fill="none" stroke="#79032b" stroke-width="2.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M530 251V285H110V251" fill="none" stroke="#79032b" stroke-width="2.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="320" y="310" font-size="19" fill="#79032b" text-anchor="middle" font-weight="700">left and right go all the way around</text>
+</g></svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 345" width="1168" height="345" role="img" aria-labelledby="t d">
+<title id="t">The smallest possible tree of each degree</title><desc id="d">Sizes 1, 2, 3, 5, 8</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="8" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L7 3L0 6Z" fill="#79032b"/></marker></defs>
+<rect width="1168" height="345" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<circle cx="73" cy="34" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="73" y="42" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<text x="73" y="300" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">degree 0</text>
+<text x="73" y="332" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1 node</text>
+<path d="M185 34L185 114" stroke="#455968" stroke-width="2.5"/>
+<circle cx="185" cy="114" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="185" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<circle cx="185" cy="34" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="185" y="42" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<text x="185" y="300" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">degree 1</text>
+<text x="185" y="332" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">2 nodes</text>
+<path d="M338 34L297 114" stroke="#455968" stroke-width="2.5"/>
+<path d="M338 34L379 114" stroke="#455968" stroke-width="2.5"/>
+<circle cx="297" cy="114" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="297" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<circle cx="379" cy="114" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="379" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<circle cx="338" cy="34" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="338" y="42" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<text x="338" y="300" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">degree 2</text>
+<text x="338" y="332" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">3 nodes</text>
+<path d="M573 34L491 114" stroke="#455968" stroke-width="2.5"/>
+<path d="M573 34L573 114" stroke="#455968" stroke-width="2.5"/>
+<path d="M573 34L655 114" stroke="#455968" stroke-width="2.5"/>
+<circle cx="491" cy="114" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="491" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<circle cx="573" cy="114" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="573" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<path d="M655 114L655 194" stroke="#455968" stroke-width="2.5"/>
+<circle cx="655" cy="194" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="655" y="202" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<circle cx="655" cy="114" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="655" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<circle cx="573" cy="34" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="573" y="42" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<text x="573" y="300" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">degree 3</text>
+<text x="573" y="332" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">5 nodes</text>
+<path d="M910.5 34L767 114" stroke="#455968" stroke-width="2.5"/>
+<path d="M910.5 34L849 114" stroke="#455968" stroke-width="2.5"/>
+<path d="M910.5 34L931 114" stroke="#455968" stroke-width="2.5"/>
+<path d="M910.5 34L1054 114" stroke="#455968" stroke-width="2.5"/>
+<circle cx="767" cy="114" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="767" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<circle cx="849" cy="114" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="849" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<path d="M931 114L931 194" stroke="#455968" stroke-width="2.5"/>
+<circle cx="931" cy="194" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="931" y="202" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<circle cx="931" cy="114" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="931" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<path d="M1054 114L1013 194" stroke="#455968" stroke-width="2.5"/>
+<path d="M1054 114L1095 194" stroke="#455968" stroke-width="2.5"/>
+<circle cx="1013" cy="194" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="1013" y="202" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<circle cx="1095" cy="194" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="1095" y="202" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<circle cx="1054" cy="114" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="1054" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<circle cx="910.5" cy="34" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="910.5" y="42" font-size="23" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<text x="931" y="300" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">degree 4</text>
+<text x="931" y="332" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">8 nodes</text>
+</g></svg>

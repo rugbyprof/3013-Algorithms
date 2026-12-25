@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 108" width="1168" height="108" role="img" aria-labelledby="t d">
+<title id="t">Nine trees are left after removing 3</title><desc id="d">Trees: 7 23 21 17 24 18 52 38 30</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="8" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L7 3L0 6Z" fill="#79032b"/></marker></defs>
+<rect width="1168" height="108" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M152 76H1016" stroke="#455968" stroke-width="2" stroke-dasharray="3 6"/>
+<circle cx="152" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="152" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<circle cx="260" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="260" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">23</text>
+<circle cx="368" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="368" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">21</text>
+<circle cx="476" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="476" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">17</text>
+<circle cx="584" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="584" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">24</text>
+<circle cx="692" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="692" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">18</text>
+<circle cx="800" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="800" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">52</text>
+<circle cx="908" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="908" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">38</text>
+<circle cx="1016" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="1016" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+</g></svg>

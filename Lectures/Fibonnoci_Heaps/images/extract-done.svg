@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 348" width="1168" height="348" role="img" aria-labelledby="t d">
+<title id="t">Two trees are left</title><desc id="d">Trees: 7(23 17(21) 18(24 38(52))) 30</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="8" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L7 3L0 6Z" fill="#79032b"/></marker></defs>
+<rect width="1168" height="348" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M509.5 76H761" stroke="#455968" stroke-width="2" stroke-dasharray="3 6"/>
+<path d="M509.5 76L407 156" stroke="#455968" stroke-width="2.5"/>
+<path d="M509.5 76L489 156" stroke="#455968" stroke-width="2.5"/>
+<path d="M509.5 76L612 156" stroke="#455968" stroke-width="2.5"/>
+<circle cx="407" cy="156" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="407" y="164" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">23</text>
+<path d="M489 156L489 236" stroke="#455968" stroke-width="2.5"/>
+<circle cx="489" cy="236" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="489" y="244" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">21</text>
+<circle cx="489" cy="156" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="489" y="164" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">17</text>
+<path d="M612 156L571 236" stroke="#455968" stroke-width="2.5"/>
+<path d="M612 156L653 236" stroke="#455968" stroke-width="2.5"/>
+<circle cx="571" cy="236" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="571" y="244" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">24</text>
+<path d="M653 236L653 316" stroke="#455968" stroke-width="2.5"/>
+<circle cx="653" cy="316" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="653" y="324" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">52</text>
+<circle cx="653" cy="236" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="653" y="244" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">38</text>
+<circle cx="612" cy="156" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="612" y="164" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">18</text>
+<circle cx="509.5" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="509.5" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<circle cx="761" cy="76" r="26" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="761" y="84" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<text x="509.5" y="18" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">min</text>
+<path d="M509.5 24V47" stroke="#79032b" stroke-width="2.5" marker-end="url(#a)"/>
+</g></svg>
