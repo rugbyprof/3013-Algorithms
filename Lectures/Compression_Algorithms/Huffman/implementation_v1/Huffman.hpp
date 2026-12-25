@@ -250,8 +250,9 @@ public:
         }
 
         // process file one character at a time
-        while (!fin.eof()) {
-            fin.get(ch);
+        // (get fails at the end of the file, which stops the loop. Checking
+        // eof() instead would count the last character twice.)
+        while (fin.get(ch)) {
             // if its viewable printable character
             // increment freq and priority
             // they are same in the node, but I wanted
@@ -378,9 +379,10 @@ public:
             }
             count++;
         }
-        cout<< setprecision(2)<<endl;
-        cout << "Huffman code size in characters: " << numbits << endl;
-        cout << "Huffman code size in bits:       " << (numbits / 8) << endl;
+        cout << fixed << setprecision(1) << endl;
+        int numbytes = (numbits + 7) / 8; // round up to a whole byte
+        cout << "Huffman code size in bits:       " << numbits << endl;
+        cout << "Huffman code size in bytes:      " << numbytes << endl;
         cout << "Average Huffman code size:       " << (avgCodeLength/(double)count) <<endl;
         cout << "Longest Huffman code size:       " << max <<endl;
         cout << "Smallest Huffman code size:      " << min <<endl;
@@ -388,8 +390,9 @@ public:
         cout << "Depth of the Left Subtree:       " << maxDepth(Tree->Left)+1<<endl;  
         cout << "Depth of the Right Subtree:      " << maxDepth(Tree->Right)+1<<endl;  
         if (filesize_in_bytes > 0) {
-            ratio = (double)(numbits / 8.0)/(double)filesize_in_bytes;
-            cout << "Space saved given input size:    " <<(ratio*100) <<"%"<< endl;
+            ratio = (double)numbytes / (double)filesize_in_bytes;
+            cout << "Compressed size vs original:     " << (ratio * 100) << "%" << endl;
+            cout << "Space saved:                     " << ((1 - ratio) * 100) << "%" << endl;
         }
     }
 };

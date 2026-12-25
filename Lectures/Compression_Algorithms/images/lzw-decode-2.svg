@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 264" width="1168" height="264" role="img" aria-labelledby="t d">
+<title id="t">LZW decoding, part 2</title><desc id="d">read 256, write BA, add 260 = A + B; read 78, write N, add 261 = BA + N; read 68, write D, add 262 = N + D; read 259, write ANA, add 263 = D + A</desc>
+<rect width="1168" height="264" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="0" y="36" font-size="24" fill="#182637" font-weight="700">256</text>
+<rect x="62" y="6" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="81" y="36" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<rect x="104" y="6" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="123" y="36" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="146" y="6" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="165" y="36" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">N</text>
+<rect x="188" y="6" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="207" y="36" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="230" y="6" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="249" y="36" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">N</text>
+<rect x="272" y="6" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="291" y="36" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="314" y="6" width="38" height="42" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="333" y="36" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<rect x="356" y="6" width="38" height="42" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="375" y="36" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<text x="646" y="36" font-size="25" fill="#182637" font-weight="700">write BA</text>
+<text x="826" y="36" font-size="25" fill="#79032b" >add 260 = A + B</text>
+<text x="0" y="102" font-size="24" fill="#182637" font-weight="700">78</text>
+<rect x="62" y="72" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="81" y="102" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<rect x="104" y="72" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="123" y="102" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="146" y="72" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="165" y="102" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">N</text>
+<rect x="188" y="72" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="207" y="102" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="230" y="72" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="249" y="102" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">N</text>
+<rect x="272" y="72" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="291" y="102" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="314" y="72" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="333" y="102" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<rect x="356" y="72" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="375" y="102" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="398" y="72" width="38" height="42" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="417" y="102" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">N</text>
+<text x="646" y="102" font-size="25" fill="#182637" font-weight="700">write N</text>
+<text x="826" y="102" font-size="25" fill="#79032b" >add 261 = BA + N</text>
+<text x="0" y="168" font-size="24" fill="#182637" font-weight="700">68</text>
+<rect x="62" y="138" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="81" y="168" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<rect x="104" y="138" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="123" y="168" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="146" y="138" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="165" y="168" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">N</text>
+<rect x="188" y="138" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="207" y="168" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="230" y="138" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="249" y="168" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">N</text>
+<rect x="272" y="138" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="291" y="168" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="314" y="138" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="333" y="168" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<rect x="356" y="138" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="375" y="168" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="398" y="138" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="417" y="168" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">N</text>
+<rect x="440" y="138" width="38" height="42" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="459" y="168" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<text x="646" y="168" font-size="25" fill="#182637" font-weight="700">write D</text>
+<text x="826" y="168" font-size="25" fill="#79032b" >add 262 = N + D</text>
+<text x="0" y="234" font-size="24" fill="#182637" font-weight="700">259</text>
+<rect x="62" y="204" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="81" y="234" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<rect x="104" y="204" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="123" y="234" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="146" y="204" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="165" y="234" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">N</text>
+<rect x="188" y="204" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="207" y="234" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="230" y="204" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="249" y="234" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">N</text>
+<rect x="272" y="204" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="291" y="234" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="314" y="204" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="333" y="234" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<rect x="356" y="204" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="375" y="234" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="398" y="204" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="417" y="234" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">N</text>
+<rect x="440" y="204" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="459" y="234" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<rect x="482" y="204" width="38" height="42" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="501" y="234" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="524" y="204" width="38" height="42" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="543" y="234" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">N</text>
+<rect x="566" y="204" width="38" height="42" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="585" y="234" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<text x="646" y="234" font-size="25" fill="#182637" font-weight="700">write ANA</text>
+<text x="826" y="234" font-size="25" fill="#79032b" >add 263 = D + A</text>
+</g></svg>

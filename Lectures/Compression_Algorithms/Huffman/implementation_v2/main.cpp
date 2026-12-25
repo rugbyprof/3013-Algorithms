@@ -86,6 +86,10 @@ string compress(string input) {
 
 // Function to decompress data using Huffman coding
 string decompress(string input, Node *root) {
+    // Only one symbol: every bit stands for it.
+    if (!root->left && !root->right) {
+        return string(input.size(), root->symbol);
+    }
     string decompressed_data = "";
     Node *current_node = root;
     for (char bit : input) {
@@ -130,7 +134,9 @@ void build_encoding_table_helper(Node *node, string code, unordered_map<char, st
         return;
     }
     if (!node->left && !node->right) {
-        encoding_table[node->symbol] = code;
+        // If the file has only one symbol, the root is a leaf and the path to
+        // it is empty. Give it a 1 bit code so there is something to write.
+        encoding_table[node->symbol] = code.empty() ? "0" : code;
     }
     build_encoding_table_helper(node->left, code + "0", encoding_table);
     build_encoding_table_helper(node->right, code + "1", encoding_table);
@@ -188,8 +194,9 @@ void write_compressed_file(string input_filename, string output_filename) {
             current_byte = 0;
         }
     }
+    // The bits were filled in from the left, so a partly full last byte is
+    // already in place. The unused bits on the right are zeros.
     if (num_bits_written > 0) {
-        current_byte <<= (8 - num_bits_written);
         output_file.write(&current_byte, 1);
     }
     output_file.close();

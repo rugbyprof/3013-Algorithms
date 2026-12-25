@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 240" width="1168" height="240" role="img" aria-labelledby="t d">
+<title id="t">Merge 3: 9 and 12 make 21</title><desc id="d">Trees in queue order: (N7 T8), ((S4 I5) P12), E29</desc>
+<rect width="1168" height="240" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M330 33L278 119" stroke="#455968" stroke-width="2.5"/>
+<text x="289" y="80" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">0</text>
+<path d="M330 33L382 119" stroke="#455968" stroke-width="2.5"/>
+<text x="371" y="80" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">1</text>
+<rect x="242" y="92" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="278" y="127" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">N 7</text>
+<rect x="346" y="92" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="382" y="127" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T 8</text>
+<circle cx="330" cy="33" r="27" fill="#fff" stroke="#182637" stroke-width="2"/><text x="330" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">15</text>
+<path d="M662 33L584 119" stroke="#455968" stroke-width="2.5"/>
+<text x="608" y="80" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">0</text>
+<path d="M662 33L740 119" stroke="#455968" stroke-width="2.5"/>
+<text x="716" y="80" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">1</text>
+<path d="M584 119L532 205" stroke="#455968" stroke-width="2.5"/>
+<text x="543" y="166" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">0</text>
+<path d="M584 119L636 205" stroke="#455968" stroke-width="2.5"/>
+<text x="625" y="166" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">1</text>
+<rect x="496" y="178" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="532" y="213" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">S 4</text>
+<rect x="600" y="178" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="636" y="213" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">I 5</text>
+<circle cx="584" cy="119" r="27" fill="#fff" stroke="#182637" stroke-width="2"/><text x="584" y="127" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<rect x="704" y="92" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="740" y="127" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">P 12</text>
+<circle cx="662" cy="33" r="27" fill="#ffc039" stroke="#79032b" stroke-width="3.5"/><text x="662" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">21</text>
+<rect x="854" y="6" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="890" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">E 29</text>
+</g></svg>

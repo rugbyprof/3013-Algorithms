@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 68" width="1168" height="68" role="img" aria-labelledby="t d">
+<title id="t">Six letters in order of frequency</title><desc id="d">Trees in queue order: S4, I5, N7, T8, P12, E29</desc>
+<rect width="1168" height="68" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="173" y="6" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="209" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">S 4</text>
+<rect x="323" y="6" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="359" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">I 5</text>
+<rect x="473" y="6" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="509" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">N 7</text>
+<rect x="623" y="6" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="659" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T 8</text>
+<rect x="773" y="6" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="809" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">P 12</text>
+<rect x="923" y="6" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="959" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">E 29</text>
+</g></svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 330" width="1168" height="330" role="img" aria-labelledby="t d">
+<title id="t">LZW decoding, part 1</title><desc id="d">read 66, write B; read 65, write A, add 256 = B + A; read 78, write N, add 257 = A + N; read 257, write AN, add 258 = N + A; read 65, write A, add 259 = AN + A</desc>
+<rect width="1168" height="330" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="0" y="36" font-size="24" fill="#182637" font-weight="700">66</text>
+<rect x="62" y="6" width="38" height="42" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="81" y="36" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<text x="646" y="36" font-size="25" fill="#182637" font-weight="700">write B</text>
+<text x="826" y="36" font-size="25" fill="#79032b" >nothing to add yet</text>
+<text x="0" y="102" font-size="24" fill="#182637" font-weight="700">65</text>
+<rect x="62" y="72" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="81" y="102" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<rect x="104" y="72" width="38" height="42" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="123" y="102" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<text x="646" y="102" font-size="25" fill="#182637" font-weight="700">write A</text>
+<text x="826" y="102" font-size="25" fill="#79032b" >add 256 = B + A</text>
+<text x="0" y="168" font-size="24" fill="#182637" font-weight="700">78</text>
+<rect x="62" y="138" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="81" y="168" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<rect x="104" y="138" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="123" y="168" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="146" y="138" width="38" height="42" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="165" y="168" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">N</text>
+<text x="646" y="168" font-size="25" fill="#182637" font-weight="700">write N</text>
+<text x="826" y="168" font-size="25" fill="#79032b" >add 257 = A + N</text>
+<text x="0" y="234" font-size="24" fill="#182637" font-weight="700">257</text>
+<rect x="62" y="204" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="81" y="234" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<rect x="104" y="204" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="123" y="234" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="146" y="204" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="165" y="234" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">N</text>
+<rect x="188" y="204" width="38" height="42" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="207" y="234" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="230" y="204" width="38" height="42" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="249" y="234" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">N</text>
+<text x="646" y="234" font-size="25" fill="#182637" font-weight="700">write AN</text>
+<text x="826" y="234" font-size="25" fill="#79032b" >add 258 = N + A</text>
+<text x="0" y="300" font-size="24" fill="#182637" font-weight="700">65</text>
+<rect x="62" y="270" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="81" y="300" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<rect x="104" y="270" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="123" y="300" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="146" y="270" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="165" y="300" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">N</text>
+<rect x="188" y="270" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="207" y="300" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<rect x="230" y="270" width="38" height="42" fill="#182637" stroke="#182637" stroke-width="1.5"/><text x="249" y="300" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">N</text>
+<rect x="272" y="270" width="38" height="42" fill="#ffc039" stroke="#79032b" stroke-width="3"/><text x="291" y="300" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<text x="646" y="300" font-size="25" fill="#182637" font-weight="700">write A</text>
+<text x="826" y="300" font-size="25" fill="#79032b" >add 259 = AN + A</text>
+</g></svg>

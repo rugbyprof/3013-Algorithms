@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 154" width="1168" height="154" role="img" aria-labelledby="t d">
+<title id="t">Merge 1: 4 and 5 make 9</title><desc id="d">Trees in queue order: N7, T8, (S4 I5), P12, E29</desc>
+<rect width="1168" height="154" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="196" y="6" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="232" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">N 7</text>
+<rect x="346" y="6" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="382" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T 8</text>
+<path d="M584 33L532 119" stroke="#455968" stroke-width="2.5"/>
+<text x="543" y="80" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">0</text>
+<path d="M584 33L636 119" stroke="#455968" stroke-width="2.5"/>
+<text x="625" y="80" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">1</text>
+<rect x="496" y="92" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="532" y="127" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">S 4</text>
+<rect x="600" y="92" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="636" y="127" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">I 5</text>
+<circle cx="584" cy="33" r="27" fill="#ffc039" stroke="#79032b" stroke-width="3.5"/><text x="584" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<rect x="750" y="6" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="786" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">P 12</text>
+<rect x="900" y="6" width="72" height="54" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="936" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">E 29</text>
+</g></svg>
