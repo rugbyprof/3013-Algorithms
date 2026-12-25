@@ -1,3 +1,22 @@
+<details>
+<summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
+
+```yaml
+is_due: false
+id: L18-Red_Black_Trees
+name: L18-Red_Black_Trees
+title: NO TITLE
+description: NO DESCRIPTION
+category: Lectures
+date_due:
+  month: 12
+  day: 25
+  year: 2026
+  hour: 1400
+```
+
+</details>
+
 ## Red Black Trees - Overview with Slides
 
 #### Due: N/A

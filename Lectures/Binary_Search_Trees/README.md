@@ -1,3 +1,22 @@
+<details>
+<summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
+
+```yaml
+is_due: false
+id: L07-Binary_Trees
+name: L07-Binary_Trees
+title: Binary Search Trees
+description: Finding one word in an unsorted list of 128,325 words can take 128,325 comparisons. A binary search tree needs only 17 comparisons. This lesson discussed how a binary search tree works.
+category: Lectures
+date_due:
+  month: 12
+  day: 25
+  year: 2026
+  hour: 1400
+```
+
+</details>
+
 # Binary Search Trees
 
 **CMPS 3013 · Advanced Structures and Algorithms · Midwestern State University**
@@ -29,16 +48,16 @@ g++ -std=c++17 main.cpp -o bst
 
 ## What's in the folder
 
-| File | What it is |
-|---|---|
-| [main.cpp](./main.cpp) | The demo. Four functions, one for each part below. |
-| [Bst.hpp](./Bst.hpp) | The binary search tree. **This is the file to study.** |
-| [graphviz.h](./graphviz.h) | Draws trees, linked lists, arrays, heaps, and hash tables. You can use it in your own programs. |
-| [GRAPHVIZ.md](./GRAPHVIZ.md) | How to use `graphviz.h`, with pictures. |
-| [graphviz_demo.cpp](./graphviz_demo.cpp) | A short example of each kind of drawing. Run it with `make demo`. |
-| [dictionary_balanced.txt](./dictionary_balanced.txt) | 128,325 words in a carefully chosen order. |
-| [Makefile](./Makefile) | Build instructions. |
-| [original/](./original/) | The earlier version of this example, kept for comparison. |
+| File                                                 | What it is                                                                                      |
+| ---------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| [main.cpp](./main.cpp)                               | The demo. Four functions, one for each part below.                                              |
+| [Bst.hpp](./Bst.hpp)                                 | The binary search tree. **This is the file to study.**                                          |
+| [graphviz.h](./graphviz.h)                           | Draws trees, linked lists, arrays, heaps, and hash tables. You can use it in your own programs. |
+| [GRAPHVIZ.md](./GRAPHVIZ.md)                         | How to use `graphviz.h`, with pictures.                                                         |
+| [graphviz_demo.cpp](./graphviz_demo.cpp)             | A short example of each kind of drawing. Run it with `make demo`.                               |
+| [dictionary_balanced.txt](./dictionary_balanced.txt) | 128,325 words in a carefully chosen order.                                                      |
+| [Makefile](./Makefile)                               | Build instructions.                                                                             |
+| [original/](./original/)                             | The earlier version of this example, kept for comparison.                                       |
 
 ## The vocabulary
 
@@ -124,11 +143,11 @@ New values always become leaves. Nothing already in the tree moves.
 
 A traversal visits every node once. These three use the same three steps and differ only in when the node itself is printed.
 
-| Traversal | Order of steps | Output for the tree above | Good for |
-|---|---|---|---|
-| Preorder | **node**, left, right | `50 30 20 40 70 60 80` | Copying a tree. Inserting values in this order rebuilds the same shape. |
-| Inorder | left, **node**, right | `20 30 40 50 60 70 80` | Getting the values in sorted order. |
-| Postorder | left, right, **node** | `20 40 30 60 80 70 50` | Deleting a tree, because children are handled before their parent. |
+| Traversal | Order of steps        | Output for the tree above | Good for                                                                |
+| --------- | --------------------- | ------------------------- | ----------------------------------------------------------------------- |
+| Preorder  | **node**, left, right | `50 30 20 40 70 60 80`    | Copying a tree. Inserting values in this order rebuilds the same shape. |
+| Inorder   | left, **node**, right | `20 30 40 50 60 70 80`    | Getting the values in sorted order.                                     |
+| Postorder | left, right, **node** | `20 40 30 60 80 70 50`    | Deleting a tree, because children are handled before their parent.      |
 
 Inorder comes out sorted because of the one rule: everything smaller is printed before the node, and everything larger is printed after it. This holds in every subtree.
 
@@ -205,20 +224,20 @@ Step 1 is always easy. The successor can't have a left child, because that child
 
 Both trees contain 1 through 7.
 
-| Inserted as `4 2 6 1 3 5 7` | Inserted as `1 2 3 4 5 6 7` |
-|:---:|:---:|
+|               Inserted as `4 2 6 1 3 5 7`               |                                   Inserted as `1 2 3 4 5 6 7`                                   |
+| :-----------------------------------------------------: | :---------------------------------------------------------------------------------------------: |
 | ![A full tree with three levels](./images/3a_bushy.svg) | ![A chain with seven levels, each node the right child of the one above](./images/3b_chain.svg) |
-| Height 3. Finding 7 visits 3 nodes. | Height 7. Finding 7 visits 7 nodes. |
+|           Height 3. Finding 7 visits 3 nodes.           |                               Height 7. Finding 7 visits 7 nodes.                               |
 
 In sorted order, every new value is the largest so far, so it always goes right. The result is a linked list that wastes a pointer per node.
 
 Insert, find, and delete all follow one path down from the root, so their cost is limited by the height *h*:
 
-| Operation | In general | Balanced tree | Chain |
-|---|:---:|:---:|:---:|
-| Insert, find, delete | O(h) | O(log n) | O(n) |
-| Any traversal | O(n) | O(n) | O(n) |
-| Building from n values | | O(n log n) | O(n²) |
+| Operation              | In general | Balanced tree | Chain |
+| ---------------------- | :--------: | :-----------: | :---: |
+| Insert, find, delete   |    O(h)    |   O(log n)    | O(n)  |
+| Any traversal          |    O(n)    |     O(n)      | O(n)  |
+| Building from n values |            |  O(n log n)   | O(n²) |
 
 ---
 

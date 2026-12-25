@@ -3,16 +3,16 @@
 
 ```yaml
 is_due: false
-id: BIGO
-name: Big_O
+id: L04-Big_O
+name: L04-Big_O
 title: Big O notation
 description: Trace C++ examples and compare eight growth functions.
 category: Lectures
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 12
+  day: 25
+  year: 2026
+  hour: 1400
 ```
 
 </details>

@@ -1,3 +1,22 @@
+<details>
+<summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
+
+```yaml
+is_due: false
+id: L24-Tries
+name: L24-Tries
+title: NO TITLE
+description: NO DESCRIPTION
+category: Lectures
+date_due:
+  month: 12
+  day: 25
+  year: 2026
+  hour: 1400
+```
+
+</details>
+
 ## Trie - Not A Tree (but it is...)
 
 #### Due: N/A

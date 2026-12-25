@@ -3,16 +3,16 @@
 
 ```yaml
 is_due: false
-id: AVL
-name: AVL_Trees
+id: L01-AVL_Trees
+name: L01-AVL_Trees
 title: AVL Trees
 description: Trace rotations in C++ and compare tree heights with real word lists.
 category: Lectures
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 12
+  day: 25
+  year: 2026
+  hour: 1400
 ```
 
 </details>

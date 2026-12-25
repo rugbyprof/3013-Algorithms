@@ -3,11 +3,17 @@
 
 ```yaml
 is_due: false
-id: L00
-name: BinaryHeap
+id: L05-Binary_Heap
+name: L05-Binary_Heap
 title: Binary heaps and priority queues
-description: Represent a complete tree in an array; trace insertion, removal, and Floyd's O(n) build-heap algorithm.
+description: Represent a complete tree in an array; trace insertion, removal, and
+  Floyd's O(n) build-heap algorithm.
 category: Lectures
+date_due:
+  month: 12
+  day: 25
+  year: 2026
+  hour: 1400
 ```
 
 </details>

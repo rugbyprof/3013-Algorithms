@@ -1,3 +1,22 @@
+<details>
+<summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
+
+```yaml
+is_due: false
+id: L12-Hashing
+name: L12-Hashing
+title: NO TITLE
+description: NO DESCRIPTION
+category: Lectures
+date_due:
+  month: 12
+  day: 25
+  year: 2026
+  hour: 1400
+```
+
+</details>
+
 ## Hashing - Introduction to Hash Tables
 
 #### Due: N/A

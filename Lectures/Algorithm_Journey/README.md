@@ -3,16 +3,17 @@
 
 ```yaml
 is_due: false
-id: AJ
-name: Algorithm_Journey
+id: L02-Algorithm_Journey
+name: L02-Algorithm_Journey
 title: Algorithm Journey
-description: Compare algorithms and data structures by tracing the operations they support.
+description: Compare algorithms and data structures by tracing the operations they
+  support.
 category: Lectures
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 12
+  day: 25
+  year: 2026
+  hour: 1400
 ```
 
 </details>

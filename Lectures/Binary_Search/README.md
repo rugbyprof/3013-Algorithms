@@ -3,11 +3,17 @@
 
 ```yaml
 is_due: false
-id: L00
-name: Binary_Search
+id: L06-Binary_Search
+name: L06-Binary_Search
 title: Binary search
-description: Trace binary search with moving low, middle, and high pointers; compare it to linear search and implement it safely in C++.
+description: Trace binary search with moving low, middle, and high pointers; compare
+  it to linear search and implement it safely in C++.
 category: Lectures
+date_due:
+  month: 12
+  day: 25
+  year: 2026
+  hour: 1400
 ```
 
 </details>

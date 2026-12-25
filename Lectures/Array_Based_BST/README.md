@@ -3,16 +3,17 @@
 
 ```yaml
 is_due: false
-id: BST
-name: Array_Based_BST
+id: L03-Array_Based_BST
+name: L03-Array_Based_BST
 title: Binary search trees in an array
-description: Trace seven insertions and compare the space costs of different tree shapes.
+description: Trace seven insertions and compare the space costs of different tree
+  shapes.
 category: Lectures
 date_due:
-  month: null
-  day: null
-  year: null
-  hour: null
+  month: 12
+  day: 25
+  year: 2026
+  hour: 1400
 ```
 
 </details>

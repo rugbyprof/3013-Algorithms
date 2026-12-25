@@ -1,3 +1,22 @@
+<details>
+<summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
+
+```yaml
+is_due: false
+id: L15-ListVsArray
+name: L15-ListVsArray
+title: NO TITLE
+description: NO DESCRIPTION
+category: Lectures
+date_due:
+  month: 12
+  day: 25
+  year: 2026
+  hour: 1400
+```
+
+</details>
+
 ## Array vs Linked List - A comparison
 
 #### Due: N/A
