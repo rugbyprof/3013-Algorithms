@@ -23,11 +23,9 @@ make clean    # delete everything the build created
 Without `make`:
 
 ```bash
-g++ -std=c++17 main.cpp graphviz.cpp -o bst
+g++ -std=c++17 main.cpp -o bst
 ./bst
 ```
-
-The first compile takes a few seconds because `json.hpp` is very large.
 
 ## What's in the folder
 
@@ -35,9 +33,9 @@ The first compile takes a few seconds because `json.hpp` is very large.
 |---|---|
 | [main.cpp](./main.cpp) | The demo. Four functions, one for each part below. |
 | [Bst.hpp](./Bst.hpp) | The binary search tree. **This is the file to study.** |
-| [graphviz.h](./graphviz.h), [graphviz.cpp](./graphviz.cpp) | A helper class that writes a tree as text that Graphviz can draw. |
-| [json.hpp](./json.hpp) | A third-party JSON library used by the GraphViz class. You don't need to read it. |
-| [x11_colors.json](./x11_colors.json) | Color names the GraphViz class uses for validation. |
+| [graphviz.h](./graphviz.h) | Draws trees, linked lists, arrays, heaps, and hash tables. You can use it in your own programs. |
+| [GRAPHVIZ.md](./GRAPHVIZ.md) | How to use `graphviz.h`, with pictures. |
+| [graphviz_demo.cpp](./graphviz_demo.cpp) | A short example of each kind of drawing. Run it with `make demo`. |
 | [dictionary_balanced.txt](./dictionary_balanced.txt) | 128,325 words in a carefully chosen order. |
 | [Makefile](./Makefile) | Build instructions. |
 | [original/](./original/) | The earlier version of this example, kept for comparison. |
@@ -134,7 +132,7 @@ A traversal visits every node once. These three use the same three steps and dif
 
 Inorder comes out sorted because of the one rule: everything smaller is printed before the node, and everything larger is printed after it. This holds in every subtree.
 
-The class uses two of these for real work. The destructor's helper, `Clear`, is a postorder traversal, and `BuildGraphViz` is a preorder traversal.
+The class uses two of these for real work. The destructor's helper, `Clear`, is a postorder traversal, and the function that draws the tree in `graphviz.h` is a preorder traversal.
 
 ### Find
 
@@ -264,9 +262,12 @@ In your own code:
 Bst<string> tree({"mango", "cherry", "peach", "apple"});
 tree.PrintGraphViz();              // to the screen
 tree.SaveGraphViz("fruit.dot");    // to a file
+cout << tree.BuildGraphViz().link() << endl;  // a link that opens the picture
 ```
 
-Drawing is the fastest way to find a bug in tree code. Keep the trees small, though. The GraphViz class searches its whole list each time it adds something, and nobody can read a drawing with 128,325 nodes.
+Drawing is the fastest way to find a bug in tree code. Keep the trees small, though. Nobody can read a drawing with 128,325 nodes, so drawings stop at 500.
+
+The same header can draw linked lists, arrays, heaps, and hash tables from your own programs. See [GRAPHVIZ.md](./GRAPHVIZ.md).
 
 ## Mistakes to watch for
 

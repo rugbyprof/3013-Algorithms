@@ -9,81 +9,81 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 184)">
 <title>G</title>
 <polygon fill="white" stroke="none" points="-4,4 -4,-184 274,-184 274,4 -4,4"/>
-<!-- 50 -->
-<g id="50" class="node">
-<title>50</title>
+<!-- @1 -->
+<g id="node1" class="node">
+<title>@1</title>
 <ellipse fill="none" stroke="black" cx="135" cy="-162" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="135" y="-157.8" font-family="Times,serif" font-size="14.00">50</text>
 </g>
-<!-- 30 -->
-<g id="30" class="node">
-<title>30</title>
+<!-- @2 -->
+<g id="node2" class="node">
+<title>@2</title>
 <ellipse fill="none" stroke="black" cx="99" cy="-90" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="99" y="-85.8" font-family="Times,serif" font-size="14.00">30</text>
 </g>
-<!-- 50&#45;&gt;30 -->
+<!-- @1&#45;&gt;@2 -->
 <g id="edge1" class="edge">
-<title>50&#45;&gt;30</title>
+<title>@1&#45;&gt;@2</title>
 <path fill="none" stroke="blue" d="M126.65,-144.76C122.42,-136.55 117.19,-126.37 112.42,-117.09"/>
 <polygon fill="blue" stroke="blue" points="115.68,-115.79 108,-108.49 109.46,-118.99 115.68,-115.79"/>
 </g>
-<!-- 70 -->
-<g id="70" class="node">
-<title>70</title>
+<!-- @5 -->
+<g id="node5" class="node">
+<title>@5</title>
 <ellipse fill="none" stroke="black" cx="171" cy="-90" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="171" y="-85.8" font-family="Times,serif" font-size="14.00">70</text>
 </g>
-<!-- 50&#45;&gt;70 -->
-<g id="edge2" class="edge">
-<title>50&#45;&gt;70</title>
+<!-- @1&#45;&gt;@5 -->
+<g id="edge4" class="edge">
+<title>@1&#45;&gt;@5</title>
 <path fill="none" stroke="red" d="M143.35,-144.76C147.58,-136.55 152.81,-126.37 157.58,-117.09"/>
 <polygon fill="red" stroke="red" points="160.54,-118.99 162,-108.49 154.32,-115.79 160.54,-118.99"/>
 </g>
-<!-- 20 -->
-<g id="20" class="node">
-<title>20</title>
+<!-- @3 -->
+<g id="node3" class="node">
+<title>@3</title>
 <ellipse fill="black" stroke="black" cx="27" cy="-18" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="27" y="-13.8" font-family="Times,serif" font-size="14.00" fill="white">20</text>
 </g>
-<!-- 30&#45;&gt;20 -->
-<g id="edge3" class="edge">
-<title>30&#45;&gt;20</title>
+<!-- @2&#45;&gt;@3 -->
+<g id="edge2" class="edge">
+<title>@2&#45;&gt;@3</title>
 <path fill="none" stroke="blue" d="M84.08,-74.5C74.23,-64.92 61.14,-52.19 49.97,-41.34"/>
 <polygon fill="blue" stroke="blue" points="52.59,-39 42.98,-34.54 47.71,-44.02 52.59,-39"/>
 </g>
-<!-- 40 -->
-<g id="40" class="node">
-<title>40</title>
+<!-- @4 -->
+<g id="node4" class="node">
+<title>@4</title>
 <ellipse fill="black" stroke="black" cx="99" cy="-18" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="99" y="-13.8" font-family="Times,serif" font-size="14.00" fill="white">40</text>
 </g>
-<!-- 30&#45;&gt;40 -->
-<g id="edge4" class="edge">
-<title>30&#45;&gt;40</title>
+<!-- @2&#45;&gt;@4 -->
+<g id="edge3" class="edge">
+<title>@2&#45;&gt;@4</title>
 <path fill="none" stroke="red" d="M99,-71.7C99,-64.41 99,-55.73 99,-47.54"/>
 <polygon fill="red" stroke="red" points="102.5,-47.62 99,-37.62 95.5,-47.62 102.5,-47.62"/>
 </g>
-<!-- 60 -->
-<g id="60" class="node">
-<title>60</title>
+<!-- @6 -->
+<g id="node6" class="node">
+<title>@6</title>
 <ellipse fill="black" stroke="black" cx="171" cy="-18" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="171" y="-13.8" font-family="Times,serif" font-size="14.00" fill="white">60</text>
 </g>
-<!-- 70&#45;&gt;60 -->
+<!-- @5&#45;&gt;@6 -->
 <g id="edge5" class="edge">
-<title>70&#45;&gt;60</title>
+<title>@5&#45;&gt;@6</title>
 <path fill="none" stroke="blue" d="M171,-71.7C171,-64.41 171,-55.73 171,-47.54"/>
 <polygon fill="blue" stroke="blue" points="174.5,-47.62 171,-37.62 167.5,-47.62 174.5,-47.62"/>
 </g>
-<!-- 80 -->
-<g id="80" class="node">
-<title>80</title>
+<!-- @7 -->
+<g id="node7" class="node">
+<title>@7</title>
 <ellipse fill="black" stroke="black" cx="243" cy="-18" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="243" y="-13.8" font-family="Times,serif" font-size="14.00" fill="white">80</text>
 </g>
-<!-- 70&#45;&gt;80 -->
+<!-- @5&#45;&gt;@7 -->
 <g id="edge6" class="edge">
-<title>70&#45;&gt;80</title>
+<title>@5&#45;&gt;@7</title>
 <path fill="none" stroke="red" d="M185.92,-74.5C195.77,-64.92 208.86,-52.19 220.03,-41.34"/>
 <polygon fill="red" stroke="red" points="222.29,-44.02 227.02,-34.54 217.41,-39 222.29,-44.02"/>
 </g>

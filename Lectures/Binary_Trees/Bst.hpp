@@ -20,9 +20,7 @@
 #pragma once
 #include "graphviz.h"
 #include <algorithm>
-#include <fstream>
 #include <iostream>
-#include <sstream>
 #include <string>
 #include <vector>
 
@@ -51,8 +49,6 @@ private:
     void InOrder(Node<T> *) const;
     void PostOrder(Node<T> *) const;
     void Clear(Node<T> *&);
-    void BuildGraphViz(Node<T> *, GraphViz &) const;
-    static string ToString(const T &);
 
 public:
     Bst();
@@ -294,70 +290,21 @@ void Bst<T>::PostOrder(Node<T> *node) const {
 // Drawing the tree with GraphViz
 // ---------------------------------------------------------------------------
 
-// GraphViz names its nodes with strings, but our data might be an int.
-template <typename T>
-string Bst<T>::ToString(const T &value) {
-    ostringstream out;
-    out << value;
-    return out.str();
-}
-
+// GraphViz does all the work. It has to be called from inside the class because
+// root is private. See GRAPHVIZ.md.
 template <typename T>
 GraphViz Bst<T>::BuildGraphViz() const {
-    GraphViz G; // start fresh every time so deleted nodes don't linger
-    BuildGraphViz(root, G);
+    GraphViz G;
+    G.drawTree(root);
     return G;
-}
-
-// A preorder traversal that adds a node and the edges to its children.
-template <typename T>
-void Bst<T>::BuildGraphViz(Node<T> *node, GraphViz &G) const {
-    if (!node) {
-        return;
-    }
-
-    string id = ToString(node->data);
-    G.addNode(id);
-    G.addNodeStyle(id, "ordering", "out"); // draw left child on the left
-
-    if (!node->left && !node->right) { // leaf: white text on black
-        G.addNodeStyle(id, "style", "filled");
-        G.addNodeStyle(id, "fontcolor", "white");
-        return;
-    }
-
-    // Left then right. If one child is missing we draw a small dot in its
-    // place. Otherwise an only child is drawn straight down and you can't
-    // tell which side it is on.
-    for (bool goLeft : {true, false}) {
-        Node<T> *child = goLeft ? node->left : node->right;
-        string childId;
-        if (child) {
-            childId = ToString(child->data);
-        } else {
-            childId = string("NULL_") + (goLeft ? "left_" : "right_") + id;
-        }
-
-        G.addEdge(id, childId);
-        if (child) {
-            G.addEdgeStyle(id + "." + childId, "color", goLeft ? "blue" : "red");
-        } else {
-            G.addNodeStyle(childId, "shape", "point");
-        }
-    }
-
-    BuildGraphViz(node->left, G);
-    BuildGraphViz(node->right, G);
 }
 
 template <typename T>
 void Bst<T>::PrintGraphViz() const {
-    cout << BuildGraphViz().dumpGraph() << endl;
+    cout << BuildGraphViz() << endl;
 }
 
 template <typename T>
 bool Bst<T>::SaveGraphViz(const string &filename) const {
-    ofstream fout(filename);
-    fout << BuildGraphViz().dumpGraph();
-    return fout.good();
+    return BuildGraphViz().save(filename);
 }

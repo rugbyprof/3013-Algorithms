@@ -2,30 +2,30 @@
 #
 #   make        compile the program
 #   make run    compile (if needed) and run it
+#   make demo   compile and run the graphviz.h examples
 #   make clean  delete everything the build created
 
 CXX      = g++
 CXXFLAGS = -std=c++17 -Wall -g -O1
-TARGET   = bst
 
-all: $(TARGET)
+all: bst
 
-$(TARGET): main.o graphviz.o
-	$(CXX) $(CXXFLAGS) main.o graphviz.o -o $(TARGET)
+# Bst.hpp and graphviz.h aren't compiled by themselves. They are included by
+# the .cpp files, but we list them so a change to either one causes a rebuild.
+bst: main.cpp Bst.hpp graphviz.h
+	$(CXX) $(CXXFLAGS) main.cpp -o bst
 
-# Bst.hpp is a template, so it has no .o of its own. It is compiled as part
-# of main.cpp, which is why it is listed as a dependency here.
-main.o: main.cpp Bst.hpp graphviz.h json.hpp
-	$(CXX) $(CXXFLAGS) -c main.cpp
+graphviz_demo: graphviz_demo.cpp graphviz.h
+	$(CXX) $(CXXFLAGS) graphviz_demo.cpp -o graphviz_demo
 
-graphviz.o: graphviz.cpp graphviz.h json.hpp
-	$(CXX) $(CXXFLAGS) -c graphviz.cpp
+run: bst
+	./bst
 
-run: $(TARGET)
-	./$(TARGET)
+demo: graphviz_demo
+	./graphviz_demo
 
 clean:
-	rm -f *.o $(TARGET)
-	rm -rf output
+	rm -f bst graphviz_demo
+	rm -rf output *.dSYM
 
-.PHONY: all run clean
+.PHONY: all run demo clean

@@ -12,7 +12,6 @@
  */
 #include "Bst.hpp" // Bring in our BST
 #include <algorithm>
-#include <filesystem>
 #include <fstream>
 #include <iostream>
 #include <string>
@@ -39,9 +38,7 @@ void SaveDrawing(const Bst<T> &tree, const string &name) {
     string path = "output/" + name + ".dot";
     if (tree.SaveGraphViz(path)) {
         cout << "Saved " << path << endl;
-    } else {
-        cout << "Could not write " << path << endl;
-    }
+    } // if it fails, SaveGraphViz prints the reason
 }
 
 void Part1_SmallTree() {
@@ -143,8 +140,6 @@ void Part4_Dictionary(const string &filename) {
 }
 
 int main() {
-    filesystem::create_directories("output");
-
     Part1_SmallTree();
     Part2_Delete();
     Part3_InsertionOrder();

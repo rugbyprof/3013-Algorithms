@@ -1,88 +1,65 @@
-#include <iostream>
 #include <fstream>
+#include <iostream>
 #include <string>
 #include <vector>
 
-//http://www.webgraphviz.com/
+// http://www.webgraphviz.com/
 
 using namespace std;
 
-struct node
-{
+struct node {
     string data;
     node *left;
     node *right;
-    node()
-    {
+    node() {
         data = "";
         left = NULL;
         right = NULL;
     }
-    node(string w)
-    {
+    node(string w) {
         data = w;
         left = NULL;
         right = NULL;
     }
 };
 
-class BSTree
-{
-  private:
+class BSTree {
+private:
     node *root;
 
-    int count(node *root)
-    {
-        if (!root)
-        {
+    int count(node *root) {
+        if (!root) {
             return 0;
-        }
-        else
-        {
+        } else {
             return 1 + count(root->left) + count(root->right);
         }
     }
 
-    void insert(node *&root, node *&temp)
-    {
-        if (!root)
-        {
+    void insert(node *&root, node *&temp) {
+        if (!root) {
             root = temp;
-        }
-        else
-        {
-            if (temp->data < root->data)
-            {
+        } else {
+            if (temp->data < root->data) {
                 insert(root->left, temp);
-            }
-            else
-            {
+            } else {
                 insert(root->right, temp);
             }
         }
     }
 
-    void print_node(node *n, string label = "")
-    {
-        if (label != "")
-        {
+    void print_node(node *n, string label = "") {
+        if (label != "") {
             cout << "[" << label << "]";
         }
         cout << "[[" << n << "][" << n->data << "]]\n";
-        if (n->left)
-        {
+        if (n->left) {
             cout << "\t|-->[L][[" << n->left << "][" << n->left->data << "]]\n";
-        }
-        else
-        {
+        } else {
             cout << "\t\\-->[L][null]\n";
         }
-        if (n->right)
-        {
+        if (n->right) {
             cout << "\t\\-->[R][[" << n->right << "][" << n->right->data << "]]\n";
-        }
-        else
-        {
+        } else {
             cout << "\t\\-->[R][null]\n";
         }
     }
@@ -90,23 +67,17 @@ class BSTree
     /**
      * type = ['predecessor','successor']
      */
-    node *minValueNode(node *root)
-    {
+    node *minValueNode(node *root) {
         node *current = root;
 
-        if (root->right)
-        {
+        if (root->right) {
             current = root->right;
-            while (current->left != NULL)
-            {
+            while (current->left != NULL) {
                 current = current->left;
             }
-        }
-        else if (root->left)
-        {
+        } else if (root->left) {
             current = root->left;
-            while (current->right != NULL)
-            {
+            while (current->right != NULL) {
                 current = current->right;
             }
         }
@@ -114,32 +85,22 @@ class BSTree
         return current;
     }
 
-    node *deleteNode(node *&root, string key)
-    {
-        if (!root)
-        {
+    node *deleteNode(node *&root, string key) {
+        if (!root) {
             return NULL;
         }
-        if (key < root->data)
-        {
+        if (key < root->data) {
             cout << "going left" << endl;
             root->left = deleteNode(root->left, key);
-        }
-        else if (key > root->data)
-        {
+        } else if (key > root->data) {
             cout << "going right" << endl;
             root->right = deleteNode(root->right, key);
-        }
-        else
-        {
-            if (root->left == NULL)
-            {
+        } else {
+            if (root->left == NULL) {
                 node *temp = root->right;
                 delete root;
                 return temp;
-            }
-            else if (root->right == NULL)
-            {
+            } else if (root->right == NULL) {
                 node *temp = root->left;
                 delete root;
                 return temp;
@@ -160,38 +121,27 @@ class BSTree
         return root;
     }
 
-    int height(node *root)
-    {
-        if (!root)
-        {
+    int height(node *root) {
+        if (!root) {
             return 0;
-        }
-        else
-        {
+        } else {
             int left = height(root->left);
             int right = height(root->right);
-            if (left > right)
-            {
+            if (left > right) {
                 return left + 1;
-            }
-            else
-            {
+            } else {
                 return right + 1;
             }
         }
     }
 
     /* Print nodes at a given level */
-    void printGivenLevel(node *root, int level)
-    {
+    void printGivenLevel(node *root, int level) {
         if (root == NULL)
             return;
-        if (level == 1)
-        {
+        if (level == 1) {
             print_node(root);
-        }
-        else if (level > 1)
-        {
+        } else if (level > 1) {
             printGivenLevel(root->left, level - 1);
             printGivenLevel(root->right, level - 1);
         }
@@ -203,11 +153,9 @@ class BSTree
     // Recivies a node pointer to root and performs a simple recursive
     // tree traversal.
     //************************************************************************
-    void GraphVizGetIds(node *nodePtr, ofstream &VizOut)
-    {
+    void GraphVizGetIds(node *nodePtr, ofstream &VizOut) {
         static int NullCount = 0;
-        if (nodePtr)
-        {
+        if (nodePtr) {
             GraphVizGetIds(nodePtr->left, VizOut);
             VizOut << "node" << nodePtr->data
                    << "[label=\"" << nodePtr->data << "\\n"
@@ -216,14 +164,12 @@ class BSTree
                    //<<"Rt:"<<nodePtr->right<<"\\n"
                    //<<"Lt:"<<nodePtr->left<<"\\n"
                    << "\"]" << endl;
-            if (!nodePtr->left)
-            {
+            if (!nodePtr->left) {
                 NullCount++;
                 VizOut << "nnode" << NullCount << "[label=\"X\",shape=point,width=.15]" << endl;
             }
             GraphVizGetIds(nodePtr->right, VizOut);
-            if (!nodePtr->right)
-            {
+            if (!nodePtr->right) {
                 NullCount++;
                 VizOut << "nnode" << NullCount << "[label=\"X\",shape=point,width=.15]" << endl;
             }
@@ -236,17 +182,14 @@ class BSTree
     // Don't worry about what this method and the above method do, just
     // use the output as your told:)
     //************************************************************************
-    void GraphVizMakeConnections(node *nodePtr, ofstream &VizOut)
-    {
+    void GraphVizMakeConnections(node *nodePtr, ofstream &VizOut) {
         static int NullCount = 0;
-        if (nodePtr)
-        {
+        if (nodePtr) {
             GraphVizMakeConnections(nodePtr->left, VizOut);
             if (nodePtr->left)
                 VizOut << "node" << nodePtr->data << "->"
                        << "node" << nodePtr->left->data << endl;
-            else
-            {
+            else {
                 NullCount++;
                 VizOut << "node" << nodePtr->data << "->"
                        << "nnode" << NullCount << endl;
@@ -255,8 +198,7 @@ class BSTree
             if (nodePtr->right)
                 VizOut << "node" << nodePtr->data << "->"
                        << "node" << nodePtr->right->data << endl;
-            else
-            {
+            else {
                 NullCount++;
                 VizOut << "node" << nodePtr->data << "->"
                        << "nnode" << NullCount << endl;
@@ -266,65 +208,52 @@ class BSTree
         }
     }
 
-  public:
-    BSTree()
-    {
+public:
+    BSTree() {
         root = NULL;
     }
-    ~BSTree()
-    {
+    ~BSTree() {
     }
 
-    int count()
-    {
+    int count() {
         return count(root);
     }
 
-    void insert(string x)
-    {
+    void insert(string x) {
         node *temp = new node(x);
         insert(root, temp);
     }
 
-    void deleteNode(string key)
-    {
+    void deleteNode(string key) {
         deleteNode(root, key);
     }
 
-    void minValue()
-    {
+    void minValue() {
         print_node(minValueNode(root), "minVal");
     }
 
-    int height(string key = "")
-    {
-        if (key != "")
-        {
-            //find node
-        }
-        else
-        {
+    int height(string key = "") {
+        if (key != "") {
+            // find node
+        } else {
             return height(root);
         }
         return 0;
     }
 
-    string top()
-    {
+    string top() {
         if (root)
             return root->data;
         else
-            return 0;
+            return "0";
     }
 
     /* Function to line by line print level order traversal a tree*/
-    void printLevelOrder()
-    {
+    void printLevelOrder() {
         cout << "Begin Level Order===================\n";
         int h = height(root);
         int i;
-        for (i = 1; i <= h; i++)
-        {
+        for (i = 1; i <= h; i++) {
             printGivenLevel(root, i);
             cout << "\n";
         }
@@ -336,14 +265,13 @@ class BSTree
     // It then calls the above two graphviz methods to create a data file
     // that can be used to visualize your expression tree.
     //************************************************************************
-    void GraphVizOut(string filename)
-    {
+    void GraphVizOut(string filename) {
         ofstream VizOut;
         VizOut.open(filename);
-        VizOut<<"Digraph G {\n";
+        VizOut << "Digraph G {\n";
         GraphVizGetIds(root, VizOut);
         GraphVizMakeConnections(root, VizOut);
-        VizOut<<"}\n";
+        VizOut << "}\n";
         VizOut.close();
     }
 };

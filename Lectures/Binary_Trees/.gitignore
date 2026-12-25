@@ -1,5 +1,7 @@
 bst
+graphviz_demo
 *.o
+*.dSYM/
 a.out
 output/
 .DS_Store
