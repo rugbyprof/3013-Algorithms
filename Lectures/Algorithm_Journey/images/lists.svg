@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="386" viewBox="0 0 1160 386" role="img" aria-labelledby="desc"><title id="desc">The neighbors of C are A, D and E. The five lists contain ten neighbor entries.</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#79032b"/></marker></defs>
+<rect width="1160" height="386" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M103 192 L263 97" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M103 192 L263 287" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M263 97 L438 97" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M263 287 L438 97" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M263 287 L438 287" fill="none" stroke="#465b70" stroke-width="4"/>
+<circle cx="103" cy="192" r="34" fill="#e4ecf2"/>
+<text x="103" y="202.2051" fill="#17293b" font-weight="700" font-size="29.58" text-anchor="middle">A</text>
+<circle cx="263" cy="97" r="34" fill="#e4ecf2"/>
+<text x="263" y="107.2051" fill="#17293b" font-weight="700" font-size="29.58" text-anchor="middle">B</text>
+<circle cx="263" cy="287" r="34" fill="#ffc039"/>
+<text x="263" y="297.2051" fill="#17293b" font-weight="700" font-size="29.58" text-anchor="middle">C</text>
+<circle cx="438" cy="97" r="34" fill="#e4ecf2"/>
+<text x="438" y="107.2051" fill="#17293b" font-weight="700" font-size="29.58" text-anchor="middle">D</text>
+<circle cx="438" cy="287" r="34" fill="#e4ecf2"/>
+<text x="438" y="297.2051" fill="#17293b" font-weight="700" font-size="29.58" text-anchor="middle">E</text>
+<text x="265" y="32.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Undirected graph</text>
+<text x="851" y="32.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Adjacency lists</text>
+<text x="680" y="100.97" fill="#17293b" font-weight="600" font-size="26" text-anchor="middle">A</text>
+<rect x="721" y="65" width="82" height="54" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="763" y="100.28" fill="#17293b" font-weight="700" font-size="24" text-anchor="middle">B</text>
+<rect x="805" y="65" width="82" height="54" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="847" y="100.28" fill="#17293b" font-weight="700" font-size="24" text-anchor="middle">C</text>
+<text x="680" y="162.97" fill="#17293b" font-weight="600" font-size="26" text-anchor="middle">B</text>
+<rect x="721" y="127" width="82" height="54" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="763" y="162.28" fill="#17293b" font-weight="700" font-size="24" text-anchor="middle">A</text>
+<rect x="805" y="127" width="82" height="54" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="847" y="162.28" fill="#17293b" font-weight="700" font-size="24" text-anchor="middle">D</text>
+<text x="680" y="224.97" fill="#79032b" font-weight="600" font-size="26" text-anchor="middle">C</text>
+<rect x="721" y="189" width="82" height="54" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="763" y="224.28" fill="#17293b" font-weight="700" font-size="24" text-anchor="middle">A</text>
+<rect x="805" y="189" width="82" height="54" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="847" y="224.28" fill="#17293b" font-weight="700" font-size="24" text-anchor="middle">D</text>
+<rect x="889" y="189" width="82" height="54" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="931" y="224.28" fill="#17293b" font-weight="700" font-size="24" text-anchor="middle">E</text>
+<text x="680" y="286.97" fill="#17293b" font-weight="600" font-size="26" text-anchor="middle">D</text>
+<rect x="721" y="251" width="82" height="54" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="763" y="286.28" fill="#17293b" font-weight="700" font-size="24" text-anchor="middle">B</text>
+<rect x="805" y="251" width="82" height="54" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="847" y="286.28" fill="#17293b" font-weight="700" font-size="24" text-anchor="middle">C</text>
+<text x="680" y="348.97" fill="#17293b" font-weight="600" font-size="26" text-anchor="middle">E</text>
+<rect x="721" y="313" width="82" height="54" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="763" y="348.28" fill="#17293b" font-weight="700" font-size="24" text-anchor="middle">C</text>
+</g></svg>

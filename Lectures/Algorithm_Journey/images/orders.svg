@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="386" viewBox="0 0 1160 386" role="img" aria-labelledby="desc"><title id="desc">Newest first gives 5, 3, 8. Oldest first gives 8, 3, 5. Fewest pages first gives 3, 5, 8.</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#79032b"/></marker></defs>
+<rect width="1160" height="386" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="40.28" fill="#465b70" font-weight="700" font-size="24" text-anchor="start">Rule</text>
+<text x="611" y="40.28" fill="#465b70" font-weight="700" font-size="24" text-anchor="middle">First</text>
+<text x="810" y="40.28" fill="#465b70" font-weight="700" font-size="24" text-anchor="middle">Second</text>
+<text x="1009" y="40.28" fill="#465b70" font-weight="700" font-size="24" text-anchor="middle">Third</text>
+<text x="56" y="121.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="start">Undo last submission</text>
+<rect x="528.5" y="73" width="163" height="76" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="611" y="123.075" fill="#17293b" font-weight="700" font-size="35" text-anchor="middle">5</text>
+<rect x="727.5" y="73" width="163" height="76" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="810" y="123.075" fill="#17293b" font-weight="700" font-size="35" text-anchor="middle">3</text>
+<rect x="926.5" y="73" width="163" height="76" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="1009" y="123.075" fill="#17293b" font-weight="700" font-size="35" text-anchor="middle">8</text>
+<text x="56" y="219.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="start">First come, first served</text>
+<rect x="528.5" y="171" width="163" height="76" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="611" y="221.075" fill="#17293b" font-weight="700" font-size="35" text-anchor="middle">8</text>
+<rect x="727.5" y="171" width="163" height="76" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="810" y="221.075" fill="#17293b" font-weight="700" font-size="35" text-anchor="middle">3</text>
+<rect x="926.5" y="171" width="163" height="76" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="1009" y="221.075" fill="#17293b" font-weight="700" font-size="35" text-anchor="middle">5</text>
+<text x="56" y="317.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="start">Fewest pages first</text>
+<rect x="528.5" y="269" width="163" height="76" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="611" y="319.075" fill="#17293b" font-weight="700" font-size="35" text-anchor="middle">3</text>
+<rect x="727.5" y="269" width="163" height="76" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="810" y="319.075" fill="#17293b" font-weight="700" font-size="35" text-anchor="middle">5</text>
+<rect x="926.5" y="269" width="163" height="76" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="1009" y="319.075" fill="#17293b" font-weight="700" font-size="35" text-anchor="middle">8</text>
+</g></svg>

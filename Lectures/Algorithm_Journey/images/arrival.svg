@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="386" viewBox="0 0 1160 386" role="img" aria-labelledby="desc"><title id="desc">The first job has 8 pages, the second 3 pages and the third 5 pages.</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#79032b"/></marker></defs>
+<rect width="1160" height="386" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif">
+<text x="189" y="46.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">First job</text>
+<rect x="102.5" y="121" width="124" height="151" fill="#e4ecf2" stroke="#465b70" stroke-width="2"/>
+<rect x="109.5" y="115" width="124" height="151" fill="#e4ecf2" stroke="#465b70" stroke-width="2"/>
+<rect x="116.5" y="109" width="124" height="151" fill="#e4ecf2" stroke="#465b70" stroke-width="2"/>
+<rect x="123.5" y="103" width="124" height="151" fill="#e4ecf2" stroke="#465b70" stroke-width="2"/>
+<rect x="130.5" y="97" width="124" height="151" fill="#e4ecf2" stroke="#465b70" stroke-width="2"/>
+<rect x="137.5" y="91" width="124" height="151" fill="#e4ecf2" stroke="#465b70" stroke-width="2"/>
+<rect x="144.5" y="85" width="124" height="151" fill="#e4ecf2" stroke="#465b70" stroke-width="2"/>
+<rect x="151.5" y="79" width="124" height="151" fill="#ffffff" stroke="#465b70" stroke-width="2"/>
+<text x="213.5" y="170.975" fill="#79032b" font-weight="700" font-size="55" text-anchor="middle">8</text>
+<text x="189" y="325.005" fill="#17293b" font-weight="600" font-size="29" text-anchor="middle">8 pages</text>
+<text x="579" y="46.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Second job</text>
+<rect x="510" y="106" width="124" height="151" fill="#e4ecf2" stroke="#465b70" stroke-width="2"/>
+<rect x="517" y="100" width="124" height="151" fill="#e4ecf2" stroke="#465b70" stroke-width="2"/>
+<rect x="524" y="94" width="124" height="151" fill="#ffffff" stroke="#465b70" stroke-width="2"/>
+<text x="586" y="185.975" fill="#79032b" font-weight="700" font-size="55" text-anchor="middle">3</text>
+<text x="579" y="325.005" fill="#17293b" font-weight="600" font-size="29" text-anchor="middle">3 pages</text>
+<text x="969" y="46.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Third job</text>
+<rect x="893" y="112" width="124" height="151" fill="#e4ecf2" stroke="#465b70" stroke-width="2"/>
+<rect x="900" y="106" width="124" height="151" fill="#e4ecf2" stroke="#465b70" stroke-width="2"/>
+<rect x="907" y="100" width="124" height="151" fill="#e4ecf2" stroke="#465b70" stroke-width="2"/>
+<rect x="914" y="94" width="124" height="151" fill="#e4ecf2" stroke="#465b70" stroke-width="2"/>
+<rect x="921" y="88" width="124" height="151" fill="#ffffff" stroke="#465b70" stroke-width="2"/>
+<text x="983" y="179.975" fill="#79032b" font-weight="700" font-size="55" text-anchor="middle">5</text>
+<text x="969" y="325.005" fill="#17293b" font-weight="600" font-size="29" text-anchor="middle">5 pages</text>
+<path d="M384 22 L384 363" fill="none" stroke="#b6c6d3" stroke-width="1.5"/>
+<path d="M774 22 L774 363" fill="none" stroke="#b6c6d3" stroke-width="1.5"/>
+</g></svg>

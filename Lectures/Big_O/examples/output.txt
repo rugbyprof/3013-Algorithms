@@ -1,0 +1,12 @@
+key=12  found=true  comparisons=1
+key=25  found=true  comparisons=5
+key=10  found=false  comparisons=8
+n=4  ordered=16  unordered distinct indices=6
+n=8  ordered=64  unordered distinct indices=28
+n=16  ordered=256  unordered distinct indices=120
+n=100  ordered=10000  unordered distinct indices=4950
+n=1000  ordered=1000000  unordered distinct indices=499500
+fib(5)=5  calls=15
+fib(10)=55  calls=177
+fib(20)=6765  calls=21891
+fib(30)=832040  calls=2692537

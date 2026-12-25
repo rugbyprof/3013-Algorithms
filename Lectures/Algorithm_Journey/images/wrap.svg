@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="386" viewBox="0 0 1160 386" role="img" aria-labelledby="desc"><title id="desc">Indices 3, 4 and 0 hold 8, 3 and 5. Enqueue 2 at index 1 and remove 8 from index 3. The front advances to index 4.</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#79032b"/></marker></defs>
+<rect width="1160" height="386" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif">
+<text x="25" y="72.66" fill="#79032b" font-weight="700" font-size="28" text-anchor="start">Start</text>
+<rect x="238.5" y="29" width="111" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="295" y="73.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">5</text>
+<text x="295" y="126.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">0</text>
+<rect x="351.5" y="29" width="111" height="68" fill="#ffffff" stroke="#b6c6d3" stroke-width="2"/>
+<text x="408" y="73.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle"></text>
+<text x="408" y="126.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">1</text>
+<rect x="464.5" y="29" width="111" height="68" fill="#ffffff" stroke="#b6c6d3" stroke-width="2"/>
+<text x="521" y="73.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle"></text>
+<text x="521" y="126.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">2</text>
+<rect x="577.5" y="29" width="111" height="68" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="634" y="73.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">8</text>
+<text x="634" y="126.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">3</text>
+<rect x="690.5" y="29" width="111" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="747" y="73.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">3</text>
+<text x="747" y="126.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">4</text>
+<text x="858" y="54.625" fill="#17293b" font-weight="600" font-size="25" text-anchor="start">Front index 3</text>
+<text x="858" y="89.935" fill="#465b70" font-weight="500" font-size="23" text-anchor="start">Next write 1</text>
+<text x="25" y="198.66" fill="#79032b" font-weight="700" font-size="28" text-anchor="start">Add 2</text>
+<rect x="238.5" y="155" width="111" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="295" y="199.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">5</text>
+<text x="295" y="252.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">0</text>
+<rect x="351.5" y="155" width="111" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="408" y="199.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">2</text>
+<text x="408" y="252.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">1</text>
+<rect x="464.5" y="155" width="111" height="68" fill="#ffffff" stroke="#b6c6d3" stroke-width="2"/>
+<text x="521" y="199.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle"></text>
+<text x="521" y="252.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">2</text>
+<rect x="577.5" y="155" width="111" height="68" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="634" y="199.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">8</text>
+<text x="634" y="252.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">3</text>
+<rect x="690.5" y="155" width="111" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="747" y="199.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">3</text>
+<text x="747" y="252.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">4</text>
+<text x="858" y="180.625" fill="#17293b" font-weight="600" font-size="25" text-anchor="start">Front index 3</text>
+<text x="858" y="215.935" fill="#465b70" font-weight="500" font-size="23" text-anchor="start">Next write 2</text>
+<text x="25" y="324.66" fill="#79032b" font-weight="700" font-size="28" text-anchor="start">Remove 8</text>
+<rect x="238.5" y="281" width="111" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="295" y="325.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">5</text>
+<text x="295" y="378.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">0</text>
+<rect x="351.5" y="281" width="111" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="408" y="325.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">2</text>
+<text x="408" y="378.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">1</text>
+<rect x="464.5" y="281" width="111" height="68" fill="#ffffff" stroke="#b6c6d3" stroke-width="2"/>
+<text x="521" y="325.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle"></text>
+<text x="521" y="378.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">2</text>
+<rect x="577.5" y="281" width="111" height="68" fill="#ffffff" stroke="#b6c6d3" stroke-width="2"/>
+<text x="634" y="325.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle"></text>
+<text x="634" y="378.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">3</text>
+<rect x="690.5" y="281" width="111" height="68" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="747" y="325.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">3</text>
+<text x="747" y="378.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">4</text>
+<text x="858" y="306.625" fill="#17293b" font-weight="600" font-size="25" text-anchor="start">Front index 4</text>
+<text x="858" y="341.935" fill="#465b70" font-weight="500" font-size="23" text-anchor="start">Next write 2</text>
+</g></svg>

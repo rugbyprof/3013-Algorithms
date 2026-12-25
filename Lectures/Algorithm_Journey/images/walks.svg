@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="386" viewBox="0 0 1160 386" role="img" aria-labelledby="desc"><title id="desc">Visiting neighbors alphabetically from A gives BFS order A B C D E and recursive DFS order A B D C E.</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#79032b"/></marker></defs>
+<rect width="1160" height="386" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M103 192 L263 97" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M103 192 L263 287" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M263 97 L438 97" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M263 287 L438 97" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M263 287 L438 287" fill="none" stroke="#465b70" stroke-width="4"/>
+<circle cx="103" cy="192" r="34" fill="#79032b"/>
+<text x="103" y="202.2051" fill="#ffffff" font-weight="700" font-size="29.58" text-anchor="middle">A</text>
+<circle cx="263" cy="97" r="34" fill="#e4ecf2"/>
+<text x="263" y="107.2051" fill="#17293b" font-weight="700" font-size="29.58" text-anchor="middle">B</text>
+<circle cx="263" cy="287" r="34" fill="#e4ecf2"/>
+<text x="263" y="297.2051" fill="#17293b" font-weight="700" font-size="29.58" text-anchor="middle">C</text>
+<circle cx="438" cy="97" r="34" fill="#e4ecf2"/>
+<text x="438" y="107.2051" fill="#17293b" font-weight="700" font-size="29.58" text-anchor="middle">D</text>
+<circle cx="438" cy="287" r="34" fill="#e4ecf2"/>
+<text x="438" y="297.2051" fill="#17293b" font-weight="700" font-size="29.58" text-anchor="middle">E</text>
+<text x="265" y="32.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Start at A</text>
+<text x="848" y="74.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Breadth-first search</text>
+<rect x="603" y="92.5" width="92" height="79" fill="#79032b" stroke="none" stroke-width="2"/>
+<text x="650" y="142.695" fill="#ffffff" font-weight="700" font-size="31" text-anchor="middle">A</text>
+<rect x="703" y="92.5" width="92" height="79" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="750" y="142.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">B</text>
+<rect x="803" y="92.5" width="92" height="79" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="850" y="142.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">C</text>
+<rect x="903" y="92.5" width="92" height="79" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="950" y="142.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">D</text>
+<rect x="1003" y="92.5" width="92" height="79" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="1050" y="142.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">E</text>
+<text x="848" y="238.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Depth-first search</text>
+<rect x="603" y="256.5" width="92" height="79" fill="#79032b" stroke="none" stroke-width="2"/>
+<text x="650" y="306.695" fill="#ffffff" font-weight="700" font-size="31" text-anchor="middle">A</text>
+<rect x="703" y="256.5" width="92" height="79" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="750" y="306.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">B</text>
+<rect x="803" y="256.5" width="92" height="79" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="850" y="306.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">D</text>
+<rect x="903" y="256.5" width="92" height="79" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="950" y="306.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">C</text>
+<rect x="1003" y="256.5" width="92" height="79" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="1050" y="306.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">E</text>
+</g></svg>

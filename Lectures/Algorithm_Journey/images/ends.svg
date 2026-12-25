@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="386" viewBox="0 0 1160 386" role="img" aria-labelledby="desc"><title id="desc">Stack top is 5. Queue front is 8 and rear is 5.</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#79032b"/></marker></defs>
+<rect width="1160" height="386" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif">
+<text x="287" y="46.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Stack</text>
+<text x="869" y="46.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Queue</text>
+<path d="M580 22 L580 363" fill="none" stroke="#b6c6d3" stroke-width="1.5"/>
+<rect x="160" y="247" width="144" height="80" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="233" y="298.73" fill="#17293b" font-weight="700" font-size="34" text-anchor="middle">8</text>
+<rect x="160" y="162" width="144" height="80" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="233" y="213.73" fill="#17293b" font-weight="700" font-size="34" text-anchor="middle">3</text>
+<rect x="160" y="77" width="144" height="80" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="233" y="128.73" fill="#17293b" font-weight="700" font-size="34" text-anchor="middle">5</text>
+<path d="M327 117 L380 117" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="397" y="125.97" fill="#79032b" font-weight="700" font-size="26" text-anchor="start">Top</text>
+<rect x="653" y="174" width="142" height="80" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="725" y="225.73" fill="#17293b" font-weight="700" font-size="34" text-anchor="middle">8</text>
+<rect x="798" y="174" width="142" height="80" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="870" y="225.73" fill="#17293b" font-weight="700" font-size="34" text-anchor="middle">3</text>
+<rect x="943" y="174" width="142" height="80" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="1015" y="225.73" fill="#17293b" font-weight="700" font-size="34" text-anchor="middle">5</text>
+<text x="725" y="144.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Front</text>
+<text x="1015" y="144.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Rear</text>
+<text x="287" y="370.28" fill="#465b70" font-weight="600" font-size="24" text-anchor="middle">Remove the newest job</text>
+<text x="869" y="370.28" fill="#465b70" font-weight="600" font-size="24" text-anchor="middle">Remove the oldest job</text>
+</g></svg>

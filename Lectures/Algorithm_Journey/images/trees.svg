@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="386" viewBox="0 0 1160 386" role="img" aria-labelledby="desc"><title id="desc">Searching for 7 visits seven nodes in the chain and three nodes in the balanced BST.</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#79032b"/></marker></defs>
+<rect width="1160" height="386" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M579 22 L579 363" fill="none" stroke="#b6c6d3" stroke-width="1.5"/>
+<text x="276" y="38.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Insert in increasing order</text>
+<text x="865" y="38.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Insert the median first</text>
+<path d="M96 82 L157 121" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M157 121 L218 160" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M218 160 L279 199" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M279 199 L340 238" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M340 238 L401 277" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M401 277 L462 316" fill="none" stroke="#465b70" stroke-width="4"/>
+<circle cx="96" cy="82" r="25" fill="#79032b"/>
+<text x="96" y="89.50375" fill="#ffffff" font-weight="700" font-size="21.75" text-anchor="middle">1</text>
+<circle cx="157" cy="121" r="25" fill="#79032b"/>
+<text x="157" y="128.50375" fill="#ffffff" font-weight="700" font-size="21.75" text-anchor="middle">2</text>
+<circle cx="218" cy="160" r="25" fill="#79032b"/>
+<text x="218" y="167.50375" fill="#ffffff" font-weight="700" font-size="21.75" text-anchor="middle">3</text>
+<circle cx="279" cy="199" r="25" fill="#79032b"/>
+<text x="279" y="206.50375" fill="#ffffff" font-weight="700" font-size="21.75" text-anchor="middle">4</text>
+<circle cx="340" cy="238" r="25" fill="#79032b"/>
+<text x="340" y="245.50375" fill="#ffffff" font-weight="700" font-size="21.75" text-anchor="middle">5</text>
+<circle cx="401" cy="277" r="25" fill="#79032b"/>
+<text x="401" y="284.50375" fill="#ffffff" font-weight="700" font-size="21.75" text-anchor="middle">6</text>
+<circle cx="462" cy="316" r="25" fill="#ffc039"/>
+<text x="462" y="323.50375" fill="#17293b" font-weight="700" font-size="21.75" text-anchor="middle">7</text>
+<path d="M868 92 L741 198" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M868 92 L995 198" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M741 198 L678 303" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M741 198 L804 303" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M995 198 L932 303" fill="none" stroke="#465b70" stroke-width="4"/>
+<path d="M995 198 L1058 303" fill="none" stroke="#465b70" stroke-width="4"/>
+<circle cx="678" cy="303" r="31" fill="#e4ecf2"/>
+<text x="678" y="312.30465" fill="#17293b" font-weight="700" font-size="26.97" text-anchor="middle">1</text>
+<circle cx="741" cy="198" r="31" fill="#e4ecf2"/>
+<text x="741" y="207.30465" fill="#17293b" font-weight="700" font-size="26.97" text-anchor="middle">2</text>
+<circle cx="804" cy="303" r="31" fill="#e4ecf2"/>
+<text x="804" y="312.30465" fill="#17293b" font-weight="700" font-size="26.97" text-anchor="middle">3</text>
+<circle cx="868" cy="92" r="31" fill="#79032b"/>
+<text x="868" y="101.30465" fill="#ffffff" font-weight="700" font-size="26.97" text-anchor="middle">4</text>
+<circle cx="932" cy="303" r="31" fill="#e4ecf2"/>
+<text x="932" y="312.30465" fill="#17293b" font-weight="700" font-size="26.97" text-anchor="middle">5</text>
+<circle cx="995" cy="198" r="31" fill="#79032b"/>
+<text x="995" y="207.30465" fill="#ffffff" font-weight="700" font-size="26.97" text-anchor="middle">6</text>
+<circle cx="1058" cy="303" r="31" fill="#ffc039"/>
+<text x="1058" y="312.30465" fill="#17293b" font-weight="700" font-size="26.97" text-anchor="middle">7</text>
+<text x="280" y="374.625" fill="#465b70" font-weight="600" font-size="25" text-anchor="middle">7 comparisons</text>
+<text x="865" y="374.625" fill="#465b70" font-weight="600" font-size="25" text-anchor="middle">3 comparisons</text>
+</g></svg>

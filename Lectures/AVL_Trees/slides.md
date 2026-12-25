@@ -504,3 +504,15 @@ BF(50) is −2 and BF(20) is +1. This is a left-right case.
 **20** is the parent of 25. Inorder gives **10, 20, 25, 30, 50, 70**.
 
 <!-- 25 ends up under 20. Its keys are in sorted order and every node has balance factor −1, 0 or +1. Ask students to verify the two subtrees independently. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

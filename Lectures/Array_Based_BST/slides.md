@@ -342,3 +342,15 @@ Use at least 15 cells to store 19 as the left child of 23, or reject the inserti
 ![The path visits indices 1, 3 and 7. Index 14 is outside the array.](./images/binary_tree_array_limit.svg)
 
 <!-- No gold cell appears because no insertion took place. In C++, check the index against the container size before reading or writing. Ask why a heap avoids these gaps. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="386" viewBox="0 0 1160 386" role="img" aria-labelledby="desc"><title id="desc">Four inputs give 16 ordered pairs including self-pairs, or six pairs when each distinct pair is counted once.</title><rect width="100%" height="100%" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif"><text x="285" y="34.66" font-size="28" fill="#79032b" font-weight="700" text-anchor="middle">Ordered pairs</text>
+<rect x="35" y="65" width="119" height="60" fill="#ffc039"/>
+<text x="95" y="104.28" font-size="24" fill="#182637" font-weight="600" text-anchor="middle">(A, A)</text>
+<rect x="162" y="65" width="119" height="60" fill="#79032b"/>
+<text x="222" y="104.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(A, B)</text>
+<rect x="289" y="65" width="119" height="60" fill="#79032b"/>
+<text x="349" y="104.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(A, C)</text>
+<rect x="416" y="65" width="119" height="60" fill="#79032b"/>
+<text x="476" y="104.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(A, D)</text>
+<rect x="35" y="132" width="119" height="60" fill="#79032b"/>
+<text x="95" y="171.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(B, A)</text>
+<rect x="162" y="132" width="119" height="60" fill="#ffc039"/>
+<text x="222" y="171.28" font-size="24" fill="#182637" font-weight="600" text-anchor="middle">(B, B)</text>
+<rect x="289" y="132" width="119" height="60" fill="#79032b"/>
+<text x="349" y="171.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(B, C)</text>
+<rect x="416" y="132" width="119" height="60" fill="#79032b"/>
+<text x="476" y="171.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(B, D)</text>
+<rect x="35" y="199" width="119" height="60" fill="#79032b"/>
+<text x="95" y="238.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(C, A)</text>
+<rect x="162" y="199" width="119" height="60" fill="#79032b"/>
+<text x="222" y="238.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(C, B)</text>
+<rect x="289" y="199" width="119" height="60" fill="#ffc039"/>
+<text x="349" y="238.28" font-size="24" fill="#182637" font-weight="600" text-anchor="middle">(C, C)</text>
+<rect x="416" y="199" width="119" height="60" fill="#79032b"/>
+<text x="476" y="238.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(C, D)</text>
+<rect x="35" y="266" width="119" height="60" fill="#79032b"/>
+<text x="95" y="305.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(D, A)</text>
+<rect x="162" y="266" width="119" height="60" fill="#79032b"/>
+<text x="222" y="305.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(D, B)</text>
+<rect x="289" y="266" width="119" height="60" fill="#79032b"/>
+<text x="349" y="305.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(D, C)</text>
+<rect x="416" y="266" width="119" height="60" fill="#ffc039"/>
+<text x="476" y="305.28" font-size="24" fill="#182637" font-weight="600" text-anchor="middle">(D, D)</text>
+<text x="283" y="370.97" font-size="26" fill="#182637" font-weight="600" text-anchor="middle">4 × 4 = 16</text>
+<text x="860" y="34.66" font-size="28" fill="#79032b" font-weight="700" text-anchor="middle">Unique pairs</text>
+<rect x="610" y="65" width="119" height="60" fill="#e3ebf2"/>
+<rect x="737" y="65" width="119" height="60" fill="#79032b"/>
+<text x="797" y="104.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(A, B)</text>
+<rect x="864" y="65" width="119" height="60" fill="#79032b"/>
+<text x="924" y="104.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(A, C)</text>
+<rect x="991" y="65" width="119" height="60" fill="#79032b"/>
+<text x="1051" y="104.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(A, D)</text>
+<rect x="610" y="132" width="119" height="60" fill="#e3ebf2"/>
+<rect x="737" y="132" width="119" height="60" fill="#e3ebf2"/>
+<rect x="864" y="132" width="119" height="60" fill="#79032b"/>
+<text x="924" y="171.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(B, C)</text>
+<rect x="991" y="132" width="119" height="60" fill="#79032b"/>
+<text x="1051" y="171.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(B, D)</text>
+<rect x="610" y="199" width="119" height="60" fill="#e3ebf2"/>
+<rect x="737" y="199" width="119" height="60" fill="#e3ebf2"/>
+<rect x="864" y="199" width="119" height="60" fill="#e3ebf2"/>
+<rect x="991" y="199" width="119" height="60" fill="#79032b"/>
+<text x="1051" y="238.28" font-size="24" fill="white" font-weight="600" text-anchor="middle">(C, D)</text>
+<rect x="610" y="266" width="119" height="60" fill="#e3ebf2"/>
+<rect x="737" y="266" width="119" height="60" fill="#e3ebf2"/>
+<rect x="864" y="266" width="119" height="60" fill="#e3ebf2"/>
+<rect x="991" y="266" width="119" height="60" fill="#e3ebf2"/>
+<text x="858" y="370.97" font-size="26" fill="#182637" font-weight="600" text-anchor="middle">4 × 3 ÷ 2 = 6</text>
+<path d="M580 15 L580 374" stroke="#c7d3dc" stroke-width="2"/>
+</g></svg>

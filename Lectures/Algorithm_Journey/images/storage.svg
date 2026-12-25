@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="386" viewBox="0 0 1160 386" role="img" aria-labelledby="desc"><title id="desc">Index 3 reaches 12 directly in an array. A linked list requires three hops from the head.</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#79032b"/></marker></defs>
+<rect width="1160" height="386" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif">
+<text x="35" y="90.66" fill="#79032b" font-weight="700" font-size="28" text-anchor="start">Array</text>
+<rect x="262" y="47" width="154" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="340" y="91.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">3</text>
+<text x="340" y="144.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">0</text>
+<rect x="418" y="47" width="154" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="496" y="91.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">5</text>
+<text x="496" y="144.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">1</text>
+<rect x="574" y="47" width="154" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="652" y="91.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">8</text>
+<text x="652" y="144.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">2</text>
+<rect x="730" y="47" width="154" height="68" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="808" y="91.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">12</text>
+<text x="808" y="144.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">3</text>
+<rect x="886" y="47" width="154" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="964" y="91.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">17</text>
+<text x="964" y="144.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">4</text>
+<text x="35" y="273.66" fill="#79032b" font-weight="700" font-size="28" text-anchor="start">Linked list</text>
+<rect x="247" y="230" width="110" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="303" y="274.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">3</text>
+<path d="M361 264 L427 264" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="433" y="230" width="110" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="489" y="274.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">5</text>
+<path d="M547 264 L613 264" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="619" y="230" width="110" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="675" y="274.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">8</text>
+<path d="M733 264 L799 264" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="805" y="230" width="110" height="68" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="861" y="274.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">12</text>
+<path d="M919 264 L985 264" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="991" y="230" width="110" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="1047" y="274.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">17</text>
+<text x="644" y="360.625" fill="#465b70" font-weight="600" font-size="25" text-anchor="middle">Following three links from the head reaches the fourth value.</text>
+</g></svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="386" viewBox="0 0 1160 386" role="img" aria-labelledby="desc"><title id="desc">With a pointer to node 5, link a new node 6 to node 8, then link 5 to 6.</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#79032b"/></marker></defs>
+<rect width="1160" height="386" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif">
+<text x="110" y="93.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Before</text>
+<text x="110" y="281.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">After</text>
+<rect x="244" y="47" width="108" height="76" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="299" y="95.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">3</text>
+<path d="M358 85 L427 85" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="435" y="47" width="108" height="76" fill="#79032b" stroke="none" stroke-width="2"/>
+<text x="490" y="95.695" fill="#ffffff" font-weight="700" font-size="31" text-anchor="middle">5</text>
+<path d="M549 85 L809 85" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="817" y="47" width="108" height="76" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="872" y="95.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">8</text>
+<path d="M931 85 L1000 85" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1008" y="47" width="108" height="76" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="1063" y="95.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">12</text>
+<rect x="244" y="235" width="108" height="76" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="299" y="283.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">3</text>
+<path d="M358 273 L427 273" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="435" y="235" width="108" height="76" fill="#79032b" stroke="none" stroke-width="2"/>
+<text x="490" y="283.695" fill="#ffffff" font-weight="700" font-size="31" text-anchor="middle">5</text>
+<path d="M549 273 L618 273" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="626" y="235" width="108" height="76" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="681" y="283.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">6</text>
+<path d="M740 273 L809 273" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="817" y="235" width="108" height="76" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="872" y="283.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">8</text>
+<path d="M931 273 L1000 273" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1008" y="235" width="108" height="76" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="1063" y="283.695" fill="#17293b" font-weight="700" font-size="31" text-anchor="middle">12</text>
+<text x="681" y="189.28" fill="#465b70" font-weight="600" font-size="24" text-anchor="middle">Save the link to 8 before changing the link from 5.</text>
+</g></svg>

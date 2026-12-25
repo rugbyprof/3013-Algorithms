@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="360" viewBox="0 0 1160 360" role="img" aria-labelledby="desc"><title id="desc">Five halvings take a candidate range from 32 positions to one. The final position may still need a test.</title><rect width="100%" height="100%" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif"><text x="136" y="38.935" font-size="23" fill="#486071" font-weight="600" text-anchor="end">Step 0</text>
+<rect x="183" y="14" width="800" height="35" fill="#79032b"/>
+<text x="996" y="39.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">32</text>
+<text x="136" y="96.935" font-size="23" fill="#486071" font-weight="600" text-anchor="end">Step 1</text>
+<rect x="183" y="72" width="400" height="35" fill="#79032b"/>
+<text x="596" y="97.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">16</text>
+<text x="136" y="154.935" font-size="23" fill="#486071" font-weight="600" text-anchor="end">Step 2</text>
+<rect x="183" y="130" width="200" height="35" fill="#79032b"/>
+<text x="396" y="155.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">8</text>
+<text x="136" y="212.935" font-size="23" fill="#486071" font-weight="600" text-anchor="end">Step 3</text>
+<rect x="183" y="188" width="100" height="35" fill="#79032b"/>
+<text x="296" y="213.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">4</text>
+<text x="136" y="270.935" font-size="23" fill="#486071" font-weight="600" text-anchor="end">Step 4</text>
+<rect x="183" y="246" width="50" height="35" fill="#79032b"/>
+<text x="246" y="271.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">2</text>
+<text x="136" y="328.935" font-size="23" fill="#486071" font-weight="600" text-anchor="end">Step 5</text>
+<rect x="183" y="304" width="25" height="35" fill="#ffc039"/>
+<text x="221" y="329.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">1</text>
+</g></svg>

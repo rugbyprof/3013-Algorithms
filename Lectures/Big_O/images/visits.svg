@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="360" viewBox="0 0 1160 360" role="img" aria-labelledby="desc"><title id="desc">One visit to the first element versus eight visits to the full array.</title><rect width="100%" height="100%" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif"><text x="12" y="92.625" font-size="25" fill="#182637" font-weight="700" text-anchor="start">First item</text>
+<rect x="229" y="49" width="85" height="70" fill="#79032b"/>
+<text x="272" y="94.35" font-size="30" fill="white" font-weight="600" text-anchor="middle">12</text>
+<rect x="319" y="49" width="85" height="70" fill="#e3ebf2"/>
+<text x="362" y="94.35" font-size="30" fill="#182637" font-weight="600" text-anchor="middle">7</text>
+<rect x="409" y="49" width="85" height="70" fill="#e3ebf2"/>
+<text x="452" y="94.35" font-size="30" fill="#182637" font-weight="600" text-anchor="middle">19</text>
+<rect x="499" y="49" width="85" height="70" fill="#e3ebf2"/>
+<text x="542" y="94.35" font-size="30" fill="#182637" font-weight="600" text-anchor="middle">4</text>
+<rect x="589" y="49" width="85" height="70" fill="#e3ebf2"/>
+<text x="632" y="94.35" font-size="30" fill="#182637" font-weight="600" text-anchor="middle">25</text>
+<rect x="679" y="49" width="85" height="70" fill="#e3ebf2"/>
+<text x="722" y="94.35" font-size="30" fill="#182637" font-weight="600" text-anchor="middle">9</text>
+<rect x="769" y="49" width="85" height="70" fill="#e3ebf2"/>
+<text x="812" y="94.35" font-size="30" fill="#182637" font-weight="600" text-anchor="middle">14</text>
+<rect x="859" y="49" width="85" height="70" fill="#e3ebf2"/>
+<text x="902" y="94.35" font-size="30" fill="#182637" font-weight="600" text-anchor="middle">6</text>
+<text x="1147" y="92.28" font-size="24" fill="#486071" font-weight="600" text-anchor="end">1 visit</text>
+<text x="12" y="245.625" font-size="25" fill="#182637" font-weight="700" text-anchor="start">All items</text>
+<rect x="229" y="202" width="85" height="70" fill="#79032b"/>
+<text x="272" y="247.35" font-size="30" fill="white" font-weight="600" text-anchor="middle">12</text>
+<rect x="319" y="202" width="85" height="70" fill="#79032b"/>
+<text x="362" y="247.35" font-size="30" fill="white" font-weight="600" text-anchor="middle">7</text>
+<rect x="409" y="202" width="85" height="70" fill="#79032b"/>
+<text x="452" y="247.35" font-size="30" fill="white" font-weight="600" text-anchor="middle">19</text>
+<rect x="499" y="202" width="85" height="70" fill="#79032b"/>
+<text x="542" y="247.35" font-size="30" fill="white" font-weight="600" text-anchor="middle">4</text>
+<rect x="589" y="202" width="85" height="70" fill="#79032b"/>
+<text x="632" y="247.35" font-size="30" fill="white" font-weight="600" text-anchor="middle">25</text>
+<rect x="679" y="202" width="85" height="70" fill="#79032b"/>
+<text x="722" y="247.35" font-size="30" fill="white" font-weight="600" text-anchor="middle">9</text>
+<rect x="769" y="202" width="85" height="70" fill="#79032b"/>
+<text x="812" y="247.35" font-size="30" fill="white" font-weight="600" text-anchor="middle">14</text>
+<rect x="859" y="202" width="85" height="70" fill="#79032b"/>
+<text x="902" y="247.35" font-size="30" fill="white" font-weight="600" text-anchor="middle">6</text>
+<text x="1147" y="245.28" font-size="24" fill="#486071" font-weight="600" text-anchor="end">8 visits</text>
+<text x="584" y="332.28" font-size="24" fill="#486071" font-weight="600" text-anchor="middle">One array, two different amounts of work</text>
+</g></svg>

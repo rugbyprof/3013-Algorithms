@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="506" viewBox="0 0 1160 506" role="img" aria-labelledby="desc"><title id="desc">Eight growth functions on a log scale, with values shown at n equal to ten.</title><rect width="100%" height="100%" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif"><text x="8" y="27.935" font-size="23" fill="#486071" font-weight="600" text-anchor="start">Work units on a logarithmic scale</text>
+<path d="M90 423 L740 423" stroke="#c7d3dc" stroke-width="1.5"/>
+<text x="75" y="430.245" font-size="21" fill="#486071" font-weight="500" text-anchor="end">1</text>
+<path d="M90 370.85714285714283 L740 370.85714285714283" stroke="#c7d3dc" stroke-width="1.5"/>
+<text x="75" y="378.10214285714284" font-size="21" fill="#486071" font-weight="500" text-anchor="end">10</text>
+<path d="M90 318.7142857142857 L740 318.7142857142857" stroke="#c7d3dc" stroke-width="1.5"/>
+<text x="75" y="325.9592857142857" font-size="21" fill="#486071" font-weight="500" text-anchor="end">100</text>
+<path d="M90 266.57142857142856 L740 266.57142857142856" stroke="#c7d3dc" stroke-width="1.5"/>
+<text x="75" y="273.81642857142856" font-size="21" fill="#486071" font-weight="500" text-anchor="end">1000</text>
+<path d="M90 214.42857142857142 L740 214.42857142857142" stroke="#c7d3dc" stroke-width="1.5"/>
+<text x="75" y="221.67357142857142" font-size="21" fill="#486071" font-weight="500" text-anchor="end">10⁴</text>
+<path d="M90 162.28571428571428 L740 162.28571428571428" stroke="#c7d3dc" stroke-width="1.5"/>
+<text x="75" y="169.53071428571428" font-size="21" fill="#486071" font-weight="500" text-anchor="end">10⁵</text>
+<path d="M90 110.14285714285717 L740 110.14285714285717" stroke="#c7d3dc" stroke-width="1.5"/>
+<text x="75" y="117.38785714285717" font-size="21" fill="#486071" font-weight="500" text-anchor="end">10⁶</text>
+<path d="M90 58 L740 58" stroke="#c7d3dc" stroke-width="1.5"/>
+<text x="75" y="65.245" font-size="21" fill="#486071" font-weight="500" text-anchor="end">10⁷</text>
+<text x="90" y="455.245" font-size="21" fill="#486071" font-weight="600" text-anchor="middle">2</text>
+<text x="171.25" y="455.245" font-size="21" fill="#486071" font-weight="600" text-anchor="middle">3</text>
+<text x="252.5" y="455.245" font-size="21" fill="#486071" font-weight="600" text-anchor="middle">4</text>
+<text x="333.75" y="455.245" font-size="21" fill="#486071" font-weight="600" text-anchor="middle">5</text>
+<text x="415" y="455.245" font-size="21" fill="#486071" font-weight="600" text-anchor="middle">6</text>
+<text x="496.25" y="455.245" font-size="21" fill="#486071" font-weight="600" text-anchor="middle">7</text>
+<text x="577.5" y="455.245" font-size="21" fill="#486071" font-weight="600" text-anchor="middle">8</text>
+<text x="658.75" y="455.245" font-size="21" fill="#486071" font-weight="600" text-anchor="middle">9</text>
+<text x="740" y="455.245" font-size="21" fill="#486071" font-weight="600" text-anchor="middle">10</text>
+<text x="415" y="492.59" font-size="22" fill="#486071" font-weight="600" text-anchor="middle">Input size (n)</text>
+<text x="813" y="35.59" font-size="22" fill="#486071" font-weight="600" text-anchor="start">Function</text>
+<text x="1146" y="35.59" font-size="22" fill="#486071" font-weight="600" text-anchor="end">n = 10</text>
+<polyline points="90,423 171.25,423 252.5,423 333.75,423 415,423 496.25,423 577.5,423 658.75,423 740,423" stroke="#56657a" stroke-width="4" fill="none"/><path d="M812 77 L848 77" stroke="#56657a" stroke-width="5"/>
+<text x="863" y="85.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">1</text>
+<text x="1148" y="84.935" font-size="23" fill="#182637" font-weight="600" text-anchor="end">1</text>
+<polyline points="90,423 171.25,412.5704382991171 252.5,407.3034359403781 333.75,403.9236000353167 415,401.4934571053145 496.25,399.62449677478014 577.5,398.1215345753319 658.75,396.8738742394952 740,395.8132238437388" stroke="#007e70" stroke-width="4" fill="none"/><path d="M812 130 L848 130" stroke="#007e70" stroke-width="5"/>
+<text x="863" y="138.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">log₂ n</text>
+<text x="1148" y="137.935" font-size="23" fill="#182637" font-weight="600" text-anchor="end">3.32</text>
+<polyline points="90,407.3034359403781 171.25,398.1215345753319 252.5,391.6068718807562 333.75,386.5537069167647 415,382.42497051571 496.25,378.93417362782805 577.5,375.9103078211344 658.75,373.24306915066376 740,370.85714285714283" stroke="#195ac4" stroke-width="4" fill="none"/><path d="M812 183 L848 183" stroke="#195ac4" stroke-width="5"/>
+<text x="863" y="191.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">n</text>
+<text x="1148" y="190.935" font-size="23" fill="#182637" font-weight="600" text-anchor="end">10</text>
+<polyline points="90,407.3034359403781 171.25,387.69197287444894 252.5,375.9103078211344 333.75,367.47730695208145 415,360.91842762102453 496.25,355.5586704026082 577.5,351.03184239646623 658.75,347.116943390159 740,343.67036670088163" stroke="#7536a6" stroke-width="4" fill="none"/><path d="M812 236 L848 236" stroke="#7536a6" stroke-width="5"/>
+<text x="863" y="244.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">n log₂ n</text>
+<text x="1148" y="243.935" font-size="23" fill="#182637" font-weight="600" text-anchor="end">33.22</text>
+<polyline points="90,391.6068718807562 171.25,373.24306915066376 252.5,360.2137437615125 333.75,350.10741383352945 415,341.84994103142003 496.25,334.8683472556561 577.5,328.82061564226876 658.75,323.4861383013275 740,318.7142857142857" stroke="#af5200" stroke-width="4" fill="none"/><path d="M812 289 L848 289" stroke="#af5200" stroke-width="5"/>
+<text x="863" y="297.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">n²</text>
+<text x="1148" y="296.935" font-size="23" fill="#182637" font-weight="600" text-anchor="end">100</text>
+<polyline points="90,375.9103078211344 171.25,348.36460372599566 252.5,328.82061564226876 333.75,313.66112075029423 415,301.27491154713005 496.25,290.80252088348414 577.5,281.7309234634031 658.75,273.72920745199133 740,266.57142857142856" stroke="#b51e59" stroke-width="4" fill="none"/><path d="M812 342 L848 342" stroke="#b51e59" stroke-width="5"/>
+<text x="863" y="350.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">n³</text>
+<text x="1148" y="349.935" font-size="23" fill="#182637" font-weight="600" text-anchor="end">1,000</text>
+<polyline points="90,391.6068718807562 171.25,375.9103078211344 252.5,360.2137437615125 333.75,344.5171797018906 415,328.82061564226876 496.25,313.12405158264687 577.5,297.427487523025 658.75,281.7309234634031 740,266.0343594037812" stroke="#007a9a" stroke-width="4" fill="none"/><path d="M812 395 L848 395" stroke="#007a9a" stroke-width="5"/>
+<text x="863" y="403.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">2ⁿ</text>
+<text x="1148" y="402.935" font-size="23" fill="#182637" font-weight="600" text-anchor="end">1,024</text>
+<polyline points="90,407.3034359403781 171.25,382.42497051571 252.5,351.03184239646623 333.75,314.585549313231 415,274.010519828941 496.25,229.94469345676904 577.5,182.85500127790343 658.75,133.09807042856715 740,80.95521328571004" stroke="#650c28" stroke-width="4" fill="none"/><path d="M812 448 L848 448" stroke="#650c28" stroke-width="5"/>
+<text x="863" y="456.28" font-size="24" fill="#182637" font-weight="700" text-anchor="start">n!</text>
+<text x="1148" y="455.935" font-size="23" fill="#182637" font-weight="600" text-anchor="end">3,628,800</text>
+</g></svg>

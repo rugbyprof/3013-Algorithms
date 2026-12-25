@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="386" viewBox="0 0 1160 386" role="img" aria-labelledby="desc"><title id="desc">To insert 6 at index 2, shift 12 and 8 one position right.</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#79032b"/></marker></defs>
+<rect width="1160" height="386" fill="white"/><g font-family="Arial, Liberation Sans, sans-serif">
+<text x="135" y="86.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">Before</text>
+<text x="135" y="279.625" fill="#79032b" font-weight="700" font-size="25" text-anchor="middle">After</text>
+<rect x="272" y="44" width="154" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="350" y="88.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">3</text>
+<text x="350" y="141.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">0</text>
+<rect x="428" y="44" width="154" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="506" y="88.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">5</text>
+<text x="506" y="141.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">1</text>
+<rect x="584" y="44" width="154" height="68" fill="#79032b" stroke="none" stroke-width="2"/>
+<text x="662" y="88.35" fill="#ffffff" font-weight="700" font-size="30" text-anchor="middle">8</text>
+<text x="662" y="141.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">2</text>
+<rect x="740" y="44" width="154" height="68" fill="#79032b" stroke="none" stroke-width="2"/>
+<text x="818" y="88.35" fill="#ffffff" font-weight="700" font-size="30" text-anchor="middle">12</text>
+<text x="818" y="141.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">3</text>
+<rect x="896" y="44" width="154" height="68" fill="#ffffff" stroke="#b6c6d3" stroke-width="2"/>
+<text x="974" y="88.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle"></text>
+<text x="974" y="141.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">4</text>
+<rect x="272" y="237" width="154" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="350" y="281.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">3</text>
+<text x="350" y="334.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">0</text>
+<rect x="428" y="237" width="154" height="68" fill="#e4ecf2" stroke="none" stroke-width="2"/>
+<text x="506" y="281.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">5</text>
+<text x="506" y="334.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">1</text>
+<rect x="584" y="237" width="154" height="68" fill="#ffc039" stroke="none" stroke-width="2"/>
+<text x="662" y="281.35" fill="#17293b" font-weight="700" font-size="30" text-anchor="middle">6</text>
+<text x="662" y="334.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">2</text>
+<rect x="740" y="237" width="154" height="68" fill="#79032b" stroke="none" stroke-width="2"/>
+<text x="818" y="281.35" fill="#ffffff" font-weight="700" font-size="30" text-anchor="middle">8</text>
+<text x="818" y="334.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">3</text>
+<rect x="896" y="237" width="154" height="68" fill="#79032b" stroke="none" stroke-width="2"/>
+<text x="974" y="281.35" fill="#ffffff" font-weight="700" font-size="30" text-anchor="middle">12</text>
+<text x="974" y="334.59" fill="#465b70" font-weight="500" font-size="22" text-anchor="middle">4</text>
+<path d="M662 152 L818 226" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M818 152 L974 226" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="658" y="368.625" fill="#465b70" font-weight="600" font-size="25" text-anchor="middle">Move 12 first, then 8. Write 6 into index 2.</text>
+</g></svg>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Big O · Growth explorer</title>
+<script>if (window.parent!==window) document.documentElement.classList.add('embedded')</script>
+<style>
+:root{--ink:#142839;--wine:#79032b;--muted:#486071;--line:#d5e0e6;--pale:#f3f6f8;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f3f5f7}
+*{box-sizing:border-box}
+body{max-width:1360px;margin:0 auto;padding:clamp(12px,3vw,45px)}
+header{margin:0 0 1.5rem}h1{letter-spacing:-.04em;font-size:clamp(28px,4vw,56px);margin:.2em 0;color:var(--wine)}
+header b{color:var(--muted);font-size:15px;letter-spacing:.08em}
+header p,footer{font-size:clamp(16px,1.5vw,21px);line-height:1.45;margin:.4em 0}
+main{background:white;border-radius:12px;box-shadow:0 2px 15px #1025350e;padding:clamp(10px,2vw,26px)}
+#bar,.row,.group,.reading,.slider{display:flex;align-items:center}
+#bar,.row{justify-content:space-between}
+#bar{margin-bottom:12px;gap:10px;flex-wrap:wrap}
+.group{gap:6px;flex-wrap:wrap}
+button,select,input{font:inherit;cursor:pointer;color:var(--ink);accent-color:var(--wine)}
+select,button{background:white;border:1px solid #b7c8d2;border-radius:7px;font-size:18px;font-weight:600;padding:9px 14px;line-height:1.15}
+button[aria-pressed=true]{background:var(--wine);color:white;border-color:var(--wine)}
+button:hover,select:hover{border-color:var(--wine);box-shadow:0 0 0 1px var(--wine)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #26799f;outline-offset:2px}
+.group>span,.group>label{font-size:18px;font-weight:600;margin-right:4px}
+#layout{display:grid;grid-template-columns: minmax(0,1fr) 30%;align-items:start;gap:22px}
+#plot{width:100%;display:block;touch-action:none;cursor:crosshair}
+#chart{min-width:0}
+#plot text{fill:var(--muted);font-family:Arial,Helvetica,sans-serif}
+#values{font-size:20px;font-variant-numeric:tabular-nums}
+.row{width:100%;height:43px;border-bottom:1px solid var(--line);gap:5px}
+.row:first-child{height:36px;font-size:17px;color:var(--muted);font-weight:700}
+label.row{cursor:pointer}
+.row input{width:19px;height:19px;margin:0 9px 0 0;accent-color:var(--c)}
+.row:has(input:disabled){cursor:default}
+.row:has(input:not(:checked)) {color:#60717c}
+.reading{font-weight:700;white-space:nowrap}
+.reading i{height:5px;width:22px;border-radius:2px;background:var(--c);margin-right:9px}
+output{font-weight:600}
+#actions{display:flex;gap:6px;margin-top:10px}
+#actions button{padding:7px 12px;flex:auto;font-size:16px}
+.slider{gap:14px;padding:0 12px 0 15px;height:50px;background:#f3f6f8;border-radius:8px}
+.slider b{color:var(--wine);font-size:24px;white-space:nowrap;min-width:90px}
+.slider input{flex:1;min-width:50px;height:26px;width:100%}
+.slider button{font-size:18px;padding:6px 12px}
+footer{margin:1.3rem 0;color:#354d5f}footer strong{color:var(--wine)}
+.embedded,.embedded body{background:white;padding:0;margin:0;overflow:hidden}
+.embedded main{box-shadow:none;padding:0}
+.embedded header,.embedded footer{display:none}
+@media(max-width:1000px){#layout{grid-template-columns:1fr 33%;gap:14px}.row{height:36px}#values{font-size:17px}button,select,.group>span,.group>label{font-size:16px}#bar{margin-bottom:6px}.row:first-child{font-size:15px}.reading i{width:14px}}
+@media(max-width:800px){#layout{display:block}button,select{font-size:15px;padding:7px 10px}#values{margin-top:14px}.row{height:39px}#bar{display:grid;gap:9px}.slider{gap:6px;padding:0 5px}.slider b{font-size:19px;min-width:65px}.slider button{font-size:15px;padding:7px}.group>span,.group>label{font-size:15px}}
+button:disabled{opacity:.55;cursor:default}
+</style>
+</head><body>
+<header><b>CMPS 3013 &nbsp; / &nbsp; ADVANCED STRUCTURES AND ALGORITHMS</b>
+<h1>Big O growth explorer</h1>
+<p>Move the slider or drag across the plot. Select the functions you want to compare.</p></header>
+<main>
+<div id="bar">
+<div class="group"><span>Vertical scale</span><button id="linear" aria-pressed="false">Linear</button><button id="log" aria-pressed="true">Logarithmic</button></div>
+<div class="group"><label for="max">Max n</label><select id="max"><option>10</option><option selected>16</option><option>32</option><option>64</option><option>128</option></select><button id="reset">Reset</button></div>
+</div>
+<div id="layout">
+<div id="chart">
+<svg id="plot" role="img" aria-label="Selected functions of input size, with a movable vertical guide" viewBox="0 0 780 378"></svg>
+<div class="slider"><b id="current">n = 8</b><input type="range" id="size" min="2" max="16" step="1" value="8" aria-label="Input size"><button id="half" title="Halve the input, rounding up">Halve</button><button id="twice">Double</button></div>
+</div>
+<div><div id="values"><div class="row"><span>Function</span><span id="at">Value at n = 8</span></div></div>
+<div id="actions"><button id="all">All curves</button><button id="slow">Up to n²</button></div></div>
+</div>
+</main>
+<footer><strong>Try it.</strong> Select “Up to n²” and the linear scale. Double n from 8 to 16. Which function adds just one unit? Which quadruples? Then show all curves and switch to a logarithmic scale to compare large values.<p>These curves show example functions, not elapsed seconds. Each point uses an integer input. Logs in the functions use base 2. Logarithmic axis spacing shows equal ratios. Values are rounded for display.</p></footer>
+<script>
+const el=id=>document.getElementById(id);
+const curves=[
+ ['1','#56657a',()=>1],['log₂ n','#007e70',Math.log2],['n','#195ac4',n=>n],
+ ['n log₂ n','#7536a6',n=>n*Math.log2(n)],['n²','#af5200',n=>n*n],['n³','#b51e59',n=>n**3],
+ ['2ⁿ','#007a9a',n=>2**n],['n!','#650c28',n=>{let r=1;for(let i=2;i<=n;i++)r*=i;return r}]];
+let n=8, max=16, log=true, active=curves.map(()=>true);
+const format=x=>x>=1e8?x.toExponential(3).replace('e+','e'):x.toLocaleString('en-US',{maximumFractionDigits:2});
+curves.forEach(([label,c],i)=>{
+ const row=document.createElement('label');row.className='row';row.style.setProperty('--c',c);
+ row.innerHTML='<span class="reading"><input type="checkbox" checked aria-label="Plot '+label+'"><i></i>'+label+'</span><output></output>';
+ el('values').append(row);
+ row.querySelector('input').onchange=e=>{active[i]=e.target.checked;draw()};
+});
+const svg=el('plot'),left=83,right=752,topY=35,base=320;
+function draw(){
+ el('size').max=max;el('size').value=n;el('max').value=max;
+ el('current').textContent='n = '+n;el('at').textContent='Value at n = '+n;
+ el('linear').setAttribute('aria-pressed',String(!log));el('log').setAttribute('aria-pressed',String(log));
+ el('twice').disabled=n>64;el('half').disabled=n<=2;
+ let peak=1;
+ const rows=[...document.querySelectorAll('#values label')];
+ for(let i=0;i<curves.length;i++){
+  let v=curves[i][2](n),cb=rows[i].querySelector('input');
+  cb.checked=active[i]; cb.disabled=active[i]&&active.filter(Boolean).length===1;
+  rows[i].querySelector('output').textContent=active[i]?format(v):'—';
+  if(active[i])peak=Math.max(peak,curves[i][2](max));
+ }
+ const logCeil=Math.max(1,Math.ceil(Math.log10(peak)));
+ const step=log?Math.max(1,Math.ceil(logCeil/6)):Math.pow(10,Math.floor(Math.log10(peak/5)));
+ const top=log?Math.ceil(logCeil/step)*step:Math.ceil(peak/step)*step;
+ const x=k=>left+(right-left)*(k-2)/(max-2);
+ const y=v=>base-(base-topY)*(log?Math.log10(v):v)/top;
+ let s='';
+ const line=(x1,y1,x2,y2,c,w=1,d='')=>s+='<line x1="'+x1+'" x2="'+x2+'" y1="'+y1+'" y2="'+y2+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+d+'"/>';
+ const text=(x,y,t,a='middle',sz=17)=>s+='<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" font-size="'+sz+'">'+t+'</text>';
+ text(0,18,'Work units','start',18);
+ let intervals=log?Math.round(top/step):5;
+ for(let i=0;i<=intervals;i++){
+  let pos=base-(base-topY)*i/intervals;
+  let label=log?(i*step<=3?String(10**(i*step)):'1e'+i*step):formatTick(top*(i/intervals));
+  line(left,pos,right,pos,'#d4dee5');text(left-10,pos+6,label,'end',16)
+ }
+ let ticks=max===10?[2,4,6,8,10]:max===16?[2,4,6,8,10,12,14,16]:[2,max/4,max/2,3*max/4,max];
+ for(let k of ticks){line(x(k),base,x(k),base+5,'#8b9aa5');text(x(k),base+24,k)}
+ text((left+right)/2,372,'Input size (n)','middle',19);
+ line(x(n),topY,x(n),base,'#475968',1.8,'5 4');
+ curves.forEach(([,c,fn],i)=>{
+  if(!active[i])return;
+  let pts=[]; for(let k=2;k<=max;k++)pts.push(x(k)+','+y(fn(k)));
+  s+='<polyline fill="none" stroke="'+c+'" stroke-width="3.6" stroke-linejoin="round" points="'+pts.join(' ')+'"/>';
+ });
+ curves.forEach(([,c,fn],i)=>{if(active[i])s+='<circle cx="'+x(n)+'" cy="'+y(fn(n))+'" r="5.6" fill="'+c+'" stroke="white" stroke-width="1.7"/>'});
+ svg.innerHTML=s;
+}
+function formatTick(v){return v>=1e5?v.toExponential(1).replace('.0e','e').replace('e+','e'):v.toLocaleString('en-US',{maximumFractionDigits:3})}
+function changeN(v){n=Math.max(2,Math.min(max,Math.round(v)));draw()}
+el('size').oninput=e=>changeN(+e.target.value);
+el('max').onchange=e=>{max=+e.target.value;changeN(n)};
+el('linear').onclick=()=>{log=false;draw()};el('log').onclick=()=>{log=true;draw()};
+el('reset').onclick=()=>{max=16;log=true;active.fill(true);changeN(8)};
+el('slow').onclick=()=>{active=curves.map((_,i)=>i<=4);draw()};
+el('all').onclick=()=>{active.fill(true);draw()};
+el('half').onclick=()=>changeN(n/2);
+el('twice').onclick=()=>{while(2*n>max&&max<128)max=Number([...el('max').options].find(o=>+o.value>max).value);changeN(2*n)};
+function seek(e){
+ const point=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());
+ changeN(2+(point.x-left)/(right-left)*(max-2));
+}
+svg.addEventListener('pointerdown',e=>{svg.setPointerCapture(e.pointerId);seek(e)});
+svg.addEventListener('pointermove',e=>{if(svg.hasPointerCapture(e.pointerId))seek(e)});
+document.addEventListener('keydown',e=>{
+ if(window===parent)return;
+ if(e.key==='Escape'){e.preventDefault();parent.postMessage('bo-blur','*');return}
+ if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&!e.target.matches('select,input[type=range]')){
+  e.preventDefault();parent.postMessage(e.key==='ArrowRight'?'bo-next':'bo-prev','*');
+ }
+});
+draw();
+</script>
+</body></html>
