@@ -1,0 +1,5 @@
+bst
+*.o
+a.out
+output/
+.DS_Store
