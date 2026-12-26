@@ -89,7 +89,7 @@ The list itself is just one pointer, `head`. If you lose it, you lose the whole 
 
 ![Singly linked nodes point forward. Doubly linked nodes point both ways. In a circular list the last node points to the first.](./images/kinds.svg)
 
-The [linked list lecture](../05-LinkedList/) covers these in detail.
+The [linked list lecture](../05-Linked_List/) covers these in detail.
 
 ### Memory
 

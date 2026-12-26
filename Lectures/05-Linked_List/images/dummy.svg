@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 160" width="1168" height="160" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A list with a dummy node</title><desc id="d">The dummy, 3, 8, and 6 form a circle. The dummy points forward to 3 and back to 6.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="160" fill="#fff"/>
+<rect x="110" y="56" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="142" y="56" width="90" height="54" rx="4" fill="#d5dce6" stroke="#182637" stroke-width="2"/>
+<rect x="232" y="56" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="187" y="90" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">dummy</text>
+<rect x="370" y="56" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="402" y="56" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="466" y="56" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="434" y="90" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="590" y="56" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="622" y="56" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="686" y="56" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="654" y="90" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<rect x="810" y="56" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="842" y="56" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="906" y="56" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="874" y="90" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">6</text>
+<circle cx="248" cy="73" r="4.5" fill="#455968"/>
+<path d="M248 73H366" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="386" cy="94" r="4.5" fill="#455968"/>
+<path d="M386 94H268" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="482" cy="73" r="4.5" fill="#455968"/>
+<path d="M482 73H586" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="606" cy="94" r="4.5" fill="#455968"/>
+<path d="M606 94H502" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="702" cy="73" r="4.5" fill="#455968"/>
+<path d="M702 73H806" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="826" cy="94" r="4.5" fill="#455968"/>
+<path d="M826 94H722" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="922" cy="83" r="4.5" fill="#79032b"/>
+<path d="M922 83V144H187V115" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<circle cx="126" cy="83" r="4.5" fill="#79032b"/>
+<path d="M126 83V22H874V51" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 256" width="1168" height="256" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Next turn: A</title><desc id="d">A has 2 left, C has 1 left.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="256" fill="#fff"/>
+<rect x="330" y="40" width="60" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="360" y="76" font-size="26" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="390" y="40" width="82" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="431" y="74" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">2 left</text>
+<rect x="530" y="190" width="60" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="560" y="226" font-size="26" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="590" y="190" width="82" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="631" y="224" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">1 left</text>
+<path d="M380 100C380 190 420 232 524 232" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<path d="M600 184C600 100 560 62 480 62" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+</svg>

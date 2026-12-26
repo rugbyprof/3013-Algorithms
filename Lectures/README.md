@@ -6,7 +6,7 @@
 | — | [L02-StackMem_Vs_HeapMem](./02-StackMem_Vs_HeapMem/) | Stack memory and heap memory | Where variables live, how long they last, and who cleans up, traced step by step in C++. | N/A | N/A |
 | — | [L03-ListVsArray](./03-ListVsArray/) | Arrays and linked lists | How each one stores data, what each operation costs, and how to choose, with step-by-step animated slides. | N/A | N/A |
 | — | [L04-Big_O](./04-Big_O/) | Big O notation | Trace C++ examples and compare eight growth functions. | N/A | N/A |
-| — | [L05-LinkedList](./05-LinkedList/) | NO TITLE | NO DESCRIPTION | N/A | N/A |
+| — | [L05-Linked_List](./05-Linked_List/) | Linked lists | Singly, doubly, and circular linked lists, dummy nodes, and sorting a list, with step-by-step animated slides. | N/A | N/A |
 | — | [L06-OrderedList](./06-OrderedList/) | NO TITLE | NO DESCRIPTION | N/A | N/A |
 | — | [L07-StacksQueues](./07-StacksQueues/) | NO TITLE | NO DESCRIPTION | N/A | N/A |
 | — | [L08-Recursion](./08-Recursion/) | NO TITLE | NO DESCRIPTION | N/A | N/A |
@@ -28,4 +28,4 @@
 | — | [L24-StudentAlgorithms](./24-StudentAlgorithms/) | NO TITLE | NO DESCRIPTION | N/A | N/A |
 | — | [L25-Json](./25-Json/) | NO TITLE | NO DESCRIPTION | N/A | N/A |
 
-<sup>Last Updated: 2026-12-26 (Sat @ 11:36)</sup>
+<sup>Last Updated: 2026-12-26 (Sat @ 12:10)</sup>

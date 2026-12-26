@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 174" width="1168" height="174" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">After 3 turned links</title><desc id="d">3 points to null, 8 points to 3, 5 points to 8, 6 points to null.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="174" fill="#fff"/>
+<rect x="220" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="284" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="252" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="640" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="704" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="672" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="850" y="62" width="64" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<rect x="914" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="882" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">6</text>
+<rect x="430" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="494" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="462" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<text x="305" y="97" font-size="24" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+<text x="935" y="97" font-size="24" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+<circle cx="515" cy="89" r="5" fill="#455968"/>
+<path d="M515 89V158H252V120" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="725" cy="89" r="5" fill="#79032b"/>
+<path d="M725 89V144H462V120" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="652" y="24" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">prev</text>
+<path d="M660 30V57" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="862" y="24" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">p</text>
+<path d="M870 30V57" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

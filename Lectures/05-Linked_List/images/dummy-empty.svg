@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 160" width="1168" height="160" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">An empty list</title><desc id="d">Both of the dummy pointers point to the dummy.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="160" fill="#fff"/>
+<rect x="490" y="56" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="522" y="56" width="90" height="54" rx="4" fill="#d5dce6" stroke="#182637" stroke-width="2"/>
+<rect x="612" y="56" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="567" y="90" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">dummy</text>
+<circle cx="628" cy="83" r="4.5" fill="#79032b"/>
+<path d="M628 83V144H567V115" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<circle cx="506" cy="83" r="4.5" fill="#79032b"/>
+<path d="M506 83V22H567V51" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

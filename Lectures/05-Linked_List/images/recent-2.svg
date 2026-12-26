@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 156" width="1168" height="156" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">news is now first</title><desc id="d">news, mail, maps, chat.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="156" fill="#fff"/>
+<rect x="90" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="122" y="62" width="90" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<rect x="212" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="167" y="96" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">news</text>
+<rect x="350" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="382" y="62" width="90" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="472" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="427" y="96" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">mail</text>
+<circle cx="228" cy="79" r="4.5" fill="#455968"/>
+<path d="M228 79H346" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="366" cy="100" r="4.5" fill="#455968"/>
+<path d="M366 100H248" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="610" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="642" y="62" width="90" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="732" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="687" y="96" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">maps</text>
+<circle cx="488" cy="79" r="4.5" fill="#455968"/>
+<path d="M488 79H606" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="626" cy="100" r="4.5" fill="#455968"/>
+<path d="M626 100H508" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="870" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="902" y="62" width="90" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="992" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="947" y="96" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">chat</text>
+<circle cx="748" cy="79" r="4.5" fill="#455968"/>
+<path d="M748 79H866" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="886" cy="100" r="4.5" fill="#455968"/>
+<path d="M886 100H768" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="90" y="148" font-size="19" fill="#455968" text-anchor="start" font-weight="400">most recent</text>
+<text x="1024" y="148" font-size="19" fill="#455968" text-anchor="end" font-weight="400">oldest</text>
+</svg>

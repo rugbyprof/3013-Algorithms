@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 204" width="1168" height="204" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">5 nodes merged</title><desc id="d">First list: 9. Second list: empty. Merged: 2, 3, 4, 5, 8.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="204" fill="#fff"/>
+<text x="270" y="38" font-size="20" fill="#79032b" text-anchor="end" font-weight="700">a</text>
+<rect x="300" y="4" width="58" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="329" y="37" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<rect x="358" y="4" width="30" height="48" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="373" y="36" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+<text x="270" y="108" font-size="20" fill="#79032b" text-anchor="end" font-weight="700">b</text>
+<text x="270" y="182" font-size="20" fill="#79032b" text-anchor="end" font-weight="700">merged</text>
+<rect x="300" y="148" width="58" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="329" y="181" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="358" y="148" width="30" height="48" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="373" cy="172" r="4.5" fill="#455968"/>
+<path d="M373 172H424" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="428" y="148" width="58" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="457" y="181" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="486" y="148" width="30" height="48" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="501" cy="172" r="4.5" fill="#455968"/>
+<path d="M501 172H552" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="556" y="148" width="58" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="585" y="181" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<rect x="614" y="148" width="30" height="48" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="629" cy="172" r="4.5" fill="#455968"/>
+<path d="M629 172H680" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="684" y="148" width="58" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="713" y="181" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="742" y="148" width="30" height="48" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="757" cy="172" r="4.5" fill="#455968"/>
+<path d="M757 172H808" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="812" y="148" width="58" height="48" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="841" y="181" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<rect x="870" y="148" width="30" height="48" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="885" y="180" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+</svg>

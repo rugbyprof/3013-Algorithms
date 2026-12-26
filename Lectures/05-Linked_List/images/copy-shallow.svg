@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 220" width="1168" height="220" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A shallow copy</title><desc id="d">a and b both point to the same three nodes.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="220" fill="#fff"/>
+<text x="170" y="97" font-size="21" fill="#79032b" text-anchor="end" font-weight="700">a.head</text>
+<path d="M182 89H316" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="170" y="185" font-size="21" fill="#79032b" text-anchor="end" font-weight="700">b.head</text>
+<path d="M182 178H352V120" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<rect x="320" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="384" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="352" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="740" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="804" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="772" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="530" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="594" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="562" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<text x="825" y="97" font-size="24" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+<circle cx="405" cy="89" r="5" fill="#455968"/>
+<path d="M405 89H526" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="615" cy="89" r="5" fill="#455968"/>
+<path d="M615 89H736" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+</svg>

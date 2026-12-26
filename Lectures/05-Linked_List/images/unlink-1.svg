@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 156" width="1168" height="156" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Both neighbors go around it</title><desc id="d">3 points forward to 6, and 6 points back to 3.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="156" fill="#fff"/>
+<rect x="260" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="292" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="356" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="324" y="96" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="520" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="552" y="62" width="64" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<rect x="616" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="584" y="96" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<rect x="780" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="812" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="876" y="62" width="32" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="844" y="96" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">6</text>
+<text x="276" y="96" font-size="22" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+<text x="892" y="96" font-size="22" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+<circle cx="372" cy="79" r="4.5" fill="#79032b"/>
+<path d="M372 79V36H844V57" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<circle cx="796" cy="100" r="4.5" fill="#79032b"/>
+<path d="M796 100V144H324V121" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>
