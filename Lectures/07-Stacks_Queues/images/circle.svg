@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 390" width="592" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The same array, drawn as a circle</title><desc id="d">Slot 4 is next to slot 0. Slots: 6, empty, 3, 4, 5. front is slot 2.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="592" height="390" fill="#fff"/>
+<path d="M296 20A175 175 0 0 1 462.43489035165186 140.92202598438422L375.8887473687929 169.04257247250442A84 84 0 0 0 296 111Z" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="372.4120827980215" y="98.82779073125683" font-size="28" fill="#182637" text-anchor="middle" font-weight="700">6</text>
+<text x="332.4426856421333" y="150.84094634875325" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">0</text>
+<path d="M462.43489035165186 140.92202598438422A175 175 0 0 1 398.8624191511828 336.57797401561584L345.3739611925677 262.9574275274956A84 84 0 0 0 375.8887473687929 169.04257247250442Z" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="354.9655040102995" y="220.15905365124675" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">1</text>
+<path d="M398.8624191511828 336.57797401561584A175 175 0 0 1 193.1375808488172 336.57797401561584L246.62603880743228 262.9574275274956A84 84 0 0 0 345.3739611925677 262.9574275274956Z" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="296" y="334" font-size="28" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<text x="296" y="263" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">2</text>
+<path d="M193.1375808488172 336.57797401561584A175 175 0 0 1 129.5651096483481 140.92202598438422L216.1112526312071 169.04257247250442A84 84 0 0 0 246.62603880743228 262.9574275274956Z" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="172.36265288163003" y="244.1722092687432" font-size="28" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<text x="237.03449598970047" y="220.15905365124675" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">3</text>
+<path d="M129.5651096483481 140.92202598438422A175 175 0 0 1 295.99999999999994 20L296 111A84 84 0 0 0 216.1112526312071 169.04257247250442Z" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="219.58791720197848" y="98.82779073125684" font-size="28" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<text x="259.55731435786663" y="150.84094634875328" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">4</text>
+<text x="480" y="372" font-size="21" fill="#79032b" text-anchor="start" font-weight="700">front</text>
+<path d="M474 364Q400 372 326 368" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

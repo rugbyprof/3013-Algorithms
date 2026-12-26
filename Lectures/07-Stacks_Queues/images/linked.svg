@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 164" width="1168" height="164" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A queue in a linked list</title><desc id="d">A, B, C. Remove A at the head. Add after C at the tail.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="164" fill="#fff"/>
+<rect x="150" y="62" width="110" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<rect x="260" y="62" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="205" y="97" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="278" cy="89" r="5" fill="#455968"/><path d="M278 89H396" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="400" y="62" width="110" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="510" y="62" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="455" y="97" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="528" cy="89" r="5" fill="#455968"/><path d="M528 89H646" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="650" y="62" width="110" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="760" y="62" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="705" y="97" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<text x="778" y="97" font-size="24" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+<text x="205" y="24" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">head</text>
+<path d="M205 30V57" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="705" y="24" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">tail</text>
+<path d="M705 30V57" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="205" y="150" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">remove here</text>
+<text x="705" y="150" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">add here</text>
+</svg>

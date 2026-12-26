@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 322" width="1168" height="322" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Growing a full ring</title><desc id="d">Copying the slots as they are leaves a gap between 5 and 6. Copying in queue order gives 3, 4, 5, 6, 7 with front at 0.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="322" fill="#fff"/>
+<text x="150" y="90" font-size="21" fill="#455968" text-anchor="start" font-weight="700">Full, 5 slots</text>
+<rect x="389" y="58" width="78" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="428" y="93" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">6</text>
+<rect x="467" y="58" width="78" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="506" y="93" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<rect x="545" y="58" width="78" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="93" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="623" y="58" width="78" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="662" y="93" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<rect x="701" y="58" width="78" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="740" y="93" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<text x="584" y="20" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">front</text>
+<path d="M584 26V53" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="40" y="196" font-size="21" fill="#455968" text-anchor="start" font-weight="700">Copied as is</text>
+<rect x="230" y="160" width="78" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="269" y="195" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">6</text>
+<rect x="308" y="160" width="78" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="347" y="195" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<rect x="386" y="160" width="78" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="425" y="195" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="464" y="160" width="78" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="503" y="195" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<rect x="542" y="160" width="78" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="581" y="195" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="620" y="160" width="78" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="698" y="160" width="78" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="776" y="160" width="78" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="854" y="160" width="78" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="932" y="160" width="78" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="1030" y="195" font-size="22" fill="#79032b" text-anchor="start" font-weight="700">broken</text>
+<text x="40" y="296" font-size="21" fill="#455968" text-anchor="start" font-weight="700">In queue order</text>
+<rect x="230" y="260" width="78" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="269" y="295" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="308" y="260" width="78" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="347" y="295" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<rect x="386" y="260" width="78" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="425" y="295" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="464" y="260" width="78" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="503" y="295" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">6</text>
+<rect x="542" y="260" width="78" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="581" y="295" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<rect x="620" y="260" width="78" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="698" y="260" width="78" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="776" y="260" width="78" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="854" y="260" width="78" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="932" y="260" width="78" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="1030" y="295" font-size="22" fill="#79032b" text-anchor="start" font-weight="700">front = 0</text>
+</svg>

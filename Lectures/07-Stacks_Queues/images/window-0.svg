@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 252" width="1168" height="252" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">2 joins at the back</title><desc id="d">Window: 4 2. Deque, front to back: 4 2. Largest so far: none yet.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="252" fill="#fff"/>
+<rect x="283" y="12" width="86" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="326" y="47" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<rect x="369" y="12" width="86" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="412" y="47" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="455" y="12" width="86" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="498" y="47" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<rect x="541" y="12" width="86" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="47" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="627" y="12" width="86" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="670" y="47" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="713" y="12" width="86" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="756" y="47" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="799" y="12" width="86" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="842" y="47" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">6</text>
+<rect x="278" y="5" width="182" height="68" rx="8" fill="none" stroke="#79032b" stroke-width="4"/>
+<text x="283" y="124" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Deque</text>
+<rect x="373" y="94" width="64" height="46" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="405" y="125" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<rect x="443" y="94" width="64" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="475" y="125" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<text x="613" y="125" font-size="24" fill="#79032b" text-anchor="start" font-weight="700">2 joins at the back</text>
+<text x="283" y="208" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Largest</text>
+<rect x="373" y="178" width="64" height="46" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="437" y="178" width="64" height="46" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="501" y="178" width="64" height="46" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="565" y="178" width="64" height="46" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="629" y="178" width="64" height="46" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+</svg>

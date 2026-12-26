@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 212" width="1168" height="212" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">) can't close [</title><desc id="d">Reading (a[i)], at character 5. The stack, bottom to top: ( [.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="212" fill="#fff"/>
+<rect x="416" y="4" width="56" height="54" rx="4" fill="#d5dce6" stroke="#182637" stroke-width="2"/>
+<text x="444" y="39" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">(</text>
+<rect x="472" y="4" width="56" height="54" rx="4" fill="#d5dce6" stroke="#182637" stroke-width="2"/>
+<text x="500" y="39" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">a</text>
+<rect x="528" y="4" width="56" height="54" rx="4" fill="#d5dce6" stroke="#182637" stroke-width="2"/>
+<text x="556" y="39" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">[</text>
+<rect x="584" y="4" width="56" height="54" rx="4" fill="#d5dce6" stroke="#182637" stroke-width="2"/>
+<text x="612" y="39" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">i</text>
+<rect x="640" y="4" width="56" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="668" y="39" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">)</text>
+<rect x="696" y="4" width="56" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="724" y="39" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">]</text>
+<text x="330" y="100" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Still open</text>
+<path d="M590 112H330V172H590" fill="none" stroke="#182637" stroke-width="3"/>
+<rect x="336" y="119" width="62" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="367" y="150" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">(</text>
+<rect x="402" y="119" width="62" height="46" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="433" y="150" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">[</text>
+<text x="433" y="196" font-size="18" fill="#79032b" text-anchor="middle" font-weight="700">top</text>
+<text x="640" y="150" font-size="25" fill="#79032b" text-anchor="start" font-weight="700">) can't close [</text>
+</svg>

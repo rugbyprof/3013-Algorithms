@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 150" width="1168" height="150" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A stack and a queue</title><desc id="d">A stack adds and removes C at the same end. A queue adds after C and removes A from the other end.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="150" fill="#fff"/>
+<text x="80" y="34" font-size="24" fill="#79032b" text-anchor="start" font-weight="700">Stack: one end</text>
+<path d="M430 70H100V130H430" fill="none" stroke="#182637" stroke-width="3"/>
+<rect x="106" y="77" width="68" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="140" y="108" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="178" y="77" width="68" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="212" y="108" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<rect x="250" y="77" width="68" height="46" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="284" y="108" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<path d="M500 88H330" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M330 114H500" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="508" y="94" font-size="20" fill="#182637" text-anchor="start" font-weight="700">push</text>
+<text x="508" y="121" font-size="20" fill="#182637" text-anchor="start" font-weight="700">pop</text>
+<text x="640" y="34" font-size="24" fill="#79032b" text-anchor="start" font-weight="700">Queue: two ends</text>
+<path d="M740 70H1010M740 130H1010" fill="none" stroke="#182637" stroke-width="3"/>
+<rect x="766" y="77" width="68" height="46" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="800" y="108" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="838" y="77" width="68" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="872" y="108" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<rect x="910" y="77" width="68" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="944" y="108" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<path d="M758 100H700" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="692" y="107" font-size="20" fill="#182637" text-anchor="end" font-weight="700">dequeue</text>
+<path d="M1070 100H990" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="1076" y="107" font-size="20" fill="#182637" text-anchor="start" font-weight="700">enqueue</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 84" width="1168" height="84" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A second Chuck</title><desc id="d">Abby, Chuck 32, Chuck 40, Echo. The new Chuck goes after the old one.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="84" fill="#fff"/>
+<rect x="214" y="14" width="104" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="318" y="14" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="266" y="48" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Abby</text>
+<circle cx="336" cy="41" r="5" fill="#455968"/>
+<path d="M336 41H410" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="414" y="14" width="104" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="518" y="14" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="466" y="48" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Chuck 32</text>
+<circle cx="536" cy="41" r="5" fill="#455968"/>
+<path d="M536 41H610" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="614" y="14" width="104" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<rect x="718" y="14" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="666" y="48" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Chuck 40</text>
+<circle cx="736" cy="41" r="5" fill="#455968"/>
+<path d="M736 41H810" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="814" y="14" width="104" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="918" y="14" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="866" y="48" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Echo</text>
+<text x="936" y="48" font-size="24" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+</svg>

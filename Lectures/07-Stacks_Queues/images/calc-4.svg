@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 206" width="1168" height="206" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">20 - 14 = 6</title><desc id="d">Reading -. The stack, bottom to top: 6.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="206" fill="#fff"/>
+<rect x="325" y="4" width="74" height="52" rx="4" fill="#d5dce6" stroke="#182637" stroke-width="2"/>
+<text x="362" y="38" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">20</text>
+<rect x="399" y="4" width="74" height="52" rx="4" fill="#d5dce6" stroke="#182637" stroke-width="2"/>
+<text x="436" y="38" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">3</text>
+<rect x="473" y="4" width="74" height="52" rx="4" fill="#d5dce6" stroke="#182637" stroke-width="2"/>
+<text x="510" y="38" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">4</text>
+<rect x="547" y="4" width="74" height="52" rx="4" fill="#d5dce6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="38" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">+</text>
+<rect x="621" y="4" width="74" height="52" rx="4" fill="#d5dce6" stroke="#182637" stroke-width="2"/>
+<text x="658" y="38" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">2</text>
+<rect x="695" y="4" width="74" height="52" rx="4" fill="#d5dce6" stroke="#182637" stroke-width="2"/>
+<text x="732" y="38" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">*</text>
+<rect x="769" y="4" width="74" height="52" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="806" y="38" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">-</text>
+<text x="325" y="96" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Values</text>
+<path d="M605 108H325V168H605" fill="none" stroke="#182637" stroke-width="3"/>
+<rect x="331" y="115" width="62" height="46" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="362" y="146" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">6</text>
+<text x="362" y="192" font-size="18" fill="#79032b" text-anchor="middle" font-weight="700">top</text>
+<text x="660" y="146" font-size="27" fill="#79032b" text-anchor="start" font-weight="700">20 - 14 = 6</text>
+</svg>

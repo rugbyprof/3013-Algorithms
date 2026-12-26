@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 240" width="1168" height="240" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Looking at Abby</title><desc id="d">p points to Abby. prev is null. Gerald is waiting.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="240" fill="#fff"/>
+<rect x="214" y="62" width="104" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<rect x="318" y="62" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="266" y="96" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Abby</text>
+<circle cx="336" cy="89" r="5" fill="#455968"/>
+<path d="M336 89H410" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="414" y="62" width="104" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="518" y="62" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="466" y="96" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Chuck</text>
+<circle cx="536" cy="89" r="5" fill="#455968"/>
+<path d="M536 89H610" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="614" y="62" width="104" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="718" y="62" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="666" y="96" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Echo</text>
+<circle cx="736" cy="89" r="5" fill="#455968"/>
+<path d="M736 89H810" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="814" y="62" width="104" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="918" y="62" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="866" y="96" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Raphael</text>
+<text x="936" y="96" font-size="24" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+<text x="266" y="24" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">p</text>
+<path d="M266 30V57" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<rect x="714" y="172" width="104" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<rect x="818" y="172" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="766" y="206" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Gerald</text>
+<text x="836" y="206" font-size="24" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+</svg>

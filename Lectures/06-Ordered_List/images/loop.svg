@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 172" width="1168" height="172" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The list is now a circle</title><desc id="d">Abby 67 points to Abby 21, which points back to Abby 67. Nothing points to Chuck.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="172" fill="#fff"/>
+<rect x="210" y="46" width="104" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="314" y="46" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="262" y="80" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Abby 67</text>
+<circle cx="332" cy="73" r="5" fill="#455968"/>
+<path d="M332 73H406" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="410" y="46" width="104" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<rect x="514" y="46" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="462" y="80" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Abby 21</text>
+<rect x="610" y="46" width="104" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="714" y="46" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="662" y="80" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Chuck 32</text>
+<circle cx="732" cy="73" r="5" fill="#455968"/>
+<path d="M732 73H806" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="810" y="46" width="104" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="914" y="46" width="36" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="862" y="80" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Echo 19</text>
+<text x="932" y="80" font-size="24" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+<circle cx="532" cy="73" r="5" fill="#79032b"/>
+<path d="M532 73V132H262V104" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="610" y="158" font-size="20" fill="#79032b" text-anchor="start" font-weight="700">nobody can reach these</text>
+<text x="110" y="80" font-size="20" fill="#79032b" text-anchor="end" font-weight="700">Head</text>
+<path d="M120 73H206" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 140" width="1168" height="140" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Writing past the end of the array</title><desc id="d">The array has two slots, 0 and 1. Items 2 and 3 are written into memory after it.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="140" fill="#fff"/>
+<rect x="284" y="14" width="150" height="60" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="359" y="51" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Abby 67</text>
+<text x="359" y="98" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">0</text>
+<rect x="434" y="14" width="150" height="60" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="509" y="51" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Chuck 32</text>
+<text x="509" y="98" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">1</text>
+<rect x="584" y="14" width="150" height="60" rx="4" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="659" y="51" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">Donnie 17</text>
+<text x="659" y="98" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">2</text>
+<rect x="734" y="14" width="150" height="60" rx="4" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="809" y="51" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">Echo 19</text>
+<text x="809" y="98" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">3</text>
+<text x="284" y="130" font-size="20" fill="#455968" text-anchor="start" font-weight="700">new Person[2]</text>
+<text x="584" y="130" font-size="20" fill="#79032b" text-anchor="start" font-weight="700">not ours</text>
+</svg>

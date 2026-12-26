@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 224" width="1168" height="224" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Undo again</title><desc id="d">The page says: to. Undo stack: (blank). Redo stack: to be or, to be.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="224" fill="#fff"/>
+<text x="40" y="40" font-size="21" fill="#455968" text-anchor="start" font-weight="700">On the page:</text>
+<rect x="176" y="8" width="420" height="48" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="194" y="40" font-size="23" fill="#182637" text-anchor="start" font-weight="700">to</text>
+<text x="630" y="40" font-size="23" fill="#79032b" text-anchor="start" font-weight="700">Undo again</text>
+<text x="40" y="106" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Undo</text>
+<path d="M560 118H40V178H560" fill="none" stroke="#182637" stroke-width="3"/>
+<rect x="46" y="125" width="120" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="106" y="156" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">(blank)</text>
+<text x="106" y="202" font-size="18" fill="#79032b" text-anchor="middle" font-weight="700">top</text>
+<text x="620" y="106" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Redo</text>
+<path d="M1140 118H620V178H1140" fill="none" stroke="#182637" stroke-width="3"/>
+<rect x="626" y="125" width="120" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="686" y="156" font-size="17" fill="#182637" text-anchor="middle" font-weight="700">to be or</text>
+<rect x="750" y="125" width="120" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="810" y="156" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">to be</text>
+<text x="810" y="202" font-size="18" fill="#79032b" text-anchor="middle" font-weight="700">top</text>
+</svg>

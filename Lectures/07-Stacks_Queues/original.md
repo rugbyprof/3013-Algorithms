@@ -1,22 +1,3 @@
-<details>
-<summary>⚙️ Metadata (auto-managed by <code>readmees</code> — edit values, not structure)</summary>
-
-```yaml
-is_due: false
-id: L07-StacksQueues
-name: L07-StacksQueues
-title: NO TITLE
-description: NO DESCRIPTION
-category: Lectures
-date_due:
-  month: 12
-  day: 25
-  year: 2026
-  hour: 1400
-```
-
-</details>
-
 ## Review - Stacks & Queues
 #### Due: N/A 
 

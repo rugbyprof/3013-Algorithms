@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 292" width="1168" height="292" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The minus waits</title><desc id="d">Operators waiting: -. Output so far: 20.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="292" fill="#fff"/>
+<text x="40" y="40" font-size="21" fill="#455968" text-anchor="start" font-weight="700">Read</text>
+<rect x="150" y="6" width="74" height="52" rx="4" fill="#d5dce6" stroke="#182637" stroke-width="2"/>
+<text x="187" y="40" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">20</text>
+<rect x="224" y="6" width="74" height="52" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="261" y="40" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">-</text>
+<rect x="298" y="6" width="74" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="335" y="40" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">(</text>
+<rect x="372" y="6" width="74" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="409" y="40" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="446" y="6" width="74" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="483" y="40" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">+</text>
+<rect x="520" y="6" width="74" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="557" y="40" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<rect x="594" y="6" width="74" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="631" y="40" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">)</text>
+<rect x="668" y="6" width="74" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="705" y="40" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">*</text>
+<rect x="742" y="6" width="74" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="779" y="40" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<text x="150" y="100" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Operators waiting</text>
+<path d="M480 112H150V172H480" fill="none" stroke="#182637" stroke-width="3"/>
+<rect x="156" y="119" width="62" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="187" y="150" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">-</text>
+<text x="187" y="196" font-size="18" fill="#79032b" text-anchor="middle" font-weight="700">top</text>
+<text x="530" y="150" font-size="23" fill="#79032b" text-anchor="start" font-weight="700">The minus waits</text>
+<text x="40" y="262" font-size="21" fill="#455968" text-anchor="start" font-weight="700">Write</text>
+<rect x="150" y="228" width="74" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="187" y="262" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<rect x="224" y="228" width="74" height="52" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="298" y="228" width="74" height="52" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="372" y="228" width="74" height="52" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="446" y="228" width="74" height="52" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="520" y="228" width="74" height="52" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="594" y="228" width="74" height="52" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+</svg>
