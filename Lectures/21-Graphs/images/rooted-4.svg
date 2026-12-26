@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Hanging the same tree from different roots, step 4 of 5</title><desc id="d">Pick up E instead.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M240.1 87.3Q230.0 115.0 219.9 142.7" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M222.3 68.5Q185.0 80.0 147.7 91.5" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M228.1 192.6Q250.0 220.0 271.9 247.4" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M238.5 164.8Q320.0 150.0 401.5 135.2" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M440.8 156.9Q450.0 180.0 459.2 203.1" fill="none" stroke="#455968" stroke-width="2.5"/>
+<circle cx="430" cy="130" r="29" fill="#ffc039" stroke="#79032b" stroke-width="4"/><text x="430" y="138" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<circle cx="210" cy="170" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="210" y="178" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="290" cy="270" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="290" y="278" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="470" cy="230" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="470" y="238" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<circle cx="250" cy="60" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="250" y="68" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="120" cy="100" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="120" y="108" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Root</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">E</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">4 / 5</text>
+</g></svg>

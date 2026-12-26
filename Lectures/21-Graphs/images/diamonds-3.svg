@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Visits in a graph with no cycles and no visited set, step 3 of 4</title><desc id="d">Each visit to D starts everything after it over again: 4 visits to G.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M71.6 160.6Q100.0 135.0 123.2 114.1" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#m79032b)"/>
+<path d="M71.6 199.4Q100.0 225.0 123.2 245.9" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#m79032b)"/>
+<path d="M171.6 109.4Q200.0 135.0 223.2 155.9" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#m79032b)"/>
+<path d="M171.6 250.6Q200.0 225.0 223.2 204.1" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#m79032b)"/>
+<path d="M271.6 160.6Q300.0 135.0 323.2 114.1" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#m79032b)"/>
+<path d="M271.6 199.4Q300.0 225.0 323.2 245.9" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#m79032b)"/>
+<path d="M371.6 109.4Q400.0 135.0 423.2 155.9" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#m79032b)"/>
+<path d="M371.6 250.6Q400.0 225.0 423.2 204.1" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#m79032b)"/>
+<path d="M471.6 160.6Q500.0 135.0 523.2 114.1" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M471.6 199.4Q500.0 225.0 523.2 245.9" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M571.6 109.4Q600.0 135.0 623.2 155.9" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M571.6 250.6Q600.0 225.0 623.2 204.1" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<circle cx="50" cy="180" r="29" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="50" y="188" font-size="25" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="50" y="234" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">1×</text>
+<circle cx="150" cy="90" r="29" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="150" y="98" font-size="25" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="150" y="144" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">1×</text>
+<circle cx="150" cy="270" r="29" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="150" y="278" font-size="25" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="150" y="324" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">1×</text>
+<circle cx="250" cy="180" r="29" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="250" y="188" font-size="25" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="250" y="234" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">2×</text>
+<circle cx="350" cy="90" r="29" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="350" y="98" font-size="25" fill="#fff" text-anchor="middle" font-weight="700">E</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="350" y="144" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">2×</text>
+<circle cx="350" cy="270" r="29" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="350" y="278" font-size="25" fill="#fff" text-anchor="middle" font-weight="700">F</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="350" y="324" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">2×</text>
+<circle cx="450" cy="180" r="29" fill="#ffc039" stroke="#79032b" stroke-width="4"/><text x="450" y="188" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">G</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="450" y="234" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">4×</text>
+<circle cx="550" cy="90" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="550" y="98" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">H</text>
+<circle cx="550" cy="270" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="550" y="278" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">I</text>
+<circle cx="650" cy="180" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="650" y="188" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">J</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Diamonds</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">2</text>
+<text x="760" y="120" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Visits to G</text>
+<text x="760" y="153" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">4</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">3 / 4</text>
+</g></svg>

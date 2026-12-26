@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Growing a complete graph, step 4 of 5</title><desc id="d">D has to connect to every vertex already there: 3 new edges.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M373.4 62.1Q426.0 100.5 478.6 138.9" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M359.0 72.6Q397.0 189.5 435.0 306.4" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M341.0 72.6Q303.0 189.5 265.0 306.4" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M341.0 72.6Q303.0 189.5 265.0 306.4" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M493.0 183.6Q473.0 245.0 453.0 306.4" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M478.5 173.0Q379.0 245.0 279.5 317.0" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M478.5 173.0Q379.0 245.0 279.5 317.0" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M415.0 334.0Q350.0 334.0 285.0 334.0" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M415.0 334.0Q350.0 334.0 285.0 334.0" fill="none" stroke="#79032b" stroke-width="4"/>
+<circle cx="350" cy="45" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="350" y="53" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="502" cy="156" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="502" y="164" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="444" cy="334" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="444" y="342" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="256" cy="334" r="29" fill="#ffc039" stroke="#79032b" stroke-width="4"/><text x="256" y="342" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Graph</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">K₄</text>
+<text x="760" y="120" font-size="19" fill="#455968" text-anchor="start" font-weight="700">New edges</text>
+<text x="760" y="153" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">3</text>
+<text x="760" y="196" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Total edges</text>
+<text x="760" y="229" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">1 + 2 + 3 = 6</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">4 / 5</text>
+</g></svg>

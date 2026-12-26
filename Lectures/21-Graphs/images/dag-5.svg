@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Finding out whether a directed graph has a cycle, step 5 of 8</title><desc id="d">Nothing points to D, so take it, along with the arrows that leave it.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M108.2 103.3Q190.0 84.0 265.0 66.3" fill="none" stroke="#c3cdd5" stroke-width="2.5" marker-end="url(#mc3cdd5)"/>
+<path d="M90.0 137.2Q115.0 205.0 137.6 266.2" fill="none" stroke="#c3cdd5" stroke-width="2.5" marker-end="url(#mc3cdd5)"/>
+<path d="M328.6 63.0Q420.0 79.0 504.5 93.8" fill="none" stroke="#c3cdd5" stroke-width="2.5" marker-end="url(#mc3cdd5)"/>
+<path d="M313.1 83.9Q345.0 146.5 373.7 202.9" fill="none" stroke="#c3cdd5" stroke-width="2.5" marker-end="url(#mc3cdd5)"/>
+<path d="M518.4 119.4Q465.0 167.5 416.8 210.9" fill="none" stroke="#c3cdd5" stroke-width="2.5" marker-end="url(#mc3cdd5)"/>
+<path d="M178.0 292.4Q270.0 267.5 355.3 244.4" fill="none" stroke="#c3cdd5" stroke-width="2.5" marker-end="url(#mc3cdd5)"/>
+<path d="M417.8 243.1Q510.0 270.0 595.4 294.9" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<circle cx="80" cy="110" r="29" fill="#fff" stroke="#c3cdd5" stroke-width="2.5"/><text x="80" y="118" font-size="25" fill="#8895a0" text-anchor="middle" font-weight="700">A</text>
+<circle cx="300" cy="58" r="29" fill="#fff" stroke="#c3cdd5" stroke-width="2.5"/><text x="300" y="66" font-size="25" fill="#8895a0" text-anchor="middle" font-weight="700">B</text>
+<circle cx="540" cy="100" r="29" fill="#fff" stroke="#c3cdd5" stroke-width="2.5"/><text x="540" y="108" font-size="25" fill="#8895a0" text-anchor="middle" font-weight="700">C</text>
+<circle cx="150" cy="300" r="29" fill="#ffc039" stroke="#79032b" stroke-width="4"/><text x="150" y="308" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<circle cx="390" cy="235" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="390" y="243" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<circle cx="630" cy="305" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="630" y="313" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Cycle?</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">Is there one?</text>
+<text x="760" y="120" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Taken so far</text>
+<rect x="760" y="132" width="42" height="40" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="1.5"/><text x="781" y="160" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="809" y="132" width="42" height="40" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="1.5"/><text x="830" y="160" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<rect x="858" y="132" width="42" height="40" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="1.5"/><text x="879" y="160" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="907" y="132" width="42" height="40" rx="6" fill="#ffc039" stroke="#182637" stroke-width="1.5"/><text x="928" y="160" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">5 / 8</text>
+</g></svg>

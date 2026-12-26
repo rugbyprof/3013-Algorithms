@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Finding connected components, step 1 of 6</title><desc id="d">This is one graph with 8 vertices. How many separate pieces does it have?</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M108.4 84.3Q155.0 75.0 201.6 65.7" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M81.6 119.0Q85.0 180.0 88.4 241.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M233.8 88.7Q240.0 135.0 246.2 181.3" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M117.2 259.8Q170.0 240.0 222.8 220.2" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M400.0 119.0Q400.0 190.0 400.0 261.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M423.6 273.1Q470.0 240.0 516.4 206.9" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M423.6 106.9Q470.0 140.0 516.4 173.1" fill="none" stroke="#455968" stroke-width="2.5"/>
+<circle cx="80" cy="90" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="80" y="98" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="230" cy="60" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="230" y="68" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="90" cy="270" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="90" y="278" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="250" cy="210" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="250" y="218" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<circle cx="400" cy="90" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="400" y="98" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<circle cx="400" cy="290" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="400" y="298" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<circle cx="540" cy="190" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="540" y="198" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">G</text>
+<circle cx="650" cy="80" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="650" y="88" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">H</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Components found</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">0</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">1 / 6</text>
+</g></svg>

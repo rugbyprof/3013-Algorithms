@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Counting degrees one edge at a time, step 2 of 8</title><desc id="d">Add AB. Both A and B go up by 1, so the sum goes up by 2.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M108.2 103.3Q190.0 84.0 271.8 64.7" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M108.2 103.3Q190.0 84.0 271.8 64.7" fill="none" stroke="#79032b" stroke-width="4"/>
+<circle cx="80" cy="110" r="29" fill="#ffc039" stroke="#79032b" stroke-width="4"/><text x="80" y="118" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="80" y="164" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">1</text>
+<circle cx="300" cy="58" r="29" fill="#ffc039" stroke="#79032b" stroke-width="4"/><text x="300" y="66" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="300" y="112" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">1</text>
+<circle cx="540" cy="100" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="540" y="108" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="540" y="154" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">0</text>
+<circle cx="150" cy="300" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="150" y="308" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="150" y="354" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">0</text>
+<circle cx="390" cy="235" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="390" y="243" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="390" y="289" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">0</text>
+<circle cx="630" cy="305" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="630" y="313" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="630" y="359" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">0</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Edges so far</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">1</text>
+<text x="760" y="120" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Sum of the degrees</text>
+<text x="760" y="153" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">1 + 1 + 0 + 0 + 0 + 0 = 2</text>
+<text x="760" y="196" font-size="19" fill="#455968" text-anchor="start" font-weight="700">2 × edges</text>
+<text x="760" y="229" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">2</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">2 / 8</text>
+</g></svg>

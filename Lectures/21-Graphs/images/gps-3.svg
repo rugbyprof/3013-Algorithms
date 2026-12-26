@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Changing a route when traffic changes, step 3 of 4</title><desc id="d">There's a crash between Oak and Main. The road is still there, but its weight goes from 3 to 20.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M106.0 176.0Q160.0 140.0 214.9 103.4" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M106.0 224.0Q160.0 260.0 214.0 296.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M285.1 80.0Q350.0 80.0 408.2 80.0" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M285.1 80.0Q350.0 80.0 408.2 80.0" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M291.8 320.0Q350.0 320.0 408.2 320.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M270.0 104.0Q350.0 200.0 430.0 296.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M488.0 104.0Q545.0 140.0 602.0 176.0" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M488.0 296.0Q545.0 260.0 602.0 224.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<rect x="142" y="124" width="36" height="32" rx="6" fill="#fff"/><text x="160" y="148" font-size="23" fill="#79032b" text-anchor="middle" font-weight="700">4</text>
+<rect x="142" y="244" width="36" height="32" rx="6" fill="#fff"/><text x="160" y="268" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">6</text>
+<rect x="332" y="64" width="36" height="32" rx="6" fill="#fff"/><text x="350" y="88" font-size="23" fill="#79032b" text-anchor="middle" font-weight="700">20</text>
+<rect x="332" y="304" width="36" height="32" rx="6" fill="#fff"/><text x="350" y="328" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="332" y="184" width="36" height="32" rx="6" fill="#fff"/><text x="350" y="208" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<rect x="527" y="124" width="36" height="32" rx="6" fill="#fff"/><text x="545" y="148" font-size="23" fill="#79032b" text-anchor="middle" font-weight="700">4</text>
+<rect x="527" y="244" width="36" height="32" rx="6" fill="#fff"/><text x="545" y="268" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="28.200000000000003" y="176" width="83.6" height="48" rx="14" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="70" y="208" font-size="21" fill="#fff" text-anchor="middle" font-weight="700">Home</text>
+<rect x="214.9" y="56" width="70.2" height="48" rx="14" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="250" y="88" font-size="21" fill="#fff" text-anchor="middle" font-weight="700">Oak</text>
+<rect x="208.2" y="296" width="83.6" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="250" y="328" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Mill</text>
+<rect x="408.2" y="56" width="83.6" height="48" rx="14" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="450" y="88" font-size="21" fill="#fff" text-anchor="middle" font-weight="700">Main</text>
+<rect x="408.2" y="296" width="83.6" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="450" y="328" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Park</text>
+<rect x="598.2" y="176" width="83.6" height="48" rx="14" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="640" y="208" font-size="21" fill="#fff" text-anchor="middle" font-weight="700">Work</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Route</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">Home → Oak → Main → Work</text>
+<text x="760" y="120" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Minutes</text>
+<text x="760" y="153" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">4 + 20 + 4 = 28</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">3 / 4</text>
+</g></svg>

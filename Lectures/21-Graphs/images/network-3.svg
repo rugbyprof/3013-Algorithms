@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Sending a packet around a broken link, step 3 of 8</title><desc id="d">...and on to R2.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M89.0 200.0Q135.0 200.0 181.0 200.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M238.0 176.0Q280.0 140.0 322.0 104.0" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M238.0 176.0Q280.0 140.0 322.0 104.0" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M238.0 224.0Q280.0 260.0 322.0 296.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M379.0 103.2Q425.0 140.0 471.0 176.8" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M379.0 296.8Q425.0 260.0 471.0 223.2" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M529.0 200.0Q575.0 200.0 614.9 200.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<rect x="31" y="176" width="58" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="60" y="208" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">PC</text>
+<rect x="181" y="176" width="58" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="210" y="208" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">R1</text>
+<rect x="313" y="48" width="74" height="64" rx="22" fill="#fff" stroke="#ffc039" stroke-width="5"/><rect x="321" y="56" width="58" height="48" rx="14" fill="#ffc039" stroke="#79032b" stroke-width="4"/><text x="350" y="88" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">R2</text>
+<rect x="321" y="296" width="58" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="350" y="328" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">R3</text>
+<rect x="471" y="176" width="58" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="500" y="208" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">R4</text>
+<rect x="614.9" y="176" width="70.2" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="650" y="208" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Web</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Packet is at</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">R2</text>
+<text x="760" y="120" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Broken links</text>
+<text x="760" y="153" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">none</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">3 / 8</text>
+</g></svg>

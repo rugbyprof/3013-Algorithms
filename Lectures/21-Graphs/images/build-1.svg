@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Building a graph, step 1 of 4</title><desc id="d">Six vertices and no edges. This is already a graph.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<circle cx="80" cy="110" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="80" y="118" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="300" cy="58" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="300" y="66" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="540" cy="100" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="540" y="108" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="150" cy="300" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="150" y="308" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<circle cx="390" cy="235" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="390" y="243" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<circle cx="630" cy="305" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="630" y="313" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">V, the vertices</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">{A, B, C, D, E, F}</text>
+<text x="760" y="120" font-size="19" fill="#455968" text-anchor="start" font-weight="700">E, the edges</text>
+<text x="760" y="153" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">{ }</text>
+<text x="760" y="196" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Order, |V|</text>
+<text x="760" y="229" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">6</text>
+<text x="760" y="272" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Size, |E|</text>
+<text x="760" y="305" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">0</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">1 / 4</text>
+</g></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Parallel edges and self-loops, step 2 of 3</title><desc id="d">Two edges between the same vertices are parallel edges. That makes it a multigraph.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M159.0 231.0Q268.9 235.0 341.0 151.9" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M159.0 231.0Q268.9 235.0 341.0 151.9" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M149.0 208.1Q221.1 125.0 331.0 129.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M386.6 141.6Q475.0 180.0 563.4 218.4" fill="none" stroke="#455968" stroke-width="2.5"/>
+<circle cx="130" cy="230" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="130" y="238" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="130" y="284" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">2</text>
+<circle cx="360" cy="130" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="360" y="138" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="360" y="184" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">3</text>
+<circle cx="590" cy="230" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="590" y="238" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="590" y="284" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">1</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Kind of graph</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">Multigraph</text>
+<text x="760" y="120" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Edges</text>
+<text x="760" y="153" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">3</text>
+<text x="760" y="196" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Sum of the degrees</text>
+<text x="760" y="229" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">6</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">2 / 3</text>
+</g></svg>

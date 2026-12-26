@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Suggesting a friend, step 3 of 4</title><desc id="d">Look at their neighbors, and count how many friends they share with Ana.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M125.1 176.6Q180.0 140.0 234.9 103.4" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M125.1 223.4Q180.0 260.0 234.9 296.6" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M305.1 95.6Q360.0 120.0 414.9 144.4" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M305.1 95.6Q360.0 120.0 414.9 144.4" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M297.0 296.0Q360.0 240.0 423.0 184.0" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M297.0 296.0Q360.0 240.0 423.0 184.0" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M305.1 320.0Q370.0 320.0 434.9 320.0" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M305.1 320.0Q370.0 320.0 434.9 320.0" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M505.1 301.4Q555.0 275.0 604.9 248.6" fill="none" stroke="#455968" stroke-width="2.5"/>
+<rect x="54.9" y="176" width="70.2" height="48" rx="14" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="90" y="208" font-size="21" fill="#fff" text-anchor="middle" font-weight="700">Ana</text>
+<rect x="234.9" y="56" width="70.2" height="48" rx="14" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="270" y="88" font-size="21" fill="#fff" text-anchor="middle" font-weight="700">Ben</text>
+<rect x="234.9" y="296" width="70.2" height="48" rx="14" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="270" y="328" font-size="21" fill="#fff" text-anchor="middle" font-weight="700">Cal</text>
+<rect x="414.9" y="136" width="70.2" height="48" rx="14" fill="#ffc039" stroke="#79032b" stroke-width="4"/><text x="450" y="168" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Dee</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="450" y="209" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">2 in common</text>
+<rect x="434.9" y="296" width="70.2" height="48" rx="14" fill="#ffc039" stroke="#79032b" stroke-width="4"/><text x="470" y="328" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Eli</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="470" y="369" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">1 in common</text>
+<rect x="604.9" y="206" width="70.2" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="640" y="238" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Fay</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Ana's friends</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">Ben, Cal</text>
+<text x="760" y="120" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Their friends</text>
+<text x="760" y="153" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">Dee, Eli</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">3 / 4</text>
+</g></svg>

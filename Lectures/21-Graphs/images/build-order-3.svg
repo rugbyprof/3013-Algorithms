@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Building a program in the right order, step 3 of 6</title><desc id="d">core needed only log.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M125.1 200.0Q165.0 200.0 191.2 200.0" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#m79032b)"/>
+<path d="M272.0 176.0Q320.0 140.0 365.4 106.0" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M272.0 224.0Q320.0 260.0 365.4 294.1" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M429.0 99.3Q490.0 140.0 539.1 172.7" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M429.0 300.7Q490.0 260.0 539.1 227.3" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<rect x="54.9" y="176" width="70.2" height="48" rx="14" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="90" y="208" font-size="21" fill="#fff" text-anchor="middle" font-weight="700">log</text>
+<rect x="198.2" y="176" width="83.6" height="48" rx="14" fill="#ffc039" stroke="#79032b" stroke-width="4"/><text x="240" y="208" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">core</text>
+<rect x="371" y="56" width="58" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="400" y="88" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">ui</text>
+<rect x="371" y="296" width="58" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="400" y="328" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">db</text>
+<rect x="544.9" y="176" width="70.2" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="580" y="208" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">app</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Step</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">2</text>
+<text x="760" y="120" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Now</text>
+<text x="760" y="153" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">core</text>
+<text x="760" y="196" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Already done</text>
+<text x="760" y="229" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">1</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">3 / 6</text>
+</g></svg>

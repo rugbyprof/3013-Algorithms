@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Planning courses by semester, step 1 of 5</title><desc id="d">An arrow means "take this one first." How many semesters do we need?</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M168.6 90.0Q195.0 90.0 214.4 90.0" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M324.9 114.0Q370.0 145.0 409.3 172.0" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M358.6 80.2Q395.0 75.0 424.5 70.8" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M484.0 224.0Q535.0 260.0 580.3 292.0" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M168.6 302.6Q360.0 310.0 531.0 316.6" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M168.6 280.4Q275.0 250.0 359.3 225.9" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<rect x="31.400000000000006" y="66" width="137.2" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="100" y="98" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Coding 1</text>
+<rect x="31.400000000000006" y="276" width="137.2" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="100" y="308" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Discrete</text>
+<rect x="221.4" y="66" width="137.2" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="290" y="98" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Coding 2</text>
+<rect x="361.3" y="176" width="177.4" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="450" y="208" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Data Struct</text>
+<rect x="431.4" y="36" width="137.2" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="500" y="68" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Hardware</text>
+<rect x="538" y="296" width="164" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="620" y="328" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">Algorithms</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Vertices</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">courses</text>
+<text x="760" y="120" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Edges</text>
+<text x="760" y="153" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">prerequisites</text>
+<text x="760" y="196" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Directed?</text>
+<text x="760" y="229" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">yes</text>
+<text x="760" y="272" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Weighted?</text>
+<text x="760" y="305" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">no</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">1 / 5</text>
+</g></svg>

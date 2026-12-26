@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Counting flights from Wichita Falls, step 2 of 5</title><desc id="d">One flight gets us only to DFW.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M105.1 210.0Q160.0 210.0 214.9 210.0" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M105.1 210.0Q160.0 210.0 214.9 210.0" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M263.7 186.0Q290.0 140.0 316.3 94.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M285.1 233.4Q340.0 270.0 394.9 306.6" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M285.1 204.6Q380.0 190.0 474.9 175.4" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M365.1 89.5Q420.0 120.0 474.9 150.5" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M365.1 68.7Q465.0 65.0 564.9 61.3" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M465.1 330.0Q530.0 330.0 594.9 330.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M442.0 306.0Q470.0 250.0 498.0 194.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<rect x="34.9" y="186" width="70.2" height="48" rx="14" fill="#79032b" stroke="#79032b" stroke-width="2.5"/><text x="70" y="218" font-size="21" fill="#fff" text-anchor="middle" font-weight="700">SPS</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="70" y="259" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">0</text>
+<rect x="214.9" y="186" width="70.2" height="48" rx="14" fill="#ffc039" stroke="#79032b" stroke-width="4"/><text x="250" y="218" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">DFW</text>
+<text paint-order="stroke" stroke="#fff" stroke-width="7" x="250" y="259" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">1</text>
+<rect x="294.9" y="46" width="70.2" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="330" y="78" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">DEN</text>
+<rect x="394.9" y="306" width="70.2" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="430" y="338" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">ATL</text>
+<rect x="474.9" y="146" width="70.2" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="510" y="178" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">ORD</text>
+<rect x="594.9" y="306" width="70.2" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="630" y="338" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">MIA</text>
+<rect x="564.9" y="36" width="70.2" height="48" rx="14" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="600" y="68" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">SEA</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Flights</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">1</text>
+<text x="760" y="120" font-size="19" fill="#455968" text-anchor="start" font-weight="700">New airports</text>
+<text x="760" y="153" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">DFW</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">2 / 5</text>
+</g></svg>

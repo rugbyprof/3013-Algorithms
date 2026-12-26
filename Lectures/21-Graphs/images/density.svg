@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Sparse and dense</title><desc id="d">Both graphs have 8 vertices.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M306.8 43.1Q333.0 54.0 359.2 64.9" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M397.1 102.8Q408.0 129.0 418.9 155.2" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M418.9 208.8Q408.0 235.0 397.1 261.2" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M359.2 299.1Q333.0 310.0 306.8 320.9" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M253.2 320.9Q227.0 310.0 200.8 299.1" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M162.9 261.2Q152.0 235.0 141.1 208.8" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M141.1 155.2Q152.0 129.0 162.9 102.8" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M359.2 87.1Q258.0 129.0 156.8 170.9" fill="none" stroke="#455968" stroke-width="2.5"/>
+<circle cx="280" cy="32" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="280" y="40" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="386" cy="76" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="386" y="84" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="430" cy="182" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="430" y="190" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="386" cy="288" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="386" y="296" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<circle cx="280" cy="332" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="280" y="340" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<circle cx="174" cy="288" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="174" y="296" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<circle cx="130" cy="182" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="130" y="190" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">G</text>
+<circle cx="174" cy="76" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="174" y="84" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">H</text>
+<path d="M906.8 43.1Q933.0 54.0 959.2 64.9" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M900.5 52.5Q955.0 107.0 1009.5 161.5" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M891.1 58.8Q933.0 160.0 974.9 261.2" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M868.9 58.8Q827.0 160.0 785.1 261.2" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M859.5 52.5Q805.0 107.0 750.5 161.5" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M853.2 43.1Q827.0 54.0 800.8 64.9" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M997.1 102.8Q1008.0 129.0 1018.9 155.2" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M986.0 105.0Q986.0 182.0 986.0 259.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M974.9 102.8Q933.0 204.0 891.1 305.2" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M959.2 87.1Q858.0 129.0 756.8 170.9" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M957.0 76.0Q880.0 76.0 803.0 76.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M1018.9 208.8Q1008.0 235.0 997.1 261.2" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M1009.5 202.5Q955.0 257.0 900.5 311.5" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M1003.2 193.1Q902.0 235.0 800.8 276.9" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M1003.2 170.9Q902.0 129.0 800.8 87.1" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M959.2 299.1Q933.0 310.0 906.8 320.9" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M957.0 288.0Q880.0 288.0 803.0 288.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M959.2 276.9Q858.0 235.0 756.8 193.1" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M853.2 320.9Q827.0 310.0 800.8 299.1" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M859.5 311.5Q805.0 257.0 750.5 202.5" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M868.9 305.2Q827.0 204.0 785.1 102.8" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M762.9 261.2Q752.0 235.0 741.1 208.8" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M774.0 259.0Q774.0 182.0 774.0 105.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M741.1 155.2Q752.0 129.0 762.9 102.8" fill="none" stroke="#455968" stroke-width="2.5"/>
+<circle cx="880" cy="32" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="880" y="40" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="986" cy="76" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="986" y="84" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="1030" cy="182" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="1030" y="190" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="986" cy="288" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="986" y="296" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<circle cx="880" cy="332" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="880" y="340" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<circle cx="774" cy="288" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="774" y="296" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<circle cx="730" cy="182" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="730" y="190" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">G</text>
+<circle cx="774" cy="76" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="774" y="84" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">H</text>
+<text x="280" y="388" font-size="22" fill="#455968" text-anchor="middle" font-weight="700">sparse: 8 of 28 possible edges</text>
+<text x="880" y="388" font-size="22" fill="#455968" text-anchor="middle" font-weight="700">dense: 24 of 28 possible edges</text>
+</g></svg>

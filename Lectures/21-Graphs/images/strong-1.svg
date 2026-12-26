@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Weakly and strongly connected, step 1 of 4</title><desc id="d">Ignore the arrows for a moment. The graph is connected, so we call it weakly connected.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M139.0 90.0Q335.0 90.0 531.0 90.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M560.0 119.0Q560.0 200.0 560.0 281.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M110.0 119.0Q110.0 200.0 110.0 281.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M139.0 310.0Q335.0 310.0 531.0 310.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<circle cx="110" cy="90" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="110" y="98" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="560" cy="90" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="560" y="98" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="560" cy="310" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="560" y="318" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="110" cy="310" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="110" y="318" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Ignoring the arrows</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">connected</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">1 / 4</text>
+</g></svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Building a graph, step 4 of 4</title><desc id="d">The finished graph has order 6 and size 7. We'll use it in every deck.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M108.2 103.3Q190.0 84.0 271.8 64.7" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M90.0 137.2Q115.0 205.0 140.0 272.8" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M328.6 63.0Q420.0 79.0 511.4 95.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M313.1 83.9Q345.0 146.5 376.9 209.1" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M313.1 83.9Q345.0 146.5 376.9 209.1" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M518.4 119.4Q465.0 167.5 411.6 215.6" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M518.4 119.4Q465.0 167.5 411.6 215.6" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M178.0 292.4Q270.0 267.5 362.0 242.6" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M178.0 292.4Q270.0 267.5 362.0 242.6" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M417.8 243.1Q510.0 270.0 602.2 296.9" fill="none" stroke="#ffc039" stroke-width="13" stroke-linecap="round"/>
+<path d="M417.8 243.1Q510.0 270.0 602.2 296.9" fill="none" stroke="#79032b" stroke-width="4"/>
+<circle cx="80" cy="110" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="80" y="118" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="300" cy="58" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="300" y="66" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="540" cy="100" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="540" y="108" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="150" cy="300" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="150" y="308" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<circle cx="390" cy="235" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="390" y="243" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<circle cx="630" cy="305" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="630" y="313" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">V, the vertices</text>
+<text x="760" y="77" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">{A, B, C, D, E, F}</text>
+<text x="760" y="120" font-size="19" fill="#455968" text-anchor="start" font-weight="700">E, the edges</text>
+<text x="760" y="153" font-size="25.2" fill="#182637" text-anchor="start" font-weight="700">{AB, AD, BC, BE, CE, DE, EF}</text>
+<text x="760" y="196" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Order, |V|</text>
+<text x="760" y="229" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">6</text>
+<text x="760" y="272" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Size, |E|</text>
+<text x="760" y="305" font-size="28.0" fill="#182637" text-anchor="start" font-weight="700">7</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">4 / 4</text>
+</g></svg>

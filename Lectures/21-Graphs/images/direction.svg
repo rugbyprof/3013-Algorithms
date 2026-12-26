@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Undirected and directed</title><desc id="d">On the left you can go from B to A. On the right you can't.</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M119.0 90.0Q255.0 90.0 391.0 90.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M90.0 119.0Q90.0 190.0 90.0 261.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M420.0 119.0Q420.0 190.0 420.0 261.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M119.0 290.0Q255.0 290.0 391.0 290.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M395.2 105.0Q255.0 190.0 114.8 275.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<circle cx="90" cy="90" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="90" y="98" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="420" cy="90" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="420" y="98" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="90" cy="290" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="90" y="298" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="420" cy="290" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="420" y="298" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<path d="M759.0 90.0Q895.0 90.0 1024.0 90.0" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M730.0 261.0Q730.0 190.0 730.0 126.0" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M1060.0 119.0Q1060.0 190.0 1060.0 254.0" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M1031.0 290.0Q895.0 290.0 766.0 290.0" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<path d="M1035.2 105.0Q895.0 190.0 760.8 271.3" fill="none" stroke="#455968" stroke-width="2.5" marker-end="url(#m455968)"/>
+<circle cx="730" cy="90" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="730" y="98" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="1060" cy="90" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="1060" y="98" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="730" cy="290" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="730" y="298" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="1060" cy="290" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="1060" y="298" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<text x="255" y="375" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">undirected</text>
+<text x="895" y="375" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">directed</text>
+</g></svg>

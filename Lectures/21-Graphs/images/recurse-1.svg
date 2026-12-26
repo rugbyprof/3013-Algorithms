@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d">
+<title id="t">Recursion on a tree, step 1 of 6</title><desc id="d">Call visit(A).</desc>
+<defs><marker id="m79032b" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#79032b"/></marker><marker id="m455968" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#455968"/></marker><marker id="mc3cdd5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="9" refY="8" orient="auto"><path d="M0 1L16 8L0 15Z" fill="#c3cdd5"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<path d="M328.5 69.5Q295.0 100.0 261.5 130.5" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M371.5 69.5Q405.0 100.0 438.5 130.5" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M218.5 169.5Q185.0 200.0 151.5 230.5" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M261.5 169.5Q295.0 200.0 328.5 230.5" fill="none" stroke="#455968" stroke-width="2.5"/>
+<path d="M350.0 279.0Q350.0 300.0 350.0 321.0" fill="none" stroke="#455968" stroke-width="2.5"/>
+<circle cx="350" cy="50" r="37" fill="#fff" stroke="#ffc039" stroke-width="5"/><circle cx="350" cy="50" r="29" fill="#ffc039" stroke="#79032b" stroke-width="4"/><text x="350" y="58" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="240" cy="150" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="240" y="158" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="460" cy="150" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="460" y="158" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<circle cx="130" cy="250" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="130" y="258" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="350" cy="250" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="350" y="258" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<circle cx="350" cy="350" r="29" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/><text x="350" y="358" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<text x="760" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Call stack (newest last)</text>
+<rect x="760" y="56" width="42" height="40" rx="6" fill="#ffc039" stroke="#182637" stroke-width="1.5"/><text x="781" y="84" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<text x="760" y="134" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Printed so far</text>
+<rect x="760" y="146" width="42" height="40" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="1.5"/><text x="781" y="174" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<text x="1164" y="392" font-size="18" fill="#455968" text-anchor="end" font-weight="700">1 / 6</text>
+</g></svg>
