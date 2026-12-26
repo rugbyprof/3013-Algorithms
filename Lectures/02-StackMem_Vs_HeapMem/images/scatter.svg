@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 304" width="1168" height="304" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Array items and linked nodes in memory</title><desc id="d">Array items sit side by side. The nodes 5, 8, 2, and 9 are far apart, so following the links jumps around memory.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect x="0" width="1168" height="304" fill="#fff"/>
+<text x="20" y="28" font-size="21" fill="#79032b" text-anchor="start" font-weight="700">Array: the items are side by side</text>
+<rect x="20" y="44" width="76" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2" />
+<text x="58" y="79" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="96" y="44" width="76" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2" />
+<text x="134" y="79" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<rect x="172" y="44" width="76" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2" />
+<text x="210" y="79" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="248" y="44" width="76" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2" />
+<text x="286" y="79" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<text x="20" y="150" font-size="21" fill="#79032b" text-anchor="start" font-weight="700">Linked list: each node was a separate new</text>
+<rect x="330" y="200" width="64" height="50" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<rect x="394" y="200" width="44" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2" />
+<text x="362" y="233" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="900" y="200" width="64" height="50" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<rect x="964" y="200" width="44" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2" />
+<text x="932" y="233" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<rect x="80" y="200" width="64" height="50" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<rect x="144" y="200" width="44" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2" />
+<text x="112" y="233" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="640" y="200" width="64" height="50" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<rect x="704" y="200" width="44" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2" />
+<text x="672" y="233" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<path d="M416 225V176H930V196" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)" />
+<path d="M986 225V290H110V254" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)" />
+<path d="M166 225V272H670V254" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)" />
+<text x="726" y="232" font-size="24" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+</svg>

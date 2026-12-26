@@ -1,0 +1,14 @@
+{
+  "name": "msu-marp-lecture",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "preview": "marp --theme-set themes/msu.css --watch --preview slides.md",
+    "html": "marp --theme-set themes/msu.css --output slides.html slides.md && node tools/embed.mjs",
+    "pdf": "marp --theme-set themes/msu.css --allow-local-files --pdf --output slides.pdf slides.md",
+    "build": "npm run html && npm run pdf"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "4.5.1"
+  }
+}

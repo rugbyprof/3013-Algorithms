@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-170 0 592 390" width="592" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A dangling pointer into the stack</title><desc id="d">p in main points to x, in a frame that no longer exists.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect x="-170" width="592" height="390" fill="#fff"/>
+<text x="126" y="24" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">Stack</text>
+<rect x="8" y="38" width="236" height="74" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<text x="20" y="62" font-size="19" fill="#79032b" text-anchor="start" font-weight="700">main</text>
+<text x="32" y="94" font-size="20" fill="#182637" text-anchor="start" font-weight="400">p</text>
+<rect x="146" y="72" width="84" height="28" rx="4" fill="#fff" stroke="#182637" stroke-width="2" />
+<rect x="8" y="120" width="236" height="74" rx="4" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="20" y="144" font-size="19" fill="#455968" text-anchor="start" font-weight="700">makeLocal (returned)</text>
+<text x="32" y="176" font-size="20" fill="#455968" text-anchor="start" font-weight="400">x</text>
+<rect x="146" y="154" width="84" height="28" rx="4" fill="#fff" stroke="#455968" stroke-width="2" />
+<text x="188" y="175" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">42?</text>
+<circle cx="188" cy="86" r="6" fill="#79032b"/>
+<path d="M188 86H270V168H234" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)" stroke-dasharray="6 6"/>
+</svg>

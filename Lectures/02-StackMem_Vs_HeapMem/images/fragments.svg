@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 196" width="1168" height="196" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A fragmented heap</title><desc id="d">Six of twelve blocks are free, but never more than two in a row. A request for four blocks does not fit.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect x="0" width="1168" height="196" fill="#fff"/>
+<text x="32" y="28" font-size="22" fill="#79032b" text-anchor="start" font-weight="700">Heap</text>
+<rect x="32" y="44" width="92" height="62" rx="4" fill="#79032b" stroke="#182637" stroke-width="2" />
+<text x="78" y="82" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">used</text>
+<rect x="124" y="44" width="92" height="62" rx="4" fill="#79032b" stroke="#182637" stroke-width="2" />
+<text x="170" y="82" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">used</text>
+<rect x="216" y="44" width="92" height="62" rx="4" fill="#fff" stroke="#455968" stroke-width="2" />
+<text x="262" y="82" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">free</text>
+<rect x="308" y="44" width="92" height="62" rx="4" fill="#fff" stroke="#455968" stroke-width="2" />
+<text x="354" y="82" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">free</text>
+<rect x="400" y="44" width="92" height="62" rx="4" fill="#79032b" stroke="#182637" stroke-width="2" />
+<text x="446" y="82" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">used</text>
+<rect x="492" y="44" width="92" height="62" rx="4" fill="#fff" stroke="#455968" stroke-width="2" />
+<text x="538" y="82" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">free</text>
+<rect x="584" y="44" width="92" height="62" rx="4" fill="#79032b" stroke="#182637" stroke-width="2" />
+<text x="630" y="82" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">used</text>
+<rect x="676" y="44" width="92" height="62" rx="4" fill="#79032b" stroke="#182637" stroke-width="2" />
+<text x="722" y="82" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">used</text>
+<rect x="768" y="44" width="92" height="62" rx="4" fill="#fff" stroke="#455968" stroke-width="2" />
+<text x="814" y="82" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">free</text>
+<rect x="860" y="44" width="92" height="62" rx="4" fill="#79032b" stroke="#182637" stroke-width="2" />
+<text x="906" y="82" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">used</text>
+<rect x="952" y="44" width="92" height="62" rx="4" fill="#fff" stroke="#455968" stroke-width="2" />
+<text x="998" y="82" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">free</text>
+<rect x="1044" y="44" width="92" height="62" rx="4" fill="#fff" stroke="#455968" stroke-width="2" />
+<text x="1090" y="82" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">free</text>
+<text x="32" y="162" font-size="22" fill="#79032b" text-anchor="start" font-weight="700">Request</text>
+<rect x="142" y="130" width="92" height="52" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2" />
+<rect x="234" y="130" width="92" height="52" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2" />
+<rect x="326" y="130" width="92" height="52" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2" />
+<rect x="418" y="130" width="92" height="52" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2" />
+<text x="534" y="163" font-size="21" fill="#182637" text-anchor="start" font-weight="700">needs four in a row</text>
+</svg>

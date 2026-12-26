@@ -3,7 +3,7 @@
 | Is Due | Folder | Title | Description | Date Due | Days Left |
 | :-----: | :-----: | :---- | :---------- | :------- | :-------: |
 | — | [L01-Algorithm_Journey](./01-Algorithm_Journey/) | Algorithm Journey | Compare algorithms and data structures by tracing the operations they support. | N/A | N/A |
-| — | [L02-StackMemVsHeapMem](./02-StackMemVsHeapMem/) | NO TITLE | NO DESCRIPTION | N/A | N/A |
+| — | [L02-StackMem_Vs_HeapMem](./02-StackMem_Vs_HeapMem/) | Stack memory and heap memory | Where variables live, how long they last, and who cleans up, traced step by step in C++. | N/A | N/A |
 | — | [L03-ListVsArray](./03-ListVsArray/) | NO TITLE | NO DESCRIPTION | N/A | N/A |
 | — | [L04-Big_O](./04-Big_O/) | Big O notation | Trace C++ examples and compare eight growth functions. | N/A | N/A |
 | — | [L05-LinkedList](./05-LinkedList/) | NO TITLE | NO DESCRIPTION | N/A | N/A |
@@ -28,4 +28,4 @@
 | — | [L24-StudentAlgorithms](./24-StudentAlgorithms/) | NO TITLE | NO DESCRIPTION | N/A | N/A |
 | — | [L25-Json](./25-Json/) | NO TITLE | NO DESCRIPTION | N/A | N/A |
 
-<sup>Last Updated: 2026-12-26 (Sat @ 11:02)</sup>
+<sup>Last Updated: 2026-12-26 (Sat @ 11:15)</sup>

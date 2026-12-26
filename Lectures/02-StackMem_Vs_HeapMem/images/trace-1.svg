@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 390" width="592" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">main calls makeScores</title><desc id="d">Two frames on the stack. The heap is empty.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect x="0" width="592" height="390" fill="#fff"/>
+<text x="126" y="24" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">Stack</text>
+<text x="467" y="24" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">Heap</text>
+<path d="M296 8V382" stroke="#bdccd5" stroke-width="2"/>
+<rect x="8" y="38" width="236" height="108" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<text x="20" y="62" font-size="19" fill="#79032b" text-anchor="start" font-weight="700">main</text>
+<text x="32" y="94" font-size="20" fill="#182637" text-anchor="start" font-weight="400">count</text>
+<rect x="146" y="72" width="84" height="28" rx="4" fill="#fff" stroke="#182637" stroke-width="2" />
+<text x="188" y="93" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<text x="32" y="128" font-size="20" fill="#182637" text-anchor="start" font-weight="400">mine</text>
+<rect x="146" y="106" width="84" height="28" rx="4" fill="#fff" stroke="#182637" stroke-width="2" />
+<text x="188" y="127" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">?</text>
+<rect x="8" y="154" width="236" height="108" rx="4" fill="#fff3d3" stroke="#182637" stroke-width="2" />
+<text x="20" y="178" font-size="19" fill="#79032b" text-anchor="start" font-weight="700">makeScores</text>
+<text x="32" y="210" font-size="20" fill="#182637" text-anchor="start" font-weight="400">n</text>
+<rect x="146" y="188" width="84" height="28" rx="4" fill="#fff" stroke="#182637" stroke-width="2" />
+<text x="188" y="209" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<text x="32" y="244" font-size="20" fill="#182637" text-anchor="start" font-weight="400">scores</text>
+<rect x="146" y="222" width="84" height="28" rx="4" fill="#fff" stroke="#182637" stroke-width="2" />
+<text x="188" y="243" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">?</text>
+</svg>

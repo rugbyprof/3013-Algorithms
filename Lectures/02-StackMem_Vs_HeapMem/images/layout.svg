@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 390" width="592" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A program in memory</title><desc id="d">From high addresses to low: the stack, growing down; free space; the heap, growing up; static variables; and code.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect x="0" width="592" height="390" fill="#fff"/>
+<rect x="150" y="8" width="260" height="374" rx="4" fill="#fff" stroke="#182637" stroke-width="2" />
+<rect x="150" y="8" width="260" height="66" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2" />
+<text x="280" y="37" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">Stack</text>
+<text x="280" y="60" font-size="16" fill="#182637" text-anchor="middle" font-weight="400">local variables, parameters</text>
+<rect x="150" y="178" width="260" height="66" rx="4" fill="#79032b" stroke="#182637" stroke-width="2" />
+<text x="280" y="207" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">Heap</text>
+<text x="280" y="230" font-size="16" fill="#fff" text-anchor="middle" font-weight="400">anything made with new</text>
+<rect x="150" y="244" width="260" height="66" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<text x="280" y="273" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">Static</text>
+<text x="280" y="296" font-size="16" fill="#182637" text-anchor="middle" font-weight="400">globals, static variables</text>
+<rect x="150" y="310" width="260" height="72" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<text x="280" y="339" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">Code</text>
+<text x="280" y="362" font-size="16" fill="#182637" text-anchor="middle" font-weight="400">your compiled program</text>
+<path d="M280 80V112" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)" />
+<path d="M280 172V140" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)" />
+<text x="312" y="132" font-size="18" fill="#455968" text-anchor="start" font-weight="400">free</text>
+<text x="138" y="32" font-size="18" fill="#455968" text-anchor="end" font-weight="700">high</text>
+<text x="138" y="53" font-size="18" fill="#455968" text-anchor="end" font-weight="700">addresses</text>
+<text x="138" y="352" font-size="18" fill="#455968" text-anchor="end" font-weight="700">low</text>
+<text x="138" y="373" font-size="18" fill="#455968" text-anchor="end" font-weight="700">addresses</text>
+</svg>

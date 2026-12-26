@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 390" width="592" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A full vector</title><desc id="d">The vector object has a pointer, a size, 4, and a capacity, 4. Its four items are on the heap.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect x="0" width="592" height="390" fill="#fff"/>
+<text x="126" y="24" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">Stack</text>
+<text x="467" y="24" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">Heap</text>
+<path d="M296 8V382" stroke="#bdccd5" stroke-width="2"/>
+<rect x="350" y="66" width="42" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<text x="371" y="98" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="392" y="66" width="42" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<text x="413" y="98" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<rect x="434" y="66" width="42" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<text x="455" y="98" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="476" y="66" width="42" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<text x="497" y="98" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<text x="350" y="139" font-size="18" fill="#455968" text-anchor="start" font-weight="700">full</text>
+<rect x="8" y="38" width="236" height="142" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<text x="20" y="62" font-size="19" fill="#79032b" text-anchor="start" font-weight="700">v, in main</text>
+<text x="32" y="94" font-size="20" fill="#182637" text-anchor="start" font-weight="400">data</text>
+<rect x="146" y="72" width="84" height="28" rx="4" fill="#fff" stroke="#182637" stroke-width="2" />
+<text x="32" y="128" font-size="20" fill="#182637" text-anchor="start" font-weight="400">size</text>
+<rect x="146" y="106" width="84" height="28" rx="4" fill="#fff" stroke="#182637" stroke-width="2" />
+<text x="188" y="127" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<text x="32" y="162" font-size="20" fill="#182637" text-anchor="start" font-weight="400">capacity</text>
+<rect x="146" y="140" width="84" height="28" rx="4" fill="#fff" stroke="#182637" stroke-width="2" />
+<text x="188" y="161" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<circle cx="188" cy="86" r="6" fill="#79032b"/>
+<path d="M188 86C288 86 260 90 346 90" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)" />
+</svg>

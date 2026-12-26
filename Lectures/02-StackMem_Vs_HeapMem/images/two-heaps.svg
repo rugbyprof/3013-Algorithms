@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 262" width="1168" height="262" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Two different things called a heap</title><desc id="d">On the left, blocks of memory in no order. On the right, a min-heap tree with 2 at the root.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect x="0" width="1168" height="262" fill="#fff"/>
+<text x="292" y="28" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">Heap memory</text>
+<text x="876" y="28" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">The heap data structure</text>
+<path d="M584 8V262" stroke="#bdccd5" stroke-width="2"/>
+<rect x="60" y="60" width="110" height="46" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2" />
+<rect x="220" y="90" width="70" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<rect x="340" y="56" width="150" height="46" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2" />
+<rect x="100" y="150" width="160" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<rect x="320" y="160" width="90" height="46" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2" />
+<rect x="450" y="140" width="80" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<path d="M876,72L776,142" stroke="#455968" stroke-width="2.5"/>
+<path d="M876,72L976,142" stroke="#455968" stroke-width="2.5"/>
+<path d="M776,142L716,212" stroke="#455968" stroke-width="2.5"/>
+<path d="M776,142L836,212" stroke="#455968" stroke-width="2.5"/>
+<circle cx="876" cy="72" r="25" fill="#ffc039" stroke="#182637" stroke-width="2"/><text x="876" y="80" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<circle cx="776" cy="142" r="25" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="776" y="150" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<circle cx="976" cy="142" r="25" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="976" y="150" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<circle cx="836" cy="212" r="25" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="836" y="220" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">6</text>
+<circle cx="716" cy="212" r="25" fill="#edf2f6" stroke="#182637" stroke-width="2"/><text x="716" y="220" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 390" width="592" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A memory leak</title><desc id="d">The function has returned, so its pointer is gone. Nothing points to the heap array.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect x="0" width="592" height="390" fill="#fff"/>
+<text x="126" y="24" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">Stack</text>
+<text x="467" y="24" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">Heap</text>
+<path d="M296 8V382" stroke="#bdccd5" stroke-width="2"/>
+<rect x="350" y="120" width="60" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<text x="380" y="152" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="410" y="120" width="60" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<text x="440" y="152" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">?</text>
+<rect x="470" y="120" width="60" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<text x="500" y="152" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">...</text>
+<text x="350" y="193" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">nobody can delete this</text>
+<rect x="8" y="38" width="236" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2" />
+<text x="20" y="62" font-size="19" fill="#79032b" text-anchor="start" font-weight="700">main</text>
+<rect x="8" y="86" width="236" height="74" rx="4" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="20" y="110" font-size="19" fill="#455968" text-anchor="start" font-weight="700">leak (returned)</text>
+<text x="32" y="142" font-size="20" fill="#455968" text-anchor="start" font-weight="400">p</text>
+<rect x="146" y="120" width="84" height="28" rx="4" fill="#fff" stroke="#455968" stroke-width="2" />
+<text x="188" y="141" font-size="20" fill="#455968" text-anchor="middle" font-weight="700"></text>
+</svg>
