@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 160" width="1168" height="160" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The same items in a linked list</title><desc id="d">Nodes at 1216, 2096, 3040, 4400, and 5520. Each holds the address of the next: 3040, 2096, 5520, 1216, 4400, null.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="160" fill="#fff"/>
+<rect x="30" y="56" width="74" height="60" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="104" y="56" width="96" height="60" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="67" y="95" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<text x="152" y="94" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">4400</text>
+<text x="115" y="144" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">at 1216</text>
+<rect x="262" y="56" width="74" height="60" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="336" y="56" width="96" height="60" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="299" y="95" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<text x="384" y="94" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">5520</text>
+<text x="347" y="144" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">at 2096</text>
+<rect x="494" y="56" width="74" height="60" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<rect x="568" y="56" width="96" height="60" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="531" y="95" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<text x="616" y="94" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">2096</text>
+<text x="579" y="144" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">at 3040</text>
+<rect x="726" y="56" width="74" height="60" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="800" y="56" width="96" height="60" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="763" y="95" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<text x="848" y="94" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">null</text>
+<text x="811" y="144" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">at 4400</text>
+<rect x="958" y="56" width="74" height="60" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="1032" y="56" width="96" height="60" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="995" y="95" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<text x="1080" y="94" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">1216</text>
+<text x="1043" y="144" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">at 5520</text>
+<text x="531" y="24" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">head</text>
+<path d="M531 30V51" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

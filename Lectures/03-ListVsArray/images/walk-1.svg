@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 128" width="1168" height="128" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">After 1 hops</title><desc id="d">p points to the node holding 8.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="128" fill="#fff"/>
+<rect x="530" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="594" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="562" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="930" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="994" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="962" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<rect x="130" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="194" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="162" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="330" y="62" width="64" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<rect x="394" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="362" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<rect x="730" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="794" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="762" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<text x="1015" y="97" font-size="24" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+<circle cx="215" cy="89" r="5" fill="#79032b"/>
+<path d="M215 89H326" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<circle cx="415" cy="89" r="5" fill="#455968"/>
+<path d="M415 89H526" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="615" cy="89" r="5" fill="#455968"/>
+<path d="M615 89H726" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="815" cy="89" r="5" fill="#455968"/>
+<path d="M815 89H926" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="362" y="24" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">p</text>
+<path d="M362 30V57" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 330" width="1168" height="330" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Bytes for each item</title><desc id="d">A double takes 8 bytes in an array, 16 in a singly linked node, and 24 in a doubly linked node. A 100-byte record takes 100, 112, and 120.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="330" fill="#fff"/>
+<text x="20" y="26" font-size="21" fill="#79032b" text-anchor="start" font-weight="700">One double</text>
+<text x="120" y="63" font-size="20" fill="#182637" text-anchor="end" font-weight="400">array</text>
+<rect x="136" y="40" width="59.2" height="32" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="209.2" y="63" font-size="20" fill="#182637" text-anchor="start" font-weight="700">8 bytes</text>
+<text x="120" y="103" font-size="20" fill="#182637" text-anchor="end" font-weight="400">singly</text>
+<rect x="136" y="80" width="59.2" height="32" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="195.2" y="80" width="59.2" height="32" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="268.4" y="103" font-size="20" fill="#182637" text-anchor="start" font-weight="700">16 bytes</text>
+<text x="120" y="143" font-size="20" fill="#182637" text-anchor="end" font-weight="400">doubly</text>
+<rect x="136" y="120" width="59.2" height="32" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="195.2" y="120" width="118.4" height="32" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="327.6" y="143" font-size="20" fill="#182637" text-anchor="start" font-weight="700">24 bytes</text>
+<text x="20" y="194" font-size="21" fill="#79032b" text-anchor="start" font-weight="700">One 100-byte record</text>
+<text x="120" y="231" font-size="20" fill="#182637" text-anchor="end" font-weight="400">array</text>
+<rect x="136" y="208" width="740" height="32" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="890" y="231" font-size="20" fill="#182637" text-anchor="start" font-weight="700">100 bytes</text>
+<text x="120" y="271" font-size="20" fill="#182637" text-anchor="end" font-weight="400">singly</text>
+<rect x="136" y="248" width="740" height="32" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="876" y="248" width="88.80000000000001" height="32" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="978.8000000000001" y="271" font-size="20" fill="#182637" text-anchor="start" font-weight="700">112 bytes</text>
+<text x="120" y="311" font-size="20" fill="#182637" text-anchor="end" font-weight="400">doubly</text>
+<rect x="136" y="288" width="740" height="32" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="876" y="288" width="148" height="32" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="1038" y="311" font-size="20" fill="#182637" text-anchor="start" font-weight="700">120 bytes</text>
+</svg>

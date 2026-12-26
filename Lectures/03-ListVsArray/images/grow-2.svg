@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 180" width="1168" height="180" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Copy into a bigger array</title><desc id="d">The four items are copied to a new array with eight slots.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="180" fill="#fff"/>
+<text x="212" y="51" font-size="20" fill="#79032b" text-anchor="end" font-weight="700">data</text>
+<rect x="230" y="12" width="92" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="276" y="52" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="322" y="12" width="92" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="368" y="52" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<rect x="414" y="12" width="92" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="460" y="52" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="506" y="12" width="92" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="552" y="52" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<text x="212" y="145" font-size="20" fill="#79032b" text-anchor="end" font-weight="700">bigger</text>
+<rect x="230" y="106" width="92" height="62" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="276" y="146" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="322" y="106" width="92" height="62" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="368" y="146" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<rect x="414" y="106" width="92" height="62" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="460" y="146" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="506" y="106" width="92" height="62" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="552" y="146" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<rect x="598" y="106" width="92" height="62" rx="4" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="690" y="106" width="92" height="62" rx="4" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="782" y="106" width="92" height="62" rx="4" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="874" y="106" width="92" height="62" rx="4" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M276 76V102" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M368 76V102" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M460 76V102" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M552 76V102" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

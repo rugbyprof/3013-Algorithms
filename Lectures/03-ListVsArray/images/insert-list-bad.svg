@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 276" width="1168" height="276" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The links changed in the wrong order</title><desc id="d">5 points to 7, and 7 points to itself. Nothing points to 8.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="276" fill="#fff"/>
+<rect x="710" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="774" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="742" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="170" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="234" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="202" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="340" y="172" width="64" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<rect x="404" y="172" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="372" y="207" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<rect x="510" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="574" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="542" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<rect x="910" y="62" width="64" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="974" y="62" width="42" height="54" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="942" y="97" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<text x="995" y="97" font-size="24" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+<circle cx="255" cy="89" r="5" fill="#79032b"/>
+<path d="M255 89C255 199 255 199 336 199" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<circle cx="595" cy="89" r="5" fill="#455968"/>
+<path d="M595 89H706" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="795" cy="89" r="5" fill="#455968"/>
+<path d="M795 89H906" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="425" cy="199" r="5" fill="#79032b"/>
+<path d="M425 199V254H372V230" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="202" y="24" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">prev</text>
+<path d="M202 30V57" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="700" y="160" font-size="20" fill="#79032b" text-anchor="start" font-weight="700">nobody can reach these</text>
+</svg>

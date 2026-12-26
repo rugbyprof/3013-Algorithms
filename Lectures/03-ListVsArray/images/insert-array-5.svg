@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 164" width="1168" height="164" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Write 7 at index 1</title><desc id="d">Array: 5, 7, 8, 2, 9, 4.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="164" fill="#fff"/>
+<rect x="308" y="70" width="92" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="354" y="110" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<text x="354" y="158" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">0</text>
+<rect x="400" y="70" width="92" height="62" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="446" y="110" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<text x="446" y="158" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">1</text>
+<rect x="492" y="70" width="92" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="538" y="110" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<text x="538" y="158" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">2</text>
+<rect x="584" y="70" width="92" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="630" y="110" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<text x="630" y="158" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">3</text>
+<rect x="676" y="70" width="92" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="722" y="110" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<text x="722" y="158" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">4</text>
+<rect x="768" y="70" width="92" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="814" y="110" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<text x="814" y="158" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">5</text>
+</svg>
