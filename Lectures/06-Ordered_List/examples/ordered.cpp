@@ -4,7 +4,7 @@
 using namespace std;
 
 int main(int argc, char *argv[]) {
-    const char *filename = argc > 1 ? argv[1] : "../data.txt";
+    const char *filename = argc > 1 ? argv[1] : "data.txt";
     ifstream in(filename);
     if (!in) {
         cerr << "Can't open " << filename << "\n";

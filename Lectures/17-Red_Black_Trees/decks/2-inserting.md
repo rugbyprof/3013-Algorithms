@@ -8,13 +8,18 @@ description: Paint it red, look at the uncle, and fix it if you have to.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / RED-BLACK TREES 2 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-red-black-trees-dark.png)
 
-# Inserting
+<!-- _class: title -->
+
+### RED-BLACK TREES 2 OF 3
+
+## Inserting
 
 Five cases. Two of them take no work at all.
 

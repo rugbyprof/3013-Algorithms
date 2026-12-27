@@ -22,13 +22,13 @@ footer: CMPS 3013   /   Advanced Structures and Algorithms
 
 It compiles. It prints the right answer. Would you turn it in?
 
-<!-- Third of three decks. It uses main.cpp in this folder, the older program for this lecture. Have students open it on their own machines. Every bug here was confirmed by running the program. Let them look for ten minutes before you go on. -->
+<!-- Third of three decks. It uses find_the_bugs.cpp in the examples folder, the older program for this lecture. Have students open it on their own machines. Every bug here was confirmed by running the program. Let them look for ten minutes before you go on. -->
 
 ---
 
 ## It looks fine
 
-[main.cpp](../main.cpp) reads names and ages from `data.txt` and inserts them in order:
+[find_the_bugs.cpp](../examples/find_the_bugs.cpp) reads names and ages from `data.txt` and inserts them in order:
 
 ```text
 Abby->Chuck->Daphne->Donnie->Echo->Gerald->MarkyMark->Raphael->NULL
@@ -229,7 +229,7 @@ int count = 0;
 
 ## Your turn
 
-Fix `main.cpp` without looking at `ordered_list.hpp`. Then test it with:
+Fix `find_the_bugs.cpp` without looking at `ordered_list.hpp`. Then test it with:
 
 1. A second Abby, and a second Raphael
 2. A new first name, and a new last name

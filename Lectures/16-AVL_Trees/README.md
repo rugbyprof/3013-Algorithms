@@ -21,7 +21,7 @@ date_due:
 
 **CMPS 3013 · Advanced Structures and Algorithms · Midwestern State University**
 
-[Lecture PDF](./slides.pdf) · [Offline presentation](./slides.html) · [Marp source with speaker notes](./slides.md) · [C++ lab](#run-the-lab) · [Original file guide](#original-file-guide)
+[Lecture PDF](./decks/1-avl-trees.pdf) · [Offline presentation](./decks/1-avl-trees.html) · [Marp source with speaker notes](./decks/1-avl-trees.md) · [C++ lab](#run-the-lab) · [Original file guide](#original-file-guide)
 
 How tall is a binary search tree containing 235 animal names? With the supplied file, the answer was **232 levels for the ordinary BST and 8 for the AVL tree**. Both received the same keys in the same order. The difference came from how the trees handled new arrivals.
 
@@ -42,7 +42,7 @@ By the end of the lesson you should be able to calculate a balance factor, choos
 | 27–31 | [Complexity](#why-height-is-logarithmic), [lab](#run-the-lab) and [Graphviz](#reading-the-graphviz-files) | Where does the implementation spend its time? |
 | 32–33 | [Practice](#check-your-understanding) | Can you defend every link after an LR repair? |
 
-Download the folder and open `slides.html` in a browser for offline presentation. Use the arrow keys to advance. The PDF works well for GitHub viewing and omits presenter comments. The last slide contains the practice solution.
+Download the folder and open `decks/1-avl-trees.html` in a browser for offline presentation. Use the arrow keys to advance. The PDF works well for GitHub viewing and omits presenter comments. The last slide contains the practice solution.
 
 ## Two invariants
 
@@ -51,7 +51,7 @@ An AVL tree takes its name from Adelson-Velsky and Landis. It is a binary search
 1. **Search order.** With distinct keys, every key in the left subtree is smaller than the node’s key. Every key in the right subtree is larger.
 2. **Height balance.** The heights of the two child subtrees differ by at most one.
 
-A height of zero means the subtree is empty. A leaf has height one. This lesson uses the convention in the supplied [C++ height function](./original/integer/avlTree.cpp#L245) and [balance factor function](./original/integer/avlTree.cpp#L286).
+A height of zero means the subtree is empty. A leaf has height one. This lesson uses the convention in the supplied [C++ height function](./examples/integer/avlTree.cpp#L245) and [balance factor function](./examples/integer/avlTree.cpp#L286).
 
 For a nonempty node $p$, compute its height and balance factor using its children.
 
@@ -91,7 +91,7 @@ The zero entries matter after deletion. In all four three-key examples, 20 becom
 
 The order is **A, M, N, Q, Z** before and after the rotation. M rises. Q becomes M’s right child. N is greater than M and smaller than Q, so it fits on the left of Q. If N represents a whole subtree, every one of its keys lies in that same interval.
 
-The following excerpt isolates the pointer changes in [rotateRight](./original/integer/avlTree.cpp#L356). Assume the left child exists.
+The following excerpt isolates the pointer changes in [rotateRight](./examples/integer/avlTree.cpp#L356). Assume the left child exists.
 
 ```cpp
 node* Temp = SubRoot->left;    // Save M before changing any links.
@@ -170,7 +170,7 @@ $$
 
 The minimum at least doubles every two levels. A tree of $n$ nodes therefore has height $O(\log n)$. With constant-time key comparisons and cached heights, lookup, insertion and deletion each take $O(\log n)$ worst-case time. A single rotation changes a constant number of links. Deletion can require repairs along the path.
 
-The original implementation [walks the whole tree](./original/integer/avlTree.cpp#L302) after inserting and recursively computes heights at many nodes. Its balanced result does **not** imply logarithmic insertion time. The [new reference demonstration](./examples/avl_demo.cpp) limits maintenance to the search path. Its separate audit and inorder printout intentionally visit all nodes for teaching.
+The original implementation [walks the whole tree](./examples/integer/avlTree.cpp#L302) after inserting and recursively computes heights at many nodes. Its balanced result does **not** imply logarithmic insertion time. The [new reference demonstration](./examples/avl_demo.cpp) limits maintenance to the search path. Its separate audit and inorder printout intentionally visit all nodes for teaching.
 
 ## Run the lab
 
@@ -189,8 +189,8 @@ mkdir -p build
 c++ -std=c++17 examples/avl_demo.cpp -o build/demo
 ./build/demo
 c++ -std=c++17 examples/compare.cpp -o build/bst
-c++ -std=c++17 -DUSE_AVL examples/compare.cpp original/words/avlTree.cpp -o build/avl
-words=original/words/word_files/animals.txt
+c++ -std=c++17 -DUSE_AVL examples/compare.cpp examples/words/avlTree.cpp -o build/avl
+words=examples/words/word_files/animals.txt
 ./build/bst "$words" file
 ./build/avl "$words" file
 ./build/bst "$words" sorted
@@ -210,38 +210,36 @@ The comparison driver keeps the first 235 distinct, case-sensitive tokens in fil
 | Adjectives | File | 23 | 9 |
 | Adjectives | Sorted | 235 | 8 |
 
-These are measured heights, not elapsed times. Try `bash examples/run_lab.sh original/words/word_files/adjectives.txt`. Why does sorting change the ordinary adjective BST so much more than the ordinary animal BST? Inspect the first twenty entries of each file before answering.
+These are measured heights, not elapsed times. Try `bash examples/run_lab.sh examples/words/word_files/adjectives.txt`. Why does sorting change the ordinary adjective BST so much more than the ordinary animal BST? Inspect the first twenty entries of each file before answering.
 
 ## Original file guide
 
-The 20 supplied AVL files are preserved under [original](./original/). The upload flattened the directory names. The arrangement below restores the two header and implementation pairs by matching their parameter types and the drivers’ include paths. The archived files retain their original contents, including their older relative links. Use this index for the corrected paths.
+The original AVL programs are in [integer](./examples/integer/) and [words](./examples/words/). The upload flattened the directory names. The arrangement below restores the two header and implementation pairs by matching their parameter types and the drivers’ include paths. The files keep their original contents, including their older relative links. Use this index for the corrected paths.
 
 ### Lecture and integer example
 
 | File | How to use it |
 |---|---|
-| [Original overview](./original/README.md) | The short starting outline uploaded as `README(2).md`. This expanded guide replaces it as the entry point. |
-| [Original PowerPoint](./original/avl_trees.ppt) | Terry Griffin and Tina Johnson’s 111-slide MSU lecture. Slides 14–48 explore rotations, 49–86 trace insertion, 87–104 cover deletion, and 105–111 address implementation. The original attributes its overview and operations material to [Wikipedia’s AVL tree article](https://en.wikipedia.org/wiki/AVL_tree). |
-| [Integer directory notes](./original/integer/README.md) | Uploaded as `README(3).md`. Its old header link points to a graph file. Use the header link below. |
-| [Integer header](./original/integer/avlTree.h) | Defines the integer node, its child and parent pointers, the stored balance factor and the public `avlTree` interface. |
-| [Integer implementation](./original/integer/avlTree.cpp) | Follow recursive insertion into `computeAvlValues`, then compare the two rotation functions with the diagrams. |
-| [Random integer driver](./original/integer/avl_test.cpp) | Seeds from the clock, inserts 150 values from 0 through 4999 and writes `viz.txt`. A fresh run will usually produce a different tree. |
-| [Saved integer graph](./original/integer/viz.txt) | An AVL graph fragment containing 150 keyed declarations but only 147 distinct key-based IDs. See the graph lab below. |
+| [Integer directory notes](./examples/integer/README.md) | Uploaded as `README(3).md`. Its old header link points to a graph file. Use the header link below. |
+| [Integer header](./examples/integer/avlTree.h) | Defines the integer node, its child and parent pointers, the stored balance factor and the public `avlTree` interface. |
+| [Integer implementation](./examples/integer/avlTree.cpp) | Follow recursive insertion into `computeAvlValues`, then compare the two rotation functions with the diagrams. |
+| [Random integer driver](./examples/integer/avl_test.cpp) | Seeds from the clock, inserts 150 values from 0 through 4999 and writes `viz.txt`. A fresh run will usually produce a different tree. |
+| [Saved integer graph](./examples/integer/viz.txt) | An AVL graph fragment containing 150 keyed declarations but only 147 distinct key-based IDs. See the graph lab below. |
 
 ### Word trees
 
-The uploaded files named `avlTree(1).h` and `avlTree(1).cpp` use strings. They now live together in [original/words](./original/words/) under the filenames expected by the includes. The unnumbered originals are the integer pair. Compile the integer and string variants as separate programs because both define `node` and `avlTree`.
+The uploaded files named `avlTree(1).h` and `avlTree(1).cpp` use strings. They now live together in [examples/words](./examples/words/) under the filenames expected by the includes. The unnumbered originals are the integer pair. Compile the integer and string variants as separate programs because both define `node` and `avlTree`.
 
 | File | How to use it |
 |---|---|
-| [Word directory notes](./original/words/README.md) | Uploaded as `README(4).md`. Describes the planned word-list folder and two drivers. |
-| [String AVL header](./original/words/avlTree.h) | The string-valued node and method declarations for the word lab. |
-| [String AVL implementation](./original/words/avlTree.cpp) | Applies the original rotation logic to lexicographic comparisons. Compare its `insert` signature with the integer version. |
-| [AVL word driver](./original/words/avlTree_main.cpp) | Reads `./word_files/adjectives.txt`, prints tokens and writes the AVL graph fragment. |
-| [BST implementation](./original/words/bsTree.cpp) | Implements an ordinary word BST with height, count, deletion and DOT export. The driver includes this file directly. |
-| [BST word driver](./original/words/bsTree_main.cpp) | Reads the same adjective path and writes a wrapped DOT graph. Compile this driver by itself. |
-| [Saved AVL word graph](./original/words/avlTree_viz.txt) | Contains 15,571 keyed declarations and balance labels. It omits the outer graph declaration. |
-| [Saved BST word graph](./original/words/bsTree_viz.txt) | Contains 15,571 keyed declarations and the outer graph declaration. Compare the edge statements with those in the AVL snapshot. |
+| [Word directory notes](./examples/words/README.md) | Uploaded as `README(4).md`. Describes the planned word-list folder and two drivers. |
+| [String AVL header](./examples/words/avlTree.h) | The string-valued node and method declarations for the word lab. |
+| [String AVL implementation](./examples/words/avlTree.cpp) | Applies the original rotation logic to lexicographic comparisons. Compare its `insert` signature with the integer version. |
+| [AVL word driver](./examples/words/avlTree_main.cpp) | Reads `./word_files/adjectives.txt`, prints tokens and writes the AVL graph fragment. |
+| [BST implementation](./examples/words/bsTree.cpp) | Implements an ordinary word BST with height, count, deletion and DOT export. The driver includes this file directly. |
+| [BST word driver](./examples/words/bsTree_main.cpp) | Reads the same adjective path and writes a wrapped DOT graph. Compile this driver by itself. |
+| [Saved AVL word graph](./examples/words/avlTree_viz.txt) | Contains 15,571 keyed declarations and balance labels. It omits the outer graph declaration. |
+| [Saved BST word graph](./examples/words/bsTree_viz.txt) | Contains 15,571 keyed declarations and the outer graph declaration. Compare the edge statements with those in the AVL snapshot. |
 
 ### Word files
 
@@ -249,22 +247,22 @@ Counts use whitespace-separated tokens and case-sensitive matching. An entry on 
 
 | File | Tokens | Distinct | Suggested investigation |
 |---|---:|---:|---|
-| [animals.txt](./original/words/word_files/animals.txt) | 235 | 235 | Compare this nearly sorted list with its sorted copy. |
-| [adjectives.txt](./original/words/word_files/adjectives.txt) | 15,571 | 11,789 | This is the original drivers’ input. Compare the first 235 distinct words with the animal list. |
-| [adverbs.txt](./original/words/word_files/adverbs.txt) | 3,237 | 2,696 | Inspect capitalization and predict string comparison order. |
-| [nouns.txt](./original/words/word_files/nouns.txt) | 53,737 | 40,527 | Sample a fixed prefix before trying a larger workload. |
-| [verbs.txt](./original/words/word_files/verbs.txt) | 12,018 | 6,064 | Consider storing repeated words with a frequency counter. |
+| [animals.txt](./examples/words/word_files/animals.txt) | 235 | 235 | Compare this nearly sorted list with its sorted copy. |
+| [adjectives.txt](./examples/words/word_files/adjectives.txt) | 15,571 | 11,789 | This is the original drivers’ input. Compare the first 235 distinct words with the animal list. |
+| [adverbs.txt](./examples/words/word_files/adverbs.txt) | 3,237 | 2,696 | Inspect capitalization and predict string comparison order. |
+| [nouns.txt](./examples/words/word_files/nouns.txt) | 53,737 | 40,527 | Sample a fixed prefix before trying a larger workload. |
+| [verbs.txt](./examples/words/word_files/verbs.txt) | 12,018 | 6,064 | Consider storing repeated words with a frequency counter. |
 
 ### Reading the original C++ critically
 
 | What to inspect | Consequence or exercise |
 |---|---|
-| [Input loop](./original/words/avlTree_main.cpp) in both word drivers | A failed extraction can reuse the previous token. A missing file can leave the loop running. Check that the file opened and use `while (fin >> word)`. The commented-out `break` does not cap the input. |
-| [Insertion](./original/integer/avlTree.cpp#L29) and [BST insertion](./original/words/bsTree.cpp#L46) | The unrotated AVL insertion initially sends equal keys left. The BST sends them right. Rotations can move equal keys across a parent. Choose a consistent duplicate policy before checking strict order. |
-| [Removal](./original/integer/avlTree.cpp#L139) | The original AVL code performs BST removal without a balancing pass. Use the new demo for AVL deletion. |
-| [Rotations](./original/integer/avlTree.cpp#L327) | They change child links without repairing all parent pointers. Trace the links from the root before relying on the debug dump. |
-| [Traversal methods](./original/integer/avlTree.cpp#L84) | The preorder and postorder routines recurse using `inorder`. Test them on an asymmetric tree and identify which calls should change. |
-| [AVL destructor](./original/integer/avlTree.cpp#L14) and [BST destructor](./original/words/bsTree.cpp#L274) | Neither releases all remaining nodes at destruction. Compare this ownership model with the reference demo. |
+| [Input loop](./examples/words/avlTree_main.cpp) in both word drivers | A failed extraction can reuse the previous token. A missing file can leave the loop running. Check that the file opened and use `while (fin >> word)`. The commented-out `break` does not cap the input. |
+| [Insertion](./examples/integer/avlTree.cpp#L29) and [BST insertion](./examples/words/bsTree.cpp#L46) | The unrotated AVL insertion initially sends equal keys left. The BST sends them right. Rotations can move equal keys across a parent. Choose a consistent duplicate policy before checking strict order. |
+| [Removal](./examples/integer/avlTree.cpp#L139) | The original AVL code performs BST removal without a balancing pass. Use the new demo for AVL deletion. |
+| [Rotations](./examples/integer/avlTree.cpp#L327) | They change child links without repairing all parent pointers. Trace the links from the root before relying on the debug dump. |
+| [Traversal methods](./examples/integer/avlTree.cpp#L84) | The preorder and postorder routines recurse using `inorder`. Test them on an asymmetric tree and identify which calls should change. |
+| [AVL destructor](./examples/integer/avlTree.cpp#L14) and [BST destructor](./examples/words/bsTree.cpp#L274) | Neither releases all remaining nodes at destruction. Compare this ownership model with the reference demo. |
 
 ## Reading the Graphviz files
 
@@ -278,9 +276,9 @@ These commands leave the archived graphs untouched. Run them from the lecture ro
 
 ```bash
 mkdir -p build/graphs/word_files
-c++ -std=c++17 original/integer/avl_test.cpp original/integer/avlTree.cpp -o build/graphs/numbers
-c++ -std=c++17 original/words/avlTree_main.cpp original/words/avlTree.cpp -o build/graphs/avl_words
-c++ -std=c++17 original/words/bsTree_main.cpp -o build/graphs/bst_words
+c++ -std=c++17 examples/integer/avl_test.cpp examples/integer/avlTree.cpp -o build/graphs/numbers
+c++ -std=c++17 examples/words/avlTree_main.cpp examples/words/avlTree.cpp -o build/graphs/avl_words
+c++ -std=c++17 examples/words/bsTree_main.cpp -o build/graphs/bst_words
 (
   cd build/graphs || exit 1
   printf 'moribund\nable\nunable\nabaxial' > word_files/adjectives.txt
@@ -314,7 +312,7 @@ Node 50 has factor −2. Its left child 20 has factor +1. Rotate left at 20 and 
 
 ## Editing and rebuilding the slides
 
-Open the lecture folder in VS Code. The [workspace settings](./.vscode/settings.json) register the [MSU theme](./themes/msu.css) and the [extension recommendations](./.vscode/extensions.json) identify Marp for VS Code. Edit [slides.md](./slides.md). Slide comments are presenter notes. The [course banner](./images/cmps-3013-header-dark.png) and [editable SVGs](./images/) stay with this folder.
+Open the lecture folder in VS Code. The [workspace settings](./.vscode/settings.json) register the [MSU theme](./themes/msu.css) and the [extension recommendations](./.vscode/extensions.json) identify Marp for VS Code. Edit [1-avl-trees.md](./decks/1-avl-trees.md). Slide comments are presenter notes. The [course banner](./images/cmps-3013-header-dark.png) and [editable SVGs](./images/) stay with this folder.
 
 With Node.js, npm and a local browser installed, run these commands in the lecture root.
 
@@ -325,4 +323,4 @@ npm run build
 
 The [package scripts](./package.json) use [locked dependencies](./package-lock.json). Run `npm run preview` for live editing or `npm run html` for HTML alone. The [embedding script](./tools/embed.mjs) includes the local figures in the HTML for offline playback. PDF generation allows local images, so build only trusted decks. The [ignore file](./.gitignore) excludes dependencies and lab binaries.
 
-To regenerate the figures, edit [diagrams.mjs](./tools/diagrams.mjs), run `node tools/diagrams.mjs`, then rebuild. The generator verifies node ordering and checks the balance of diagrams marked as repaired. It replaces the SVGs it generates, including any manual edits to those files.
+To regenerate the figures, edit [figures.mjs](./tools/figures.mjs), run `npm run figures`, then rebuild. The generator verifies node ordering and checks the balance of diagrams marked as repaired. It replaces the SVGs it generates, including any manual edits to those files.

@@ -8,13 +8,17 @@ description: Fast lookups, and a lot of empty links.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / TRIES 3 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-tries-dark.png)
 
-# What it costs
+<!-- _class: title -->
+
+### TRIES 3 OF 3
+
+## What it costs
 
 How big is a trie, and when is it worth it?
 
@@ -37,12 +41,12 @@ The dictionary has **126,078** words, with **1,106,380** letters. As plain text,
 
 ## The answer
 
-| | |
-| --- | ---: |
-| Letters | 1,106,380 |
-| Nodes | **333,091** |
-| Bytes per node | 216 |
-| Memory | **72 MB** |
+|                |             |
+| -------------- | ----------: |
+| Letters        |   1,106,380 |
+| Nodes          | **333,091** |
+| Bytes per node |         216 |
+| Memory         |   **72 MB** |
 
 Sharing got rid of about 70% of the nodes. But each one that's left is **216 bytes**, to stand for one letter.
 
@@ -68,12 +72,12 @@ What could you do about it?
 
 ## Idea 1: store only the links you use
 
-| In each node | Find a child | Notes |
-| --- | --- | --- |
-| Array of 26 | One step | Fastest, biggest, letters only |
-| `unordered_map<char, Node*>` | One step, on average | Any characters, no order |
-| `map<char, Node*>` | A few steps | Any characters, in order |
-| Short sorted list | A few steps | Small, and most nodes have one child |
+| In each node                 | Find a child         | Notes                                |
+| ---------------------------- | -------------------- | ------------------------------------ |
+| Array of 26                  | One step             | Fastest, biggest, letters only       |
+| `unordered_map<char, Node*>` | One step, on average | Any characters, no order             |
+| `map<char, Node*>`           | A few steps          | Any characters, in order             |
+| Short sorted list            | A few steps          | Small, and most nodes have one child |
 
 The older notes use an `unordered_map`. It takes any character, but each map has its own overhead, even when it's empty.
 
@@ -107,13 +111,13 @@ The trie shares letters, and it's still **the biggest** by far.
 
 ## Looking up every word once
 
-| | Time per lookup |
-| --- | ---: |
-| `std::unordered_set` | 23 ns |
-| Trie, 26 links | 51 ns |
-| Trie, map in each node | 139 ns |
-| Sorted array | 209 ns |
-| `std::set` | 222 ns |
+|                        | Time per lookup |
+| ---------------------- | --------------: |
+| `std::unordered_set`   |           23 ns |
+| Trie, 26 links         |           51 ns |
+| Trie, map in each node |          139 ns |
+| Sorted array           |          209 ns |
+| `std::set`             |          222 ns |
 
 The trie easily beats the two that compare whole strings. The **hash table** beats the trie.
 
@@ -123,11 +127,11 @@ The trie easily beats the two that compare whole strings. The **hash table** bea
 
 ## Finding every word with a prefix
 
-| Prefix | Words | Trie | Sorted array | Hash table |
-| --- | ---: | ---: | ---: | ---: |
-| TAO | 5 | 0.010 ms | **0.001** | 1.2 |
-| ALG | 45 | 0.005 ms | **0.002** | 1.2 |
-| CON | 1,639 | 0.085 ms | **0.011** | 1.1 |
+| Prefix | Words |     Trie | Sorted array | Hash table |
+| ------ | ----: | -------: | -----------: | ---------: |
+| TAO    |     5 | 0.010 ms |    **0.001** |        1.2 |
+| ALG    |    45 | 0.005 ms |    **0.002** |        1.2 |
+| CON    | 1,639 | 0.085 ms |    **0.011** |        1.1 |
 
 The hash table has to check **every word**. The trie doesn't. But look who won.
 
@@ -150,13 +154,13 @@ If the word list never changes, a sorted array may be all you need.
 
 ## Which one would you pick?
 
-| You need | Try |
-| --- | --- |
-| Is this exact word here? | Hash table |
-| Words in order, and the next one | Balanced search tree |
-| Prefixes, and the list never changes | Sorted array |
-| Prefixes, and the list changes | Trie, or a balanced search tree |
-| Longest match, or letter by letter | Trie |
+| You need                             | Try                             |
+| ------------------------------------ | ------------------------------- |
+| Is this exact word here?             | Hash table                      |
+| Words in order, and the next one     | Balanced search tree            |
+| Prefixes, and the list never changes | Sorted array                    |
+| Prefixes, and the list changes       | Trie, or a balanced search tree |
+| Longest match, or letter by letter   | Trie                            |
 
 <!-- A balanced search tree can find prefixes too: lower_bound, then step forward. The point is to match the structure to the question. -->
 
@@ -172,7 +176,7 @@ If the word list never changes, a sorted array may be all you need.
 - **No destructor.** Every node leaks.
 - **Deleting too much.** Removing CAR takes CARD with it.
 
-The older `main.cpp` has three of these. Can you find them?
+The older `find_the_bugs.cpp` has three of these. Can you find them?
 
 <!-- Null check: find_all doesn't check while it walks the prefix, so an unknown prefix crashes it. Outside the array: search, insert, and deletion don't check. It can seem to work, which is worse. The dictionary loader does skip those words. No destructor: right, there isn't one. It also deletes its own root after the last word is removed, and never finishes, because countLetters opens smaller_dict.txt, which isn't there, and waits forever for the end of a file that never opened. -->
 
@@ -198,6 +202,6 @@ The older `main.cpp` has three of these. Can you find them?
 - Maps or **compression** save space.
 - Use a trie for **prefixes**, not just for looking up words.
 
-Next: trees with nodes as big as a **disk block**.
+Next: **hash tables**. No order at all, and that's the point.
 
-<!-- The next folder has B-trees and R-trees. They go the other way: many keys in each node, on purpose. -->
+<!-- B-trees, from the last lesson, go the other way: many keys in each node, on purpose. The next folder has hash tables, which won the exact lookups in this deck. -->

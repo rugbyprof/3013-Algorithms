@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 340" width="1168" height="340" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A search tree, and one that is not</title><desc id="d">At the left, everything below 30 is smaller than 50. At the right, 55 is in the left subtree of 50, and that breaks the rule.</desc>
+<rect width="1168" height="340" fill="#fff"/>
+<text x="290" y="28" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">Follows the rule</text>
+<path d="M290 80L130 175" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M130 175L50 270" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M130 175L210 270" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M290 80L450 175" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M450 175L370 270" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M450 175L530 270" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="50" cy="270" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="50" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<circle cx="210" cy="270" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="210" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+<circle cx="130" cy="175" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="130" y="183" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<circle cx="370" cy="270" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="370" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<circle cx="530" cy="270" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="530" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<circle cx="450" cy="175" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="450" y="183" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<circle cx="290" cy="80" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="290" y="88" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<path d="M585 10L585 330" stroke="#d3dce3" stroke-width="2" fill="none"/>
+<text x="880" y="28" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">Breaks the rule</text>
+<path d="M880 80L720 175" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M720 175L640 270" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M720 175L800 270" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M880 80L1040 175" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M1040 175L960 270" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M1040 175L1120 270" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="640" cy="270" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="640" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<circle cx="800" cy="270" r="28" fill="#f2dbe2" stroke="#182637" stroke-width="2.5"/>
+<text x="800" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">55</text>
+<circle cx="720" cy="175" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="720" y="183" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<circle cx="960" cy="270" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="960" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<circle cx="1120" cy="270" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="1120" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<circle cx="1040" cy="175" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="1040" y="183" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<circle cx="880" cy="80" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="880" y="88" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<text x="800" y="324" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">55 is on the left of 50</text>
+</svg>

@@ -7,9 +7,9 @@
 #include <string>
 #include <vector>
 #ifdef USE_AVL
-#include "../original/words/avlTree.h"
+#include "words/avlTree.h"
 #else
-#include "../original/words/bsTree.cpp"
+#include "words/bsTree.cpp"
 #endif
 
 int main(int argc, char** argv) {

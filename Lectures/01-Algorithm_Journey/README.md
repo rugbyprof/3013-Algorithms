@@ -22,7 +22,7 @@ date_due:
 
 **CMPS 3013 · Advanced Structures and Algorithms**
 
-[PDF slides](./slides.pdf) · [Offline HTML deck](./slides.html) · [Editable Marp source](./slides.md) · [Original reading](./original.md)
+[PDF slides](./decks/1-algorithm-journey.pdf) · [Offline HTML deck](./decks/1-algorithm-journey.html) · [Editable Marp source](./decks/1-algorithm-journey.md)
 
 A printer has three jobs waiting. Should it run the oldest one or the shortest one? If you press undo, which submission should disappear? The lecture uses these choices to introduce stacks, queues and priority queues.
 
@@ -51,7 +51,7 @@ Predict each removal order before running the program. What changes if you repla
 
 Open the downloaded HTML file in a browser and use the arrow keys. The HTML embeds all diagrams and includes presenter notes. The PDF omits the notes.
 
-Open this directory in VS Code with Marp for VS Code installed. Edit [slides.md](./slides.md) and keep the [theme](./themes/msu.css) and [images](./images/) together. The original reading is preserved as supplied. Use the lecture tables for operation costs and their assumptions, especially for linked-list edits, tree height and graph edges.
+Open this directory in VS Code with Marp for VS Code installed. Edit [1-algorithm-journey.md](./decks/1-algorithm-journey.md) and keep the [theme](./themes/msu.css) and [images](./images/) together. Use the lecture tables for operation costs and their assumptions, especially for linked-list edits, tree height and graph edges.
 
 To rebuild, install Node.js with npm and a compatible browser such as Chromium. Run these commands in the lecture directory.
 
@@ -60,4 +60,4 @@ npm ci
 npm run build
 ```
 
-Use `npm run html` to generate only the self-contained presentation. To regenerate the illustrations, edit [diagrams.mjs](./tools/diagrams.mjs) and run `node tools/diagrams.mjs` before rebuilding. This replaces generated SVGs. The HTML build uses [embed.mjs](./tools/embed.mjs) to include local images.
+Use `npm run html` to generate only the self-contained presentation. To regenerate the illustrations, edit [figures.mjs](./tools/figures.mjs) and run `npm run figures` before rebuilding. This replaces generated SVGs. The HTML build uses [embed.mjs](./tools/embed.mjs) to include local images.

@@ -8,13 +8,17 @@ description: Finish words, fit patterns, remove words, and route packets.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / TRIES 2 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-tries-dark.png)
 
-# Using the prefixes
+<!-- _class: title -->
+
+### TRIES 2 OF 3
+
+## Using the prefixes
 
 A node knows everything that starts with its letters.
 
@@ -212,7 +216,7 @@ bool erase(Node *n, const string &word, int at) {
 
 The parent does the deleting, so the **root is never deleted**.
 
-<!-- The & in Node *&next lets us set the parent's link to nullptr. The recursion gives us the trip back up for free. The older main.cpp can delete its own root when the last word goes, and then the next insert crashes. In trie.hpp, hasChildren is the opposite of empty. -->
+<!-- The & in Node *&next lets us set the parent's link to nullptr. The recursion gives us the trip back up for free. The older find_the_bugs.cpp can delete its own root when the last word goes, and then the next insert crashes. In trie.hpp, hasChildren is the opposite of empty. -->
 
 ---
 

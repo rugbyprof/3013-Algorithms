@@ -20,7 +20,7 @@ date_due:
 
 # Binary search
 
-The [Marp source](slides.md) turns these notes into a visual lesson with SVG pointer states for the running search example. Run `npm ci && npm run build` in this directory to create the portable HTML deck and PDF handout.
+The [Marp source](./decks/1-binary-search.md) turns these notes into a visual lesson with SVG pointer states for the running search example. Run `npm ci && npm run build` in this directory to create the portable HTML deck and PDF handout.
 
 ## Original notes
 

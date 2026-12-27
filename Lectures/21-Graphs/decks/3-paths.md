@@ -8,13 +8,17 @@ description: How to get from one vertex to another, and what to do when you can'
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / GRAPHS 3 OF 5
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-graphs-dark.png)
 
-# Paths and connectivity
+<!-- _class: title -->
+
+### GRAPHS 3 OF 5
+
+## Paths and connectivity
 
 Can you get there from here?
 

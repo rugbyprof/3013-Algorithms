@@ -8,13 +8,17 @@ description: Dijkstra's algorithm, and a faster one if you know where you're goi
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / GRAPH ALGORITHMS 3 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-graph-algorithms-dark.png)
 
-# Shortest paths
+<!-- _class: title -->
+
+### GRAPH ALGORITHMS 3 OF 3
+
+## Shortest paths
 
 BFS counts edges. What if some edges are longer than others?
 
@@ -202,10 +206,10 @@ while (!q.empty()) {
 
 ## How long does it take?
 
-| Find the closest by | Time | 20,000 vertices, 60,000 edges |
-| --- | --- | ---: |
-| Looking through all of them | O(V²) | 890 ms |
-| A heap | O((V + E) log V) | **2.6 ms** |
+| Find the closest by         | Time             | 20,000 vertices, 60,000 edges |
+| --------------------------- | ---------------- | ----------------------------: |
+| Looking through all of them | O(V²)            |                        890 ms |
+| A heap                      | O((V + E) log V) |                    **2.6 ms** |
 
 Most real graphs are **sparse**: a road map has only 3 or 4 roads at each corner. So the heap wins easily.
 
@@ -229,12 +233,12 @@ Dijkstra takes C first, at **2**, and says it's final. But A, B, C costs 5 − 4
 
 ## It looks a lot like Prim
 
-| | Prim | Dijkstra |
-| --- | --- | --- |
-| Take next | The lightest **edge** out of the tree | The vertex closest to the **start** |
-| Compare | weight | distance[v] + weight |
-| Result | The smallest total | The shortest path to each vertex |
-| Negative weights | Fine | Not allowed |
+|                  | Prim                                  | Dijkstra                            |
+| ---------------- | ------------------------------------- | ----------------------------------- |
+| Take next        | The lightest **edge** out of the tree | The vertex closest to the **start** |
+| Compare          | weight                                | distance[v] + weight                |
+| Result           | The smallest total                    | The shortest path to each vertex    |
+| Negative weights | Fine                                  | Not allowed                         |
 
 One line of code is different, and the answers are different too.
 
@@ -266,10 +270,10 @@ The guess must **never be too high**. Then A\* still finds the shortest path.
 
 On a map with a million corners, going 300 to the right:
 
-| | Corners visited |
-| --- | ---: |
-| Dijkstra, stopping at the end | 260,145 |
-| A\* | **40,199** |
+|                               | Corners visited |
+| ----------------------------- | --------------: |
+| Dijkstra, stopping at the end |         260,145 |
+| A\*                           |      **40,199** |
 
 <!-- From make compare. If the guess is too high, it's faster, but the path might not be the shortest. Games sometimes do that on purpose. Strictly, for a version that never visits a vertex twice, the guess also shouldn't drop by more than an edge's weight along that edge. The ones listed here are fine. -->
 
@@ -277,14 +281,14 @@ On a map with a million corners, going 300 to the right:
 
 ## Which algorithm?
 
-| You want | Use |
-| --- | --- |
-| The fewest edges | BFS |
-| The smallest total weight, from one start | Dijkstra |
-| The same, to one place, with a good guess | A* |
-| Some weights are negative | Bellman-Ford |
-| To connect everything cheaply | Kruskal or Prim |
-| An order that respects the arrows | Topological sort |
+| You want                                  | Use              |
+| ----------------------------------------- | ---------------- |
+| The fewest edges                          | BFS              |
+| The smallest total weight, from one start | Dijkstra         |
+| The same, to one place, with a good guess | A*               |
+| Some weights are negative                 | Bellman-Ford     |
+| To connect everything cheaply             | Kruskal or Prim  |
+| An order that respects the arrows         | Topological sort |
 
 <!-- Good review slide for the final. Give them a problem and ask which row it is: flight connections, a class schedule, a power grid, directions to the airport. -->
 

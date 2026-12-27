@@ -8,13 +8,17 @@ description: What a graph is, and the words we use to describe one.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / GRAPHS 1 OF 5
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-graphs-dark.png)
 
-# Graph fundamentals
+<!-- _class: title -->
+
+### GRAPHS 1 OF 5
+
+## Graph fundamentals
 
 How do you describe a map, a friendship, and a maze with the same idea?
 

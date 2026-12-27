@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 300" width="1168" height="300" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The same values, shorter</title><desc id="d">10, 20, 30 in a chain, and then with 20 at the top.</desc>
+<rect width="1168" height="300" fill="#fff"/>
+<path d="M200 50L290 140" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M290 140L380 230" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="380" cy="230" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="380" y="238" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<circle cx="290" cy="140" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="290" y="148" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<circle cx="200" cy="50" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="200" y="58" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">10</text>
+<path d="M530 150L651 150" stroke="#79032b" stroke-width="3" fill="none"/>
+<path d="M660 150l-15 8l0 -16z" fill="#79032b"/>
+<text x="595" y="135" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">rotate</text>
+<path d="M890 80L800 180" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M890 80L980 180" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="800" cy="180" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="800" y="188" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">10</text>
+<circle cx="980" cy="180" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="980" y="188" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<circle cx="890" cy="80" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="890" y="88" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+</svg>

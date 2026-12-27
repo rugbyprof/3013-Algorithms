@@ -20,7 +20,7 @@ date_due:
 
 # Binary search trees in an array
 
-[Lecture PDF](slides.pdf) · [Marp source](slides.md) · [HTML deck for local playback](slides.html)
+[Lecture PDF](./decks/1-array-based-bst.pdf) · [Marp source](./decks/1-array-based-bst.md) · [HTML deck for local playback](./decks/1-array-based-bst.html)
 
 Why does the fifth key land at index 9? To answer that, keep track of **what a node stores** and **where the node lives**. The key determines which branch to take. The current array index determines where that branch leads.
 
@@ -151,4 +151,4 @@ Go right at 13, right at 17, and left at 23. The indices are 1, 3, 7, then 14. T
 
 Open this folder in VS Code with the Marp extension. With Node.js, npm and a local browser installed, run `npm ci` once, then `npm run build`. Use `npm run html` to create only the portable HTML. Presenter notes appear in the Markdown and HTML. The PDF omits the notes.
 
-The handout and slides use the same editable SVGs. To change them consistently, edit [the diagram generator](tools/diagrams.mjs) and run `node tools/diagrams.mjs` before rebuilding. Regeneration replaces the generated SVGs, including any hand edits you made to them.
+The handout and slides use the same editable SVGs. To change them consistently, edit [the diagram generator](tools/figures.mjs) and run `npm run figures` before rebuilding. Regeneration replaces the generated SVGs, including any hand edits you made to them.

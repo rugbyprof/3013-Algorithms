@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 420" width="1168" height="420" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Delete 20, a leaf</title><desc id="d">The left link of 30 becomes null.</desc>
+<rect width="1168" height="420" fill="#fff"/>
+<text x="280" y="26" font-size="23" fill="#79032b" text-anchor="middle" font-weight="700">Before</text>
+<path d="M245 80L105 172" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M105 172L35 264" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M105 172L175 264" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M245 80L455 172" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M455 172L315 264" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M315 264L385 356" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M455 172L525 264" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="35" cy="264" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="35" y="272" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<circle cx="175" cy="264" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="175" y="272" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+<circle cx="105" cy="172" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="105" y="180" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<circle cx="385" cy="356" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="385" y="364" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">65</text>
+<circle cx="315" cy="264" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="315" y="272" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<circle cx="525" cy="264" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="525" y="272" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<circle cx="455" cy="172" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="455" y="180" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<circle cx="245" cy="80" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="245" y="88" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<path d="M584 10L584 410" stroke="#d3dce3" stroke-width="2" fill="none"/>
+<text x="880" y="26" font-size="23" fill="#79032b" text-anchor="middle" font-weight="700">After</text>
+<path d="M812 80L668 172" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M668 172L740 264" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M812 80L1028 172" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M1028 172L884 264" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M884 264L956 356" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M1028 172L1100 264" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="740" cy="264" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="740" y="272" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+<circle cx="668" cy="172" r="28" fill="#f2dbe2" stroke="#182637" stroke-width="2.5"/>
+<text x="668" y="180" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<circle cx="956" cy="356" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="956" y="364" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">65</text>
+<circle cx="884" cy="264" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="884" y="272" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<circle cx="1100" cy="264" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="1100" y="272" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<circle cx="1028" cy="172" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="1028" y="180" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<circle cx="812" cy="80" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="812" y="88" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+</svg>

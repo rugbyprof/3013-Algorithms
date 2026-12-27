@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 340" width="1168" height="340" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Three levels</title><desc id="d">Level 1 has 1 node, level 2 has 2, and level 3 has 4. That is 7 nodes, and the height is 3.</desc>
+<rect width="1168" height="340" fill="#fff"/>
+<rect x="20" y="18" width="1128" height="84" rx="10" fill="#edf2f6"/>
+<text x="780" y="68" font-size="24" fill="#79032b" text-anchor="start" font-weight="700">Level 1</text>
+<text x="930" y="68" font-size="24" fill="#182637" text-anchor="start" font-weight="700">at most 1 node</text>
+<rect x="20" y="123" width="1128" height="84" rx="10" fill="#fff"/>
+<text x="780" y="173" font-size="24" fill="#79032b" text-anchor="start" font-weight="700">Level 2</text>
+<text x="930" y="173" font-size="24" fill="#182637" text-anchor="start" font-weight="700">at most 2 nodes</text>
+<rect x="20" y="228" width="1128" height="84" rx="10" fill="#edf2f6"/>
+<text x="780" y="278" font-size="24" fill="#79032b" text-anchor="start" font-weight="700">Level 3</text>
+<text x="930" y="278" font-size="24" fill="#182637" text-anchor="start" font-weight="700">at most 4 nodes</text>
+<path d="M380 60L197.14285714285717 165" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M197.14285714285717 165L105.71428571428572 270" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M197.14285714285717 165L288.57142857142856 270" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M380 60L562.8571428571429 165" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M562.8571428571429 165L471.42857142857144 270" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M562.8571428571429 165L654.2857142857142 270" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="105.71428571428572" cy="270" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="105.71428571428572" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<circle cx="288.57142857142856" cy="270" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="288.57142857142856" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+<circle cx="197.14285714285717" cy="165" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="197.14285714285717" y="173" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<circle cx="471.42857142857144" cy="270" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="471.42857142857144" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<circle cx="654.2857142857142" cy="270" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="654.2857142857142" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<circle cx="562.8571428571429" cy="165" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="562.8571428571429" y="173" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<circle cx="380" cy="60" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="380" y="68" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+</svg>

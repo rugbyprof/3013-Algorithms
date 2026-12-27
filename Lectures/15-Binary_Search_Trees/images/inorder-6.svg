@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 350" width="1168" height="350" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Inorder: visit 70</title><desc id="d">Printed so far: 20 30 40 50 60 70. Calls that are not finished: 50, 70.</desc>
+<rect width="1168" height="350" fill="#fff"/>
+<path d="M320 50L144 155" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M144 155L56 260" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M144 155L232 260" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M320 50L496 155" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M496 155L408 260" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M496 155L584 260" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="56" cy="260" r="28" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="56" y="268" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<circle cx="232" cy="260" r="28" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="232" y="268" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+<circle cx="144" cy="155" r="28" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="144" y="163" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<circle cx="408" cy="260" r="28" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="408" y="268" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<circle cx="584" cy="260" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="584" y="268" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<circle cx="496" cy="155" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="496" y="163" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<circle cx="320" cy="50" r="28" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="320" y="58" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<text x="690" y="70" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Printed</text>
+<rect x="690" y="82" width="62" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="721" y="113" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<rect x="752" y="82" width="62" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="783" y="113" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<rect x="814" y="82" width="62" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="845" y="113" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+<rect x="876" y="82" width="62" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="907" y="113" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<rect x="938" y="82" width="62" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="969" y="113" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<rect x="1000" y="82" width="62" height="46" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="1031" y="113" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<text x="690" y="190" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Calls that are not finished, first one at the left</text>
+<rect x="690" y="202" width="62" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="721" y="233" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<rect x="752" y="202" width="62" height="46" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="783" y="233" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+</svg>

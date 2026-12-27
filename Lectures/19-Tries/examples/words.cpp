@@ -12,8 +12,8 @@ void show(const string &what, const vector<string> &words) {
 }
 
 int main() {
-    ifstream in("../dictionary.txt");
-    if (!in) { cout << "Can't open ../dictionary.txt\n"; return 1; }
+    ifstream in("dictionary.txt");
+    if (!in) { cout << "Can't open dictionary.txt\n"; return 1; }
     Trie t;
     string word;
     int skipped = 0, letters = 0;

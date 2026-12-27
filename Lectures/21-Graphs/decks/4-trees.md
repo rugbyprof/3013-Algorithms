@@ -8,13 +8,17 @@ description: What trees leave out, and why code that works on a tree can fail on
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / GRAPHS 4 OF 5
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-graphs-dark.png)
 
-# Trees and graphs
+<!-- _class: title -->
+
+### GRAPHS 4 OF 5
+
+## Trees and graphs
 
 You already know trees. What could go wrong?
 
@@ -171,13 +175,13 @@ So does this one...
 
 ## Trees and graphs compared
 
-| | Tree | Graph |
-| --- | --- | --- |
-| Edges | exactly n − 1 | any number |
-| Cycles | never | maybe |
-| Connected | always | maybe |
-| Paths between two vertices | exactly 1 | 0, 1, or many |
-| Root and parents | once you choose a root | no |
+|                            | Tree                   | Graph         |
+| -------------------------- | ---------------------- | ------------- |
+| Edges                      | exactly n − 1          | any number    |
+| Cycles                     | never                  | maybe         |
+| Connected                  | always                 | maybe         |
+| Paths between two vertices | exactly 1              | 0, 1, or many |
+| Root and parents           | once you choose a root | no            |
 
 > Code written for trees often depends on these facts without saying so.
 

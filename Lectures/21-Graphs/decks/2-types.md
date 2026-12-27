@@ -8,13 +8,17 @@ description: Direction, weight, cycles, and other properties that decide which a
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / GRAPHS 2 OF 5
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-graphs-dark.png)
 
-# Types of graphs
+<!-- _class: title -->
+
+### GRAPHS 2 OF 5
+
+## Types of graphs
 
 Which kind of graph do you have?
 
@@ -26,13 +30,13 @@ Which kind of graph do you have?
 
 ## One graph can have several types
 
-| Question | One answer | The other |
-| --- | --- | --- |
-| Do edges have a direction? | directed | undirected |
-| Do edges have numbers? | weighted | unweighted |
-| Is it all in one piece? | connected | disconnected |
-| Can you go in a circle? | cyclic | acyclic |
-| How many edges are there? | dense | sparse |
+| Question                   | One answer | The other    |
+| -------------------------- | ---------- | ------------ |
+| Do edges have a direction? | directed   | undirected   |
+| Do edges have numbers?     | weighted   | unweighted   |
+| Is it all in one piece?    | connected  | disconnected |
+| Can you go in a circle?    | cyclic     | acyclic      |
+| How many edges are there?  | dense      | sparse       |
 
 <!-- These are separate questions. A road map can be directed, weighted, connected, cyclic, and sparse all at once. -->
 
@@ -415,10 +419,10 @@ Both graphs have 8 vertices.
 
 For a graph with 10,000 vertices:
 
-| How we store it | Space | 30,000 edges |
-| --- | --- | ---: |
-| Adjacency matrix | V² | 100,000,000 entries |
-| Adjacency lists | V + 2E | 70,000 entries |
+| How we store it  | Space  |        30,000 edges |
+| ---------------- | ------ | ------------------: |
+| Adjacency matrix | V²     | 100,000,000 entries |
+| Adjacency lists  | V + 2E |      70,000 entries |
 
 Most real graphs are **sparse**, so we usually store them as lists.
 

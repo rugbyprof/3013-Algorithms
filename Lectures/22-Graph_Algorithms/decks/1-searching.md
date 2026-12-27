@@ -8,13 +8,17 @@ description: A queue, a stack, and a to-do list.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / GRAPH ALGORITHMS 1 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-graph-algorithms-dark.png)
 
-# Searching a graph
+<!-- _class: title -->
+
+### GRAPH ALGORITHMS 1 OF 3
+
+## Searching a graph
 
 How do you visit everything once, and what does the order tell you?
 
@@ -33,11 +37,11 @@ How do you visit everything once, and what does the order tell you?
 
 The only question is **which one you take out**.
 
-| Take the… | With a | You get |
-| --- | --- | --- |
-| oldest | queue | breadth-first search |
-| newest | stack | depth-first search |
-| closest | heap | Dijkstra's algorithm |
+| Take the… | With a | You get              |
+| --------- | ------ | -------------------- |
+| oldest    | queue  | breadth-first search |
+| newest    | stack  | depth-first search   |
+| closest   | heap   | Dijkstra's algorithm |
 
 <!-- This is the plan for the whole lecture. Prim's algorithm fits too: take the vertex with the lightest edge to the tree. -->
 
@@ -200,13 +204,13 @@ The numbers show the order. BFS stays **close**. DFS goes **deep**: it gets to D
 
 ## Which one should you use?
 
-| Question | Use |
-| --- | --- |
-| Can I get from here to there? | Either |
-| How many separate pieces are there? | Either |
-| What's the path with the **fewest edges**? | BFS |
-| Is there a **cycle**? | DFS |
-| Try choices, and back up when stuck | DFS |
+| Question                                   | Use    |
+| ------------------------------------------ | ------ |
+| Can I get from here to there?              | Either |
+| How many separate pieces are there?        | Either |
+| What's the path with the **fewest edges**? | BFS    |
+| Is there a **cycle**?                      | DFS    |
+| Try choices, and back up when stuck        | DFS    |
 
 Both take **O(V + E)**: each vertex is visited once, and each edge is looked at once or twice.
 

@@ -8,13 +8,17 @@ description: Connect everything, as cheaply as you can.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / GRAPH ALGORITHMS 2 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-graph-algorithms-dark.png)
 
-# Minimum spanning trees
+<!-- _class: title -->
+
+### GRAPH ALGORITHMS 2 OF 3
+
+## Minimum spanning trees
 
 What is the least cable that reaches every house?
 
@@ -342,13 +346,13 @@ while (!q.empty()) {                // a min-heap of edges
 
 ## Kruskal or Prim?
 
-| | Kruskal | Prim |
-| --- | --- | --- |
-| Grows | Many pieces that join up | One tree |
-| Needs | Sorted edges, union-find | A heap |
-| Time | O(E log V) | O(E log V) |
-| 600,000 edges | 27 ms | 55 ms |
-| 5 million edges | 201 ms | 652 ms |
+|                 | Kruskal                  | Prim       |
+| --------------- | ------------------------ | ---------- |
+| Grows           | Many pieces that join up | One tree   |
+| Needs           | Sorted edges, union-find | A heap     |
+| Time            | O(E log V)               | O(E log V) |
+| 600,000 edges   | 27 ms                    | 55 ms      |
+| 5 million edges | 201 ms                   | 652 ms     |
 
 Kruskal is a good choice if you have a list of edges. For a very **dense** graph, there's a version of Prim with no heap that takes O(V²).
 

@@ -1,7 +1,10 @@
-bst
-graphviz_demo
-*.o
-*.dSYM/
-a.out
-output/
+node_modules/
 .DS_Store
+npm-debug.log*
+*.dSYM/
+examples/bst
+examples/graphviz_demo
+examples/shapes
+examples/output/
+*.o
+a.out

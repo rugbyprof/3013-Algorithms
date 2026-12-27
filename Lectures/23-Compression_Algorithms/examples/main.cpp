@@ -109,8 +109,8 @@ int main(int argc, char *argv[]) {
     if (argc > 1) {
         return CompareFile("your file", argv[1]) ? 0 : 1;
     }
-    CompareFile("War and Peace", "../Huffman/implementation_v2/war_and_peace.txt");
-    CompareFile("Moby Dick", "../Huffman/huffman_coding/data.txt");
+    CompareFile("War and Peace", "war_and_peace.txt");
+    CompareFile("Moby Dick", "moby_dick.txt");
     CompareRow("circle picture", Circle());
     CompareRow("random bytes", RandomBytes(40000));
     CompareRow("BANANABANDANA", "BANANABANDANA");

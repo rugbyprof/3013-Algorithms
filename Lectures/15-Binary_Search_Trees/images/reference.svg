@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 340" width="1168" height="340" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A reference to a pointer</title><desc id="d">With the ampersand, node is the right link of 60, so the new node joins the tree. Without it, node is a copy, and the tree does not change.</desc>
+<rect width="1168" height="340" fill="#fff"/>
+<text x="280" y="28" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">Node&lt;T&gt; *&amp;node</text>
+<circle cx="180" cy="100" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="180" y="108" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<rect x="235" y="78" width="120" height="44" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="295" y="107" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">right</text>
+<path d="M208 100L235 100" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="440" cy="230" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="440" y="238" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">65</text>
+<text x="295" y="66" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">node is this link</text>
+<path d="M340 122L411.9536655536277 201.33352868733306" stroke="#79032b" stroke-width="3" fill="none"/>
+<path d="M418 208l-16.002976355213406 -5.736266013225042l11.851504555852339 -10.749039015773052z" fill="#79032b"/>
+<text x="280" y="318" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">65 is in the tree</text>
+<path d="M585 10L585 330" stroke="#d3dce3" stroke-width="2" fill="none"/>
+<text x="880" y="28" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">Node&lt;T&gt; *node</text>
+<circle cx="780" cy="100" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="780" y="108" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<rect x="835" y="78" width="120" height="44" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="895" y="107" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">right</text>
+<path d="M808 100L835 100" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="1040" cy="230" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="1040" y="238" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">65</text>
+<text x="985" y="106" font-size="20" fill="#455968" text-anchor="start" font-weight="700">still null</text>
+<rect x="690" y="208" width="150" height="44" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="765" y="237" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">node, a copy</text>
+<path d="M840 230L1001 230" stroke="#79032b" stroke-width="3" fill="none"/>
+<path d="M1010 230l-15 8l0 -16z" fill="#79032b"/>
+<text x="880" y="318" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">65 is lost when the function returns</text>
+</svg>

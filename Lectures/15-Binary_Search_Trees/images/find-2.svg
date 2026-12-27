@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 340" width="1168" height="340" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Find 60: look at 70</title><desc id="d">60 is smaller than 70, so go left.</desc>
+<rect width="1168" height="340" fill="#fff"/>
+<path d="M320 50L144 150" stroke="#c4ced8" stroke-width="3" fill="none"/>
+<path d="M144 150L56 250" stroke="#c4ced8" stroke-width="3" fill="none"/>
+<path d="M144 150L232 250" stroke="#c4ced8" stroke-width="3" fill="none"/>
+<path d="M320 50L496 150" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M496 150L408 250" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M496 150L584 250" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="56" cy="250" r="28" fill="#fff" stroke="#c4ced8" stroke-width="2.5"/>
+<text x="56" y="258" font-size="24" fill="#9aa8b5" text-anchor="middle" font-weight="700">20</text>
+<circle cx="232" cy="250" r="28" fill="#fff" stroke="#c4ced8" stroke-width="2.5"/>
+<text x="232" y="258" font-size="24" fill="#9aa8b5" text-anchor="middle" font-weight="700">40</text>
+<circle cx="144" cy="150" r="28" fill="#fff" stroke="#c4ced8" stroke-width="2.5"/>
+<text x="144" y="158" font-size="24" fill="#9aa8b5" text-anchor="middle" font-weight="700">30</text>
+<circle cx="408" cy="250" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="408" y="258" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<circle cx="584" cy="250" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="584" y="258" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<circle cx="496" cy="150" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="496" y="158" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<circle cx="320" cy="50" r="28" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="320" y="58" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<text x="720" y="80" font-size="24" fill="#79032b" text-anchor="start" font-weight="700">Looking for 60</text>
+<text x="720" y="130" font-size="32" fill="#182637" text-anchor="start" font-weight="700">60 &lt; 70</text>
+<text x="720" y="175" font-size="24" fill="#182637" text-anchor="start" font-weight="700">Go left.</text>
+<text x="720" y="235" font-size="22" fill="#455968" text-anchor="start" font-weight="700">Nodes visited: 2</text>
+</svg>

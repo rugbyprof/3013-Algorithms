@@ -1,9 +1,9 @@
 node_modules/
 .DS_Store
 npm-debug.log*
+*.dSYM/
 examples/stacks
 examples/queues
 examples/maze
 examples/window
 examples/timing
-*.dSYM/

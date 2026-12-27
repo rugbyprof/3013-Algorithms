@@ -34,8 +34,8 @@ uint32_t oneAtATime(const string &s) {
 uint32_t fnv1a(const string &s) { uint32_t h = 2166136261u; for (unsigned char c : s) { h ^= c; h *= 16777619u; } return h; }
 
 int main() {
-    ifstream in("../../18-Tries/dictionary.txt");
-    if (!in) { puts("Can't open ../../18-Tries/dictionary.txt"); return 1; }
+    ifstream in("../../19-Tries/examples/dictionary.txt");
+    if (!in) { puts("Can't open ../../19-Tries/examples/dictionary.txt"); return 1; }
     set<string> unique;
     for (string w; in >> w;) unique.insert(w);
     vector<string> words(unique.begin(), unique.end());

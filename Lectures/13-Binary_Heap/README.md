@@ -20,7 +20,7 @@ date_due:
 
 # Binary heaps and priority queues
 
-The [Marp source](slides.md) is a comprehensive lecture on binary min-heaps: heap invariants, array indexing, insertion, removal, Floyd’s build-heap algorithm, heap sort, and implementation details. The lecture uses the supplied diagrams in [images](images/).
+The [Marp source](./decks/1-binary-heap.md) is a comprehensive lecture on binary min-heaps: heap invariants, array indexing, insertion, removal, Floyd’s build-heap algorithm, heap sort, and implementation details. The lecture uses the supplied diagrams in [images](images/).
 
 Build it inside this directory with:
 
@@ -29,9 +29,9 @@ npm ci
 npm run build
 ```
 
-This produces `slides.html` (with presenter notes) and `slides.pdf` (student handout). The deck uses the MSU-Marp lecture theme in [themes/msu.css](themes/msu.css).
+This produces `decks/1-binary-heap.html` (with presenter notes) and `decks/1-binary-heap.pdf` (student handout). The deck uses the MSU-Marp lecture theme in [themes/msu.css](themes/msu.css).
 
-The Floyd's algorithm figures come from [tools/floyd.mjs](tools/floyd.mjs), which runs the algorithm and draws each step. If you change its starting values, run `npm run figures` before you build, and update the slide text to match.
+The Floyd's algorithm figures come from [tools/figures.mjs](tools/figures.mjs), which runs the algorithm and draws each step. If you change its starting values, run `npm run figures` before you build, and update the slide text to match.
 
 ## Original notes
 

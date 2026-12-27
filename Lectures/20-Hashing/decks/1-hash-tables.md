@@ -8,13 +8,17 @@ description: Go straight to the right place, instead of searching for it.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / HASHING 1 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-hashing-dark.png)
 
-# Hash tables
+<!-- _class: title -->
+
+### HASHING 1 OF 3
+
+## Hash tables
 
 What if you could find any key in about one step?
 

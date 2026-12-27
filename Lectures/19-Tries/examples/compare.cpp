@@ -49,8 +49,8 @@ void row(const char *name, const vector<string> &look, Build build, Find find) {
 }
 
 int main() {
-    ifstream in("../dictionary.txt");
-    if (!in) { puts("Can't open ../dictionary.txt"); return 1; }
+    ifstream in("dictionary.txt");
+    if (!in) { puts("Can't open dictionary.txt"); return 1; }
     set<string> unique;
     for (string w; in >> w;) if (all_of(w.begin(), w.end(), [](char c) { return c >= 'A' && c <= 'Z'; })) unique.insert(w);
     vector<string> words(unique.begin(), unique.end()), look = words;

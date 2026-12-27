@@ -265,6 +265,6 @@ Use the first map, with P1 to P4:
 - Insert where the box **grows the least**. Split when it's too full.
 - The height is O(log n), but a search can take **several paths**.
 
-Next: **hash tables**. No order at all, and that's the point.
+Next: **tries**. The path through the tree spells the word.
 
 <!-- Good last question: B-tree or R-tree, for phone numbers, for bus stops, for dates? B, R, B. -->

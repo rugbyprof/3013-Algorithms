@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 360" width="1168" height="360" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The parts of a tree</title><desc id="d">50 is the root. 20, 40, 60, and 80 are leaves. 30 is the left child of 50, and the subtree at 30 holds 20, 30, and 40.</desc>
+<rect width="1168" height="360" fill="#fff"/>
+<rect x="241.71428571428572" y="121" width="270.85714285714283" height="193" rx="18" fill="none" stroke="#79032b" stroke-width="3" stroke-dasharray="8 7"/>
+<path d="M560 60L377.14285714285717 165" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M377.14285714285717 165L285.7142857142857 270" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M377.14285714285717 165L468.57142857142856 270" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M560 60L742.8571428571429 165" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M742.8571428571429 165L651.4285714285714 270" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M742.8571428571429 165L834.2857142857142 270" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="285.7142857142857" cy="270" r="28" fill="#f2dbe2" stroke="#182637" stroke-width="2.5"/>
+<text x="285.7142857142857" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<circle cx="468.57142857142856" cy="270" r="28" fill="#f2dbe2" stroke="#182637" stroke-width="2.5"/>
+<text x="468.57142857142856" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+<circle cx="377.14285714285717" cy="165" r="28" fill="#f2dbe2" stroke="#182637" stroke-width="2.5"/>
+<text x="377.14285714285717" y="173" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<circle cx="651.4285714285714" cy="270" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="651.4285714285714" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<circle cx="834.2857142857142" cy="270" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="834.2857142857142" y="278" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<circle cx="742.8571428571429" cy="165" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="742.8571428571429" y="173" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<circle cx="560" cy="60" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="560" y="68" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<text x="700" y="45" font-size="22" fill="#79032b" text-anchor="start" font-weight="700">root: the top node</text>
+<path d="M692 40L604.8775453144893 54.520409114251784" stroke="#79032b" stroke-width="3" fill="none"/>
+<path d="M596 56l13.4807169590393 -10.357136200237512l2.630383796885717 15.782302781314304z" fill="#79032b"/>
+<text x="130" y="140" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">a subtree:</text>
+<text x="130" y="168" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">a node and all</text>
+<text x="130" y="196" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">that is below it</text>
+<text x="930" y="172" font-size="22" fill="#79032b" text-anchor="start" font-weight="700">parent of 60 and 80</text>
+<path d="M922 166L787.8569232445425 165.06287271727723" stroke="#79032b" stroke-width="3" fill="none"/>
+<path d="M778.8571428571429 165l15.055520838801296 -7.89501692667089l-0.11177371960398683 15.999609577599255z" fill="#79032b"/>
+<text x="930" y="277" font-size="22" fill="#79032b" text-anchor="start" font-weight="700">leaf: no children</text>
+<path d="M922 271L879.2840321165023 270.17400062103735" stroke="#79032b" stroke-width="3" fill="none"/>
+<path d="M870.2857142857142 270l15.151863603346651 -7.70850370341606l-0.3093344373997125 15.997009476956581z" fill="#79032b"/>
+</svg>

@@ -8,13 +8,17 @@ description: A tree where the path spells the word.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / TRIES 1 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-tries-dark.png)
 
-# Tries
+<!-- _class: title -->
+
+### TRIES 1 OF 3
+
+## Tries
 
 How does your phone finish a word when you've typed three letters?
 
@@ -249,8 +253,8 @@ C has no link for O. Stop.
 
 For a word with **L** letters:
 
-| | Time |
-| --- | --- |
+|        | Time |
+| ------ | ---- |
 | Insert | O(L) |
 | Search | O(L) |
 

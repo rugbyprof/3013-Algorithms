@@ -8,17 +8,21 @@ description: Mix the key up, the same way every time.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / HASHING 3 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-hashing-dark.png)
 
-# Hash functions
+<!-- _class: title -->
+
+### HASHING 3 OF 3
+
+## Hash functions
 
 A hash table is only as good as its hash function.
 
-<!-- Last of three decks. The notes in hash_functions.md have many more functions. This deck picks a few, and measures them on a real dictionary with make functions. If time is short, do the first four slides and the race between functions. -->
+<!-- Last of three decks. The notes in handouts/hash-functions.md have many more functions. This deck picks a few, and measures them on a real dictionary with make functions. If time is short, do the first four slides and the race between functions. -->
 
 ---
 
@@ -108,10 +112,10 @@ unsigned h = 0;
 for (unsigned char c : word) h = h * 31 + c;
 ```
 
-| CAT | h |
-| --- | ---: |
-| C = 67 | 67 |
-| A = 65 | 67 × 31 + 65 = 2,142 |
+| CAT    |                            h |
+| ------ | ---------------------------: |
+| C = 67 |                           67 |
+| A = 65 |         67 × 31 + 65 = 2,142 |
 | T = 84 | 2,142 × 31 + 84 = **66,486** |
 
 That's C · 31² + A · 31 + T. Java uses this one for strings.
@@ -138,14 +142,14 @@ A small change should flip about **half** of the bits. That's called **avalanche
 
 133,681 words, in 262,147 slots:
 
-| | Slots used | Longest list | Bits that change |
-| --- | ---: | ---: | ---: |
-| XOR the letters | 128 | **2,055** | 1.0 |
-| Add the letters | 1,445 | **444** | 2.0 |
-| ELF | 102,140 | 7 | 1.9 |
-| Polynomial, 31 | 104,722 | 7 | 9.9 |
-| FNV-1a | 104,971 | 6 | 13.9 |
-| One-at-a-time | 104,820 | 7 | 16.1 |
+|                 | Slots used | Longest list | Bits that change |
+| --------------- | ---------: | -----------: | ---------------: |
+| XOR the letters |        128 |    **2,055** |              1.0 |
+| Add the letters |      1,445 |      **444** |              2.0 |
+| ELF             |    102,140 |            7 |              1.9 |
+| Polynomial, 31  |    104,722 |            7 |              9.9 |
+| FNV-1a          |    104,971 |            6 |             13.9 |
+| One-at-a-time   |    104,820 |            7 |             16.1 |
 
 <!-- From make functions, with the dictionary from the trie lecture. A perfectly random function would use about 104,700 slots. So with a prime size, the last four are about equally good. The last column is the average for one flipped bit, out of 32. ELF is weak there, but the prime size covers for it: with 262,144 slots, a power of 2, it uses only 70,551 and the longest list is 45. The polynomial is still fine with that size. Adding takes 106 compares per word on average, and the good ones 1.25. -->
 
@@ -158,7 +162,7 @@ A small change should flip about **half** of the bits. That's called **avalanche
 A **cryptographic hash**, such as SHA-256, has a different job. You can't work backward from the hash, and nobody should be able to find two inputs that match.
 
 | Input | SHA-256 starts with |
-| --- | --- |
+| ----- | ------------------- |
 | `cat` | `77af778b51abd4a3…` |
 | `Cat` | `48735c4fae42d150…` |
 

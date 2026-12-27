@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 420" width="1168" height="420" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Insert 65: attach it</title><desc id="d">The right link of 60 is null, so 65 goes there.</desc>
+<rect width="1168" height="420" fill="#fff"/>
+<path d="M281 50L125 148" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M125 148L47 246" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M125 148L203 246" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M281 50L515 148" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M515 148L359 246" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M359 246L437 344" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M515 148L593 246" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="47" cy="246" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="47" y="254" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<circle cx="203" cy="246" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="203" y="254" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+<circle cx="125" cy="148" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="125" y="156" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<circle cx="437" cy="344" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="437" y="352" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">65</text>
+<circle cx="359" cy="246" r="28" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="359" y="254" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<circle cx="593" cy="246" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="593" y="254" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<circle cx="515" cy="148" r="28" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="515" y="156" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<circle cx="281" cy="50" r="28" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="281" y="58" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<text x="720" y="100" font-size="24" fill="#79032b" text-anchor="start" font-weight="700">Inserting 65</text>
+<text x="720" y="150" font-size="32" fill="#182637" text-anchor="start" font-weight="700">null</text>
+<text x="720" y="195" font-size="24" fill="#182637" text-anchor="start" font-weight="700">Attach it here.</text>
+</svg>

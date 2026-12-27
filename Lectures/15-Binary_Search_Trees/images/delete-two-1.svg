@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Delete 50: find the successor</title><desc id="d">From 50, go right to 70, then left to 60. 60 has no left child, so it is the successor.</desc>
+<rect width="1168" height="400" fill="#fff"/>
+<path d="M188 60L100 152" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M188 60L452 152" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M452 152L276 244" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M276 244L364 336" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M452 152L540 244" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="100" cy="152" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="100" y="160" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+<circle cx="364" cy="336" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="364" y="344" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">65</text>
+<circle cx="276" cy="244" r="28" fill="#f2dbe2" stroke="#182637" stroke-width="2.5"/>
+<text x="276" y="252" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<circle cx="540" cy="244" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="540" y="252" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<circle cx="452" cy="152" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="452" y="160" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<circle cx="188" cy="60" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="188" y="68" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<text x="720" y="100" font-size="28" fill="#79032b" text-anchor="start" font-weight="700">Find the successor</text>
+<text x="720" y="148" font-size="23" fill="#182637" text-anchor="start" font-weight="700">Go right once: 70.</text>
+<text x="720" y="196" font-size="23" fill="#182637" text-anchor="start" font-weight="700">Then left as far as you can: 60.</text>
+</svg>

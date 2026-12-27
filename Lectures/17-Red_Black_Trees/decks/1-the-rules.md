@@ -8,13 +8,18 @@ description: Two colors and a few rules that keep a search tree short.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / RED-BLACK TREES 1 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-red-black-trees-dark.png)
 
-# Red-black trees
+<!-- _class: title -->
+
+### RED-BLACK TREES 1 OF 3
+
+## Red-black trees
 
 AVL trees measure heights. What if you could stay balanced with one bit per node?
 
@@ -26,11 +31,11 @@ AVL trees measure heights. What if you could stay balanced with one bit per node
 
 Put 10,000 keys into a search tree, in order:
 
-| | Height |
-| --- | ---: |
+|                   |     Height |
+| ----------------- | ---------: |
 | Plain search tree | **10,000** |
-| AVL tree | 14 |
-| Red-black tree | 24 |
+| AVL tree          |         14 |
+| Red-black tree    |         24 |
 
 A red-black tree isn't as short as an AVL tree. It's short **enough**, and its rules are looser.
 

@@ -1,8 +1,8 @@
 node_modules/
 .DS_Store
 npm-debug.log*
+*.dSYM/
 examples/btree
 examples/rtree
 examples/test
 examples/compare
-*.dSYM/

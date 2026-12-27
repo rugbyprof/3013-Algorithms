@@ -8,13 +8,18 @@ description: Fixing a missing black node, and how these trees compare.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / RED-BLACK TREES 3 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-red-black-trees-dark.png)
 
-# Removing, and is it worth it?
+<!-- _class: title -->
+
+### RED-BLACK TREES 3 OF 3
+
+## Removing, and is it worth it?
 
 Removing a red node is free. Removing a black one leaves a hole.
 
@@ -26,10 +31,10 @@ Removing a red node is free. Removing a black one leaves a hole.
 
 ## Start like any search tree
 
-| The node has | Do this |
-| --- | --- |
-| No children | Remove it |
-| One child | The child takes its place |
+| The node has | Do this                                                         |
+| ------------ | --------------------------------------------------------------- |
+| No children  | Remove it                                                       |
+| One child    | The child takes its place                                       |
 | Two children | Copy in the **predecessor's** key, and remove that node instead |
 
 So the node we really take out has **at most one** child. What matters is **its** color.
@@ -144,12 +149,12 @@ An AVL removal can need rotations **at every level** on the way back up.
 
 A million keys:
 
-| | AVL | Red-black |
-| --- | ---: | ---: |
-| Height, inserted in order | **20** | 37 |
-| Height, in random order | 24 | 24 |
-| Rotations per insert, random | 0.70 | **0.58** |
-| Rotations per removal, random | 0.37 | 0.38 |
+|                               |    AVL | Red-black |
+| ----------------------------- | -----: | --------: |
+| Height, inserted in order     | **20** |        37 |
+| Height, in random order       |     24 |        24 |
+| Rotations per insert, random  |   0.70 |  **0.58** |
+| Rotations per removal, random |   0.37 |      0.38 |
 
 AVL trees are shorter in the worst case. Red-black trees do a little less rotating on inserts. Both are **O(log n)** for everything.
 
@@ -193,4 +198,4 @@ For each tree, remove the key. Which case is it, and what do you get?
 - At most **2** rotations to insert, and **3** to remove.
 - This is what's inside `std::set` and `std::map`.
 
-<!-- The older worksheet, 04-RB_Worksheet.md, has two trees with inserts and removals. -->
+<!-- The older worksheet, handouts/worksheet.md, has two trees with inserts and removals. -->

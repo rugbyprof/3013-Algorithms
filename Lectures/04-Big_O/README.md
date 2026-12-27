@@ -23,11 +23,11 @@ date_due:
 
 ## Present the lecture
 
-Open [slides.html](slides.html) in a browser after downloading it. The deck embeds every image and the interactive graph, so you can present offline. Use the arrow keys to move between slides. Press Escape to leave the graph controls if they have keyboard focus.
+Open [1-big-o.html](./decks/1-big-o.html) in a browser after downloading it. The deck embeds every image and the interactive graph, so you can present offline. Use the arrow keys to move between slides. Press Escape to leave the graph controls if they have keyboard focus.
 
-- [slides.md](slides.md) contains the editable Marp slides and presenter notes in HTML comments.
-- [slides.pdf](slides.pdf) gives students a printable copy with a static graph.
-- [explorer.html](explorer.html) runs the same interactive graph on its own. Students can open it locally without installing software.
+- [1-big-o.md](./decks/1-big-o.md) contains the editable Marp slides and presenter notes in HTML comments.
+- [1-big-o.pdf](./decks/1-big-o.pdf) gives students a printable copy with a static graph.
+- [explorer.html](examples/explorer.html) runs the same interactive graph on its own. Students can open it locally without installing software.
 
 | Slides | Teaching focus |
 | --- | --- |
@@ -67,8 +67,8 @@ npm ci
 npm run build
 ```
 
-Use `npm run html` for just the interactive version. The [embedding script](tools/embed.mjs) inlines the images and adds the explorer to the slide marked `<!-- _class: explorer -->`. Edits to the standalone explorer appear in the deck after you rebuild it. The PDF uses [growth.svg](images/growth.svg). To regenerate the eight SVGs, edit [diagrams.mjs](tools/diagrams.mjs) and run `node tools/diagrams.mjs` before building. That command overwrites the matching SVG files.
+Use `npm run html` for just the interactive version. The [embedding script](tools/embed.mjs) inlines the images and adds the explorer to the slide marked `<!-- _class: explorer -->`. Edits to the standalone explorer appear in the deck after you rebuild it. The PDF uses [growth.svg](images/growth.svg). To regenerate the eight SVGs, edit [figures.mjs](tools/figures.mjs) and run `npm run figures` before building. That command overwrites the matching SVG files.
 
 ## Source and teaching notes
 
-The [original reading](original.md) credits Vineet Choudhary. Its external image link remains in the archived copy. The lecture uses locally drawn diagrams and an original interactive graph. It distinguishes the case being analyzed (best, average or worst) from the kind of bound being claimed (upper, lower or tight). The optional proof considers every possible constant and threshold when ruling out a linear upper bound for n².
+The original reading credits Vineet Choudhary. The lecture uses locally drawn diagrams and an original interactive graph. It distinguishes the case being analyzed (best, average or worst) from the kind of bound being claimed (upper, lower or tight). The optional proof considers every possible constant and threshold when ruling out a linear upper bound for n².

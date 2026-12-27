@@ -8,13 +8,17 @@ description: Eight problems, and how to turn each one into a graph.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / GRAPHS 5 OF 5
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-graphs-dark.png)
 
-# Graphs in the real world
+<!-- _class: title -->
+
+### GRAPHS 5 OF 5
+
+## Graphs in the real world
 
 What are the vertices, and what are the edges?
 
@@ -553,15 +557,15 @@ Read **jobs**. The queue is empty, so we're done: six pages, each read **once**.
 
 ## Eight problems, a few algorithms
 
-| Problem | Directed | Weighted | What we asked for |
-| --- | --- | --- | --- |
-| Social network | no | no | neighbors of neighbors |
-| Roads | sometimes | yes | cheapest path |
-| Computer network | usually no | yes | any working path |
-| Prerequisites, builds | yes | no | an order (needs a DAG) |
-| Airline | usually no | yes | fewest edges |
-| Game map | no | sometimes | shortest path |
-| Web | yes | no | everything reachable |
+| Problem               | Directed   | Weighted  | What we asked for      |
+| --------------------- | ---------- | --------- | ---------------------- |
+| Social network        | no         | no        | neighbors of neighbors |
+| Roads                 | sometimes  | yes       | cheapest path          |
+| Computer network      | usually no | yes       | any working path       |
+| Prerequisites, builds | yes        | no        | an order (needs a DAG) |
+| Airline               | usually no | yes       | fewest edges           |
+| Game map              | no         | sometimes | shortest path          |
+| Web                   | yes        | no        | everything reachable   |
 
 <style scoped>table td, table th { padding: 11px 16px; }</style>
 

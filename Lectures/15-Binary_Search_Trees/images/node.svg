@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 320" width="1168" height="320" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Nodes and pointers</title><desc id="d">50 points to 30 and 70. 30 points to 20, and its right pointer is null. The other pointers are null.</desc>
+<rect width="1168" height="320" fill="#fff"/>
+<rect x="480" y="50" width="210" height="56" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<path d="M545 50L545 106" stroke="#182637" stroke-width="2" fill="none"/>
+<path d="M625 50L625 106" stroke="#182637" stroke-width="2" fill="none"/>
+<text x="585" y="87" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<rect x="270" y="150" width="210" height="56" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<path d="M335 150L335 206" stroke="#182637" stroke-width="2" fill="none"/>
+<path d="M415 150L415 206" stroke="#182637" stroke-width="2" fill="none"/>
+<text x="375" y="187" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<path d="M427 196L468 160" stroke="#455968" stroke-width="3" fill="none"/>
+<rect x="690" y="150" width="210" height="56" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<path d="M755 150L755 206" stroke="#182637" stroke-width="2" fill="none"/>
+<path d="M835 150L835 206" stroke="#182637" stroke-width="2" fill="none"/>
+<text x="795" y="187" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<path d="M702 196L743 160" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M847 196L888 160" stroke="#455968" stroke-width="3" fill="none"/>
+<rect x="90" y="250" width="210" height="56" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<path d="M155 250L155 306" stroke="#182637" stroke-width="2" fill="none"/>
+<path d="M235 250L235 306" stroke="#182637" stroke-width="2" fill="none"/>
+<text x="195" y="287" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<path d="M102 296L143 260" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M247 296L288 260" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M512 78L387.9511589186154 143.7834763310373" stroke="#79032b" stroke-width="3" fill="none"/>
+<path d="M380 148l9.503910491947702 -14.095236264818212l7.496042078155933 14.135393633094047z" fill="#79032b"/>
+<path d="M658 78L786.9855611098635 143.90503122401788" stroke="#79032b" stroke-width="3" fill="none"/>
+<path d="M795 148l-16.99737039554485 0.2989977201510765l7.279944490634887 -14.247891360242566z" fill="#79032b"/>
+<path d="M302 178L207.42062017379422 242.90741752778828" stroke="#79032b" stroke-width="3" fill="none"/>
+<path d="M200 248l7.840960314357737 -15.083744274836638l9.053479950598625 13.192213642300853z" fill="#79032b"/>
+<text x="300" y="40" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">root</text>
+<path d="M330 45L467.15006025830587 70.36336730804287" stroke="#79032b" stroke-width="3" fill="none"/>
+<path d="M476 72l-16.204684184563224 5.138891950466226l2.9095692301460154 -15.73322620745623z" fill="#79032b"/>
+<text x="512" y="34" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">left</text>
+<text x="585" y="34" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">data</text>
+<text x="658" y="34" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">right</text>
+<text x="930" y="186" font-size="21" fill="#455968" text-anchor="start" font-weight="700">slash: null, so</text>
+<text x="930" y="214" font-size="21" fill="#455968" text-anchor="start" font-weight="700">no subtree here</text>
+</svg>

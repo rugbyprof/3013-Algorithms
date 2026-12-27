@@ -8,13 +8,17 @@ description: If the slot is taken, try another one.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / HASHING 2 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-hashing-dark.png)
 
-# Open addressing
+<!-- _class: title -->
+
+### HASHING 2 OF 3
+
+## Open addressing
 
 No lists and no links. Every key is in the array.
 
@@ -196,13 +200,13 @@ The lines are theory, and the dots are from `make compare`.
 
 ## Chaining or open addressing?
 
-| | Chaining | Open addressing |
-| --- | --- | --- |
-| Extra memory | A link for each key | Empty slots |
-| Load factor | Can pass 1, slows down gently | Must stay well under 1 |
-| Removing | Easy | Needs markers |
-| In memory | Jumps from node to node | Neighbors, so it's quick |
-| Used by | C++ `unordered_map`, Java `HashMap` | Python `dict`, Rust `HashMap` |
+|              | Chaining                            | Open addressing               |
+| ------------ | ----------------------------------- | ----------------------------- |
+| Extra memory | A link for each key                 | Empty slots                   |
+| Load factor  | Can pass 1, slows down gently       | Must stay well under 1        |
+| Removing     | Easy                                | Needs markers                 |
+| In memory    | Jumps from node to node             | Neighbors, so it's quick      |
+| Used by      | C++ `unordered_map`, Java `HashMap` | Python `dict`, Rust `HashMap` |
 
 <!-- C++ doesn't say it must use chaining, but its rules make it hard to do anything else. Java turns a long list into a red-black tree. Linear probing looks worst on paper, but the next slot is right there in memory, so in practice it's often the fastest. -->
 
@@ -212,12 +216,12 @@ The lines are theory, and the dots are from `make compare`.
 
 A million random keys, on one Mac:
 
-| | Per insert | Per lookup |
-| --- | ---: | ---: |
-| `std::set`, a red-black tree | 290 ns | 178 ns |
-| `std::unordered_set` | 57 ns | **11 ns** |
-| Our chaining table | 37 ns | **6 ns** |
-| Our linear probing table | 34 ns | **6 ns** |
+|                              | Per insert | Per lookup |
+| ---------------------------- | ---------: | ---------: |
+| `std::set`, a red-black tree |     290 ns |     178 ns |
+| `std::unordered_set`         |      57 ns |  **11 ns** |
+| Our chaining table           |      37 ns |   **6 ns** |
+| Our linear probing table     |      34 ns |   **6 ns** |
 
 So why would anyone use a tree?
 

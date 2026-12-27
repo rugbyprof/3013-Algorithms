@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Delete 50: take 60 out</title><desc id="d">60 has one child, 65. 70 now links to 65.</desc>
+<rect width="1168" height="400" fill="#fff"/>
+<path d="M232 60L144 152" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M232 60L408 152" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M408 152L320 244" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M408 152L496 244" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="144" cy="152" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="144" y="160" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+<circle cx="320" cy="244" r="28" fill="#f2dbe2" stroke="#182637" stroke-width="2.5"/>
+<text x="320" y="252" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">65</text>
+<circle cx="496" cy="244" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="496" y="252" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<circle cx="408" cy="152" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="408" y="160" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<circle cx="232" cy="60" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="232" y="68" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<text x="720" y="100" font-size="28" fill="#79032b" text-anchor="start" font-weight="700">Take 60 out</text>
+<text x="720" y="148" font-size="23" fill="#182637" text-anchor="start" font-weight="700">It has one child, 65.</text>
+<text x="720" y="196" font-size="23" fill="#182637" text-anchor="start" font-weight="700">So 70 links to 65.</text>
+<text x="720" y="244" font-size="23" fill="#182637" text-anchor="start" font-weight="700">Remember the value 60.</text>
+</svg>

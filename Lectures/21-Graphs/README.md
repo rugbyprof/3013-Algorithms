@@ -292,7 +292,6 @@ Questions 5 and 6 use [the graph from part 1](#1-graph-fundamentals).
 | [examples/](./examples/) | C++ code |
 | [images/](./images/) | Every animation frame, numbered in order |
 | [tools/figures.mjs](./tools/figures.mjs) | Draws the frames by running the algorithms |
-| [topics.md](./topics.md) | The outline for this lesson |
 
 ### Changing the slides
 
