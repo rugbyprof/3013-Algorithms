@@ -85,7 +85,7 @@ What if the list were **sorted**? Could we use binary search?
 
 ---
 
-<!-- _class:  -->
+<!-- _class: dark -->
 
 ## Remove a value
 
@@ -182,7 +182,7 @@ Test four cases: the **middle**, the **first**, the **last**, and **not found**.
 
 ---
 
-<!-- _class:  -->
+<!-- _class: dark -->
 
 ## Reverse the list
 
