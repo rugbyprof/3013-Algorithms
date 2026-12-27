@@ -8,13 +8,19 @@ description: Where variables live, how long they last, and who cleans up, traced
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
+<!-- _class: cover -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](./images/cmps-3013-header-stack-heap-dark.png)
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
 ### CMPS 3013
 
-# Stack memory and heap memory
+## Stack memory and heap memory
 
 Where do your variables live, and who cleans up after them?
 
@@ -48,12 +54,12 @@ int main() {
 
 ## Two questions about every variable
 
-| | Stack | Heap |
-| --- | --- | --- |
-| How do I get it? | Declare it: `int x;` | Ask for it: `new int` |
+|                            | Stack                | Heap                  |
+| -------------------------- | -------------------- | --------------------- |
+| How do I get it?           | Declare it: `int x;` | Ask for it: `new int` |
 | **How long does it last?** | Until its block ends | Until you `delete` it |
-| **Who cleans up?** | The compiler | You |
-| How big can it be? | A few MB in total | Most of your memory |
+| **Who cleans up?**         | The compiler         | You                   |
+| How big can it be?         | A few MB in total    | Most of your memory   |
 
 > The stack is automatic. The heap is up to you.
 
@@ -379,11 +385,11 @@ If you'll keep the pointer around, set it to `nullptr`.
 
 **Scope** is where you can use a name. **Lifetime** is how long the thing exists.
 
-| | Scope of the name | Lifetime |
-| --- | --- | --- |
-| `int x = 5;` | Its block | Its block |
-| `static int x = 5;` in a function | Its block | Until the program ends |
-| `new int(5)` | It has no name | Until `delete` |
+|                                   | Scope of the name | Lifetime               |
+| --------------------------------- | ----------------- | ---------------------- |
+| `int x = 5;`                      | Its block         | Its block              |
+| `static int x = 5;` in a function | Its block         | Until the program ends |
+| `new int(5)`                      | It has no name    | Until `delete`         |
 
 > Heap memory isn't "global". Only code that has the address can use it.
 
@@ -474,12 +480,12 @@ Setting `p` to `nullptr` wouldn't help `q`.
 
 ## Match your new and delete
 
-| You wrote | Clean up with |
-| --- | --- |
-| `new int` | `delete p;` |
-| `new int[100]` | `delete[] p;` |
-| `malloc(400)` (from C) | `free(p);` |
-| `int x;` or `int a[100];` | nothing |
+| You wrote                 | Clean up with |
+| ------------------------- | ------------- |
+| `new int`                 | `delete p;`   |
+| `new int[100]`            | `delete[] p;` |
+| `malloc(400)` (from C)    | `free(p);`    |
+| `int x;` or `int a[100];` | nothing       |
 
 > One `new`, one `delete`. One `new[]`, one `delete[]`.
 
@@ -528,11 +534,11 @@ Heap blocks are freed in any order, so gaps appear. The stack can't have gaps, b
 
 ## Is the heap slow?
 
-| | Stack | Heap |
-| --- | ---: | ---: |
-| Get 64 bytes and give them back | 1 ns | **15 ns** |
-| Read the next item in an array | 0.03 ns | 0.03 ns |
-| Follow a link to a scattered node | | **60 ns** |
+|                                   |   Stack |      Heap |
+| --------------------------------- | ------: | --------: |
+| Get 64 bytes and give them back   |    1 ns | **15 ns** |
+| Read the next item in an array    | 0.03 ns |   0.03 ns |
+| Follow a link to a scattered node |         | **60 ns** |
 
 - **Getting** heap memory is slower. `new` has to find a free block.
 - **Using** it isn't. It's all the same RAM.
@@ -622,13 +628,13 @@ v.push_back(7);
 
 ## Which one should I use?
 
-| Situation | Use |
-| --- | --- |
-| Small, and only needed in this function | A local variable |
-| Size known when you compile, and small | A local array or `std::array` |
-| Size known only when it runs, or it can grow | `vector` |
-| Has to outlive the function | Return it by value |
-| Linked structures: lists, trees, graphs | Nodes on the heap |
+| Situation                                    | Use                           |
+| -------------------------------------------- | ----------------------------- |
+| Small, and only needed in this function      | A local variable              |
+| Size known when you compile, and small       | A local array or `std::array` |
+| Size known only when it runs, or it can grow | `vector`                      |
+| Has to outlive the function                  | Return it by value            |
+| Linked structures: lists, trees, graphs      | Nodes on the heap             |
 
 > Start with the stack. Use the heap when you have a reason.
 

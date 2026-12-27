@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 390" width="592" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Inserting CARD</title><desc id="d">CARD is added. 1 new node: D.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="592" height="390" fill="#fff"/>
+<path d="M363.75 34L267.5 112" stroke="#79032b" stroke-width="5"/>
+<path d="M267.5 112L267.5 190" stroke="#79032b" stroke-width="5"/>
+<path d="M267.5 190L185 268" stroke="#79032b" stroke-width="5"/>
+<path d="M267.5 190L350 268" stroke="#455968" stroke-width="3"/>
+<path d="M185 268L130 346" stroke="#79032b" stroke-width="5"/>
+<rect x="339.75" y="10" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="363.75" y="40" font-size="16" fill="#455968" text-anchor="middle" font-weight="700">root</text>
+<rect x="243.5" y="88" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="267.5" y="120" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="243.5" y="166" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="267.5" y="198" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="156" y="239" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="161" y="244" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="185" y="276" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">R</text>
+<rect x="101" y="317" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="106" y="322" width="48" height="48" rx="24" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="130" y="354" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="321" y="239" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="326" y="244" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="350" y="276" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T</text>
+</svg>

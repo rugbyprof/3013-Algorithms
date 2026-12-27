@@ -8,13 +8,19 @@ description: Links in both directions, a dummy node, and a list of recently used
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
+<!-- _class: cover -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-linked-list-dark.png)
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / LINKED LISTS 2 OF 3
+### LINKED LISTS 2 OF 3
 
-# Doubly linked lists
+## Doubly linked lists
 
 What does one more pointer in every node buy you?
 
@@ -45,13 +51,13 @@ For any node in the middle, `p->next->prev` is **`p`**, and so is `p->prev->next
 
 ## What do you get for it?
 
-| | Singly linked | Doubly linked |
-| --- | --- | --- |
-| Walk backward | No | **Yes** |
-| Remove a node you're holding | Find the one before: O(n) | **O(1)** |
-| Remove the last node | O(n), even with a tail | **O(1)** with a tail |
-| Pointers per node | **1** | 2 |
-| Links to change for an insert | **2** | 4 |
+|                               | Singly linked             | Doubly linked        |
+| ----------------------------- | ------------------------- | -------------------- |
+| Walk backward                 | No                        | **Yes**              |
+| Remove a node you're holding  | Find the one before: O(n) | **O(1)**             |
+| Remove the last node          | O(n), even with a tail    | **O(1)** with a tail |
+| Pointers per node             | **1**                     | 2                    |
+| Links to change for an insert | **2**                     | 4                    |
 
 > The second row is the main reason to use one.
 

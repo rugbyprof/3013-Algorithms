@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 300" width="1168" height="300" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A negative weight</title><desc id="d">A to B is 5, A to C is 2, B to C is negative 4, and C to D is 10.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="300" fill="#fff"/>
+<path d="M336.34484753232437 140.51585488836324L521.4236161133822 73.8874981991824" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M533.6551524676756 69.48414511163676l-11.403555431848968 12.60789131904094l-5.419511492363867 -15.05419858989963z" fill="#455968"/>
+<path d="M336.34484753232437 159.48414511163676L521.4236161133822 226.1125018008176" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M533.6551524676756 230.51585488836324l-16.823066924212835 2.4463072708586893l5.419511492363867 -15.05419858989963z" fill="#455968"/>
+<path d="M560 88L560 199" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M560 212l-8 -15l16 0z" fill="#455968"/>
+<path d="M588 240L789 240" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M802 240l-15 8l0 -16z" fill="#455968"/>
+<rect x="422" y="91" width="26" height="28" rx="6" fill="#fff"/>
+<text x="435" y="112" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<rect x="422" y="181" width="26" height="28" rx="6" fill="#fff"/>
+<text x="435" y="202" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="540" y="136" width="40" height="28" rx="6" fill="#fff"/>
+<text x="560" y="157" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">−4</text>
+<rect x="675" y="226" width="40" height="28" rx="6" fill="#fff"/>
+<text x="695" y="247" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">10</text>
+<circle cx="310" cy="150" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="310" y="158" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="560" cy="60" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="560" y="68" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="560" cy="240" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="560" y="248" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="830" cy="240" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="830" y="248" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+</svg>

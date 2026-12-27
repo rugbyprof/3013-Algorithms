@@ -12,9 +12,13 @@ footer: CMPS 3013   /   Big O notation
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](./images/cmps-3013-header-dark.png)
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](./images/cmps-3013-header-big-o-dark.png)
 
-# Big O notation
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+## Big O notation
 
 What happens to the work when the input doubles?
 
@@ -44,12 +48,12 @@ The elapsed times can differ. Both runs execute the output statement exactly 10,
 
 ## The loop checks its condition one extra time
 
-| Operation | When n = 4 | When n = 10,000 | In general |
-|---|---:|---:|---:|
-| Initialize i | 1 | 1 | 1 |
-| Test i < n | 5 | 10,001 | n + 1 |
-| Execute the body | 4 | 10,000 | n |
-| Increment i | 4 | 10,000 | n |
+| Operation        | When n = 4 | When n = 10,000 | In general |
+| ---------------- | ---------: | --------------: | ---------: |
+| Initialize i     |          1 |               1 |          1 |
+| Test i < n       |          5 |          10,001 |      n + 1 |
+| Execute the body |          4 |          10,000 |          n |
+| Increment i      |          4 |          10,000 |          n |
 
 Counting each row’s operation as one unit gives **3n + 2** units in total.
 
@@ -63,11 +67,11 @@ Counting only the body gives **n**. Both counts grow linearly.
 
 First choose an input size **n** and a resource to count. Let T(n) describe that cost.
 
-| Notation | What it tells us about T(n) |
-|---|---|
-| O(g(n)) | Eventually, T(n) is at most a constant times g(n). |
-| Ω(g(n)) | Eventually, T(n) is at least a positive constant times g(n). |
-| Θ(g(n)) | Both bounds hold, so the growth rate is tight. |
+| Notation | What it tells us about T(n)                                  |
+| -------- | ------------------------------------------------------------ |
+| O(g(n))  | Eventually, T(n) is at most a constant times g(n).           |
+| Ω(g(n))  | Eventually, T(n) is at least a positive constant times g(n). |
+| Θ(g(n))  | Both bounds hold, so the growth rate is tight.               |
 
 **3n + 2** is O(n) and also O(n²). The tighter description is Θ(n).
 
@@ -79,16 +83,16 @@ First choose an input size **n** and a resource to count. Let T(n) describe that
 
 ## Eight growth rates worth recognizing
 
-| Example function | Growth | A place to see it |
-|---|---|---|
-| 1 | Constant | Read one array element |
-| log₂ n | Logarithmic | Halve a sorted search range |
-| n | Linear | Scan all items |
-| n log₂ n | Linearithmic | Merge sort |
-| n² | Quadratic | Visit all ordered pairs |
-| n³ | Cubic | Visit all ordered triples |
-| 2ⁿ | Exponential | Count subsets of n distinct items |
-| n! | Factorial | Count permutations of n distinct items |
+| Example function | Growth       | A place to see it                      |
+| ---------------- | ------------ | -------------------------------------- |
+| 1                | Constant     | Read one array element                 |
+| log₂ n           | Logarithmic  | Halve a sorted search range            |
+| n                | Linear       | Scan all items                         |
+| n log₂ n         | Linearithmic | Merge sort                             |
+| n²               | Quadratic    | Visit all ordered pairs                |
+| n³               | Cubic        | Visit all ordered triples              |
+| 2ⁿ               | Exponential  | Count subsets of n distinct items      |
+| n!               | Factorial    | Count permutations of n distinct items |
 
 Each function models growth. Actual costs depend on the work per step.
 
@@ -112,14 +116,14 @@ On a logarithmic axis, equal vertical distances represent equal ratios of work.
 
 ## Doubling n can mean very different things
 
-| Example work | n = 8 | n = 16 | Change |
-|---|---:|---:|---|
-| 1 | 1 | 1 | No change |
-| log₂ n | 3 | 4 | Add 1 |
-| n | 8 | 16 | Multiply by 2 |
-| n log₂ n | 24 | 64 | Multiply by about 2.67 |
-| n² | 64 | 256 | Multiply by 4 |
-| 2ⁿ | 256 | 65,536 | Multiply by 256 |
+| Example work | n = 8 | n = 16 | Change                 |
+| ------------ | ----: | -----: | ---------------------- |
+| 1            |     1 |      1 | No change              |
+| log₂ n       |     3 |      4 | Add 1                  |
+| n            |     8 |     16 | Multiply by 2          |
+| n log₂ n     |    24 |     64 | Multiply by about 2.67 |
+| n²           |    64 |    256 | Multiply by 4          |
+| 2ⁿ           |   256 | 65,536 | Multiply by 256        |
 
 > For 2ⁿ, increasing n by **one** doubles the value. Doubling n squares it.
 
@@ -200,11 +204,11 @@ for (int i = 0; i < n; ++i) visit(i);
 
 Two passes give **2n visits**. A fixed multiplier leaves the growth rate linear.
 
-| Another routine | Visit count |
-|---|---:|
-| Read the first item | 1 |
-| Visit the first half | ⌊n / 2⌋ |
-| Print “Hi” 100 times | 100 |
+| Another routine      | Visit count |
+| -------------------- | ----------: |
+| Read the first item  |           1 |
+| Visit the first half |     ⌊n / 2⌋ |
+| Print “Hi” 100 times |         100 |
 
 For n ≥ 1, the total is **101 + ⌊n / 2⌋**, which is Θ(n).
 
@@ -216,11 +220,11 @@ For n ≥ 1, the total is **101 + ⌊n / 2⌋**, which is Θ(n).
 
 Print every element once, then print the sum of every ordered pair.
 
-| Input size | Single visits | Pair visits | Total |
-|---|---:|---:|---:|
-| 10 | 10 | 100 | 110 |
-| 100 | 100 | 10,000 | 10,100 |
-| 1,000 | 1,000 | 1,000,000 | 1,001,000 |
+| Input size | Single visits | Pair visits |     Total |
+| ---------- | ------------: | ----------: | --------: |
+| 10         |            10 |         100 |       110 |
+| 100        |           100 |      10,000 |    10,100 |
+| 1,000      |         1,000 |   1,000,000 | 1,001,000 |
 
 For n ≥ 1, **n² ≤ n² + n ≤ 2n²**. The total is Θ(n²).
 
@@ -314,11 +318,11 @@ The call count is **O(2ⁿ)**. A tighter bound is **Θ(φⁿ)**, where φ ≈ 1.
 
 ## Time and extra space answer different questions
 
-| Fibonacci method | Work | Peak extra space |
-|---|---|---|
-| Plain recursion | Θ(φⁿ) calls | Θ(n) stack frames |
+| Fibonacci method   | Work             | Peak extra space     |
+| ------------------ | ---------------- | -------------------- |
+| Plain recursion    | Θ(φⁿ) calls      | Θ(n) stack frames    |
 | Memoized recursion | Θ(n) subproblems | Θ(n) cache and stack |
-| Iteration | Θ(n) updates | Θ(1) stored values |
+| Iteration          | Θ(n) updates     | Θ(1) stored values   |
 
 **F(5)** makes 15 calls, but only five are active together on its deepest path.
 
@@ -382,9 +386,9 @@ How many calls occur for n = 100? What happens when n doubles?
 ## The inner loop limit changes the answer
 
 | Inner loop limit | Total visits | n = 100 | n = 200 | Tight bound |
-|---|---|---:|---:|---|
-| Fixed at 5 | 5n + n | 600 | 1,200 | Θ(n) |
-| Grows with n | n² + n | 10,100 | 40,200 | Θ(n²) |
+| ---------------- | ------------ | ------: | ------: | ----------- |
+| Fixed at 5       | 5n + n       |     600 |   1,200 | Θ(n)        |
+| Grows with n     | n² + n       |  10,100 |  40,200 | Θ(n²)       |
 
 Count the work inside each loop, then add the cost of the final pass.
 

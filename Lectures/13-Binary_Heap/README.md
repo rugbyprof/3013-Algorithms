@@ -31,6 +31,8 @@ npm run build
 
 This produces `slides.html` (with presenter notes) and `slides.pdf` (student handout). The deck uses the MSU-Marp lecture theme in [themes/msu.css](themes/msu.css).
 
+The Floyd's algorithm figures come from [tools/floyd.mjs](tools/floyd.mjs), which runs the algorithm and draws each step. If you change its starting values, run `npm run figures` before you build, and update the slide text to match.
+
 ## Original notes
 
 The following notes and starter code are retained as source material for the lecture.

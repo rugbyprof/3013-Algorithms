@@ -8,13 +8,17 @@ description: Stopping early, comparing two lists, and what a sorted list still c
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-ordered-list-dark.png)
+
+<!-- _class: title -->
+
 ### CMPS 3013 / ORDERED LISTS 2 OF 3
 
-# What order gets you
+## What order gets you
 
 We paid to keep it sorted. Was it worth it?
 
@@ -26,14 +30,14 @@ We paid to keep it sorted. Was it worth it?
 
 ## What gets easier?
 
-| Question | Unordered list | Ordered list |
-| --- | --- | --- |
-| Who's first? | O(n) | **O(1)** |
-| Who's last? | O(n) | **O(1)** with a tail |
-| Is Frank here? | O(n) | O(n), but can stop early |
-| Print everyone in order | Sort first | Just walk |
-| Everyone from D to G | Check everybody | Stop after G |
-| Who's on both lists? | O(n × m) | **O(n + m)** |
+| Question                | Unordered list  | Ordered list             |
+| ----------------------- | --------------- | ------------------------ |
+| Who's first?            | O(n)            | **O(1)**                 |
+| Who's last?             | O(n)            | **O(1)** with a tail     |
+| Is Frank here?          | O(n)            | O(n), but can stop early |
+| Print everyone in order | Sort first      | Just walk                |
+| Everyone from D to G    | Check everybody | Stop after G             |
+| Who's on both lists?    | O(n × m)        | **O(n + m)**             |
 
 Adding someone goes from O(1) to **O(n)**. That's the price.
 
@@ -204,12 +208,12 @@ Every step moves at least one pointer, so it's never more than **n + m**.
 
 20,000 random numbers, in milliseconds:
 
-| | Build | 20,000 searches |
-| --- | ---: | ---: |
-| Ordered linked list | 340 | 1,000 |
-| Sorted array, insert each one | 4 | **0.5** |
-| Array, sorted once at the end | **0.2** | **0.5** |
-| Balanced tree, `std::set` | 1.5 | 1.6 |
+|                               |   Build | 20,000 searches |
+| ----------------------------- | ------: | --------------: |
+| Ordered linked list           |     340 |           1,000 |
+| Sorted array, insert each one |       4 |         **0.5** |
+| Array, sorted once at the end | **0.2** |         **0.5** |
+| Balanced tree, `std::set`     |     1.5 |             1.6 |
 
 > An ordered list is simple, but it's slow for a lot of data.
 

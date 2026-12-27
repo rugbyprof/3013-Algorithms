@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 314" width="1168" height="314" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Every way to sort three items</title><desc id="d">Asking whether a is less than b, then one or two more questions like it, leads to six different orders. The longest path has three questions.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="314" fill="#fff"/>
+<path d="M584 46L330 89" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="433" y="71" font-size="17" fill="#79032b" text-anchor="middle" font-weight="700">yes</text>
+<path d="M584 46L838 89" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="735" y="71" font-size="17" fill="#79032b" text-anchor="middle" font-weight="700">no</text>
+<path d="M330 134L170 177" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="226" y="159" font-size="17" fill="#79032b" text-anchor="middle" font-weight="700">yes</text>
+<path d="M330 134L450 177" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="414" y="159" font-size="17" fill="#79032b" text-anchor="middle" font-weight="700">no</text>
+<path d="M450 222L370 265" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="386" y="247" font-size="17" fill="#79032b" text-anchor="middle" font-weight="700">yes</text>
+<path d="M450 222L530 265" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="514" y="247" font-size="17" fill="#79032b" text-anchor="middle" font-weight="700">no</text>
+<path d="M838 134L700 177" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="745" y="159" font-size="17" fill="#79032b" text-anchor="middle" font-weight="700">yes</text>
+<path d="M838 134L976 177" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="931" y="159" font-size="17" fill="#79032b" text-anchor="middle" font-weight="700">no</text>
+<path d="M976 222L896 265" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="912" y="247" font-size="17" fill="#79032b" text-anchor="middle" font-weight="700">yes</text>
+<path d="M976 222L1056 265" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="1040" y="247" font-size="17" fill="#79032b" text-anchor="middle" font-weight="700">no</text>
+<rect x="522" y="4" width="124" height="42" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="32" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">a &lt; b ?</text>
+<rect x="268" y="92" width="124" height="42" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="330" y="120" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">b &lt; c ?</text>
+<rect x="776" y="92" width="124" height="42" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="838" y="120" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">a &lt; c ?</text>
+<rect x="388" y="180" width="124" height="42" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="450" y="208" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">a &lt; c ?</text>
+<rect x="914" y="180" width="124" height="42" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="976" y="208" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">b &lt; c ?</text>
+<rect x="112" y="180" width="116" height="40" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="170" y="207" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">a b c</text>
+<rect x="312" y="268" width="116" height="40" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="370" y="295" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">a c b</text>
+<rect x="472" y="268" width="116" height="40" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="530" y="295" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">c a b</text>
+<rect x="642" y="180" width="116" height="40" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="700" y="207" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">b a c</text>
+<rect x="838" y="268" width="116" height="40" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="896" y="295" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">b c a</text>
+<rect x="998" y="268" width="116" height="40" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="1056" y="295" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">c b a</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Six words in one trie</title><desc id="d">A trie with CAR, CARD, CART, CAT, DO, and DOG. The C, A, and R are shared.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<path d="M366.25 36L252.5 116" stroke="#455968" stroke-width="3"/>
+<path d="M366.25 36L480 116" stroke="#455968" stroke-width="3"/>
+<path d="M252.5 116L252.5 196" stroke="#455968" stroke-width="3"/>
+<path d="M252.5 196L155 276" stroke="#455968" stroke-width="3"/>
+<path d="M252.5 196L350 276" stroke="#455968" stroke-width="3"/>
+<path d="M155 276L90 356" stroke="#455968" stroke-width="3"/>
+<path d="M155 276L220 356" stroke="#455968" stroke-width="3"/>
+<path d="M480 116L480 196" stroke="#455968" stroke-width="3"/>
+<path d="M480 196L480 276" stroke="#455968" stroke-width="3"/>
+<rect x="342.25" y="12" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="366.25" y="42" font-size="16" fill="#455968" text-anchor="middle" font-weight="700">root</text>
+<rect x="228.5" y="92" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="252.5" y="124" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="228.5" y="172" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="252.5" y="204" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="126" y="247" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="131" y="252" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="155" y="284" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">R</text>
+<rect x="61" y="327" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="66" y="332" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="90" y="364" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="191" y="327" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="196" y="332" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="220" y="364" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T</text>
+<rect x="321" y="247" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="326" y="252" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="350" y="284" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T</text>
+<rect x="456" y="92" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="480" y="124" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="451" y="167" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="456" y="172" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="480" y="204" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">O</text>
+<rect x="451" y="247" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="456" y="252" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="480" y="284" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">G</text>
+<text x="650" y="60" font-size="23" fill="#182637" text-anchor="start" font-weight="700">CAR, CARD, CART, CAT, DO, DOG</text>
+<text x="650" y="118" font-size="21" fill="#182637" text-anchor="start" font-weight="700">Each step down adds one letter.</text>
+<text x="650" y="160" font-size="21" fill="#182637" text-anchor="start" font-weight="700">A node stands for the letters on its path.</text>
+<circle cx="674" cy="232" r="29" fill="#fff" stroke="#79032b" stroke-width="4"/><circle cx="674" cy="232" r="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="720" y="240" font-size="21" fill="#182637" text-anchor="start" font-weight="700">A word ends here</text>
+<circle cx="674" cy="308" r="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="720" y="316" font-size="21" fill="#182637" text-anchor="start" font-weight="700">Only the start of a word</text>
+</svg>

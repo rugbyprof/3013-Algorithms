@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 162" width="1168" height="162" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Eight numbers in eight buckets</title><desc id="d">Each number between 0 and 1 goes in the bucket for its range. Most buckets hold one or two.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="162" fill="#fff"/>
+<rect x="84" y="6" width="114" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="141" y="33" font-size="18" fill="#455968" text-anchor="middle" font-weight="700">0.00+</text>
+<rect x="210" y="6" width="114" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="267" y="33" font-size="18" fill="#455968" text-anchor="middle" font-weight="700">0.13+</text>
+<rect x="222" y="56" width="90" height="42" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="267" y="84" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">0.13</text>
+<rect x="222" y="104" width="90" height="42" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="267" y="132" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">0.18</text>
+<rect x="336" y="6" width="114" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="393" y="33" font-size="18" fill="#455968" text-anchor="middle" font-weight="700">0.25+</text>
+<rect x="348" y="56" width="90" height="42" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="393" y="84" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">0.33</text>
+<rect x="462" y="6" width="114" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="519" y="33" font-size="18" fill="#455968" text-anchor="middle" font-weight="700">0.38+</text>
+<rect x="474" y="56" width="90" height="42" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="519" y="84" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">0.42</text>
+<rect x="474" y="104" width="90" height="42" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="519" y="132" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">0.47</text>
+<rect x="588" y="6" width="114" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="645" y="33" font-size="18" fill="#455968" text-anchor="middle" font-weight="700">0.50+</text>
+<rect x="714" y="6" width="114" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="771" y="33" font-size="18" fill="#455968" text-anchor="middle" font-weight="700">0.63+</text>
+<rect x="726" y="56" width="90" height="42" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="771" y="84" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">0.64</text>
+<rect x="840" y="6" width="114" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="897" y="33" font-size="18" fill="#455968" text-anchor="middle" font-weight="700">0.75+</text>
+<rect x="852" y="56" width="90" height="42" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="897" y="84" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">0.81</text>
+<rect x="966" y="6" width="114" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1023" y="33" font-size="18" fill="#455968" text-anchor="middle" font-weight="700">0.88+</text>
+<rect x="978" y="56" width="90" height="42" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="1023" y="84" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">0.95</text>
+</svg>

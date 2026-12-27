@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 424" width="1168" height="424" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Ten in order</title><desc id="d">4 black (2 black (1 black, 3 black), 6 black (5 black, 8 red (7 black, 9 black (empty, 10 red)))). 1 to 10.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="424" fill="#fff"/>
+<path d="M458 34L290 110" stroke="#455968" stroke-width="3"/>
+<path d="M290 110L206 186" stroke="#455968" stroke-width="3"/>
+<path d="M290 110L374 186" stroke="#455968" stroke-width="3"/>
+<path d="M458 34L626 110" stroke="#455968" stroke-width="3"/>
+<path d="M626 110L542 186" stroke="#455968" stroke-width="3"/>
+<path d="M626 110L794 186" stroke="#455968" stroke-width="3"/>
+<path d="M794 186L710 262" stroke="#455968" stroke-width="3"/>
+<path d="M794 186L878 262" stroke="#455968" stroke-width="3"/>
+<path d="M878 262L962 338" stroke="#455968" stroke-width="3"/>
+<circle cx="206" cy="186" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="206" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="206" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="374" cy="186" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="374" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="374" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="290" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="290" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="290" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="542" cy="186" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="542" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<text x="542" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="710" cy="262" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="710" y="265" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">7</text>
+<text x="710" y="280" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="962" cy="338" r="25" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="962" y="341" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">10</text>
+<text x="962" y="356" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<circle cx="878" cy="262" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="878" y="265" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">9</text>
+<text x="878" y="280" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="794" cy="186" r="25" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="794" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">8</text>
+<text x="794" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<circle cx="626" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="626" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+<text x="626" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="458" cy="34" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="458" y="37" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="458" y="52" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="584" y="416" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">1 to 10</text>
+</svg>

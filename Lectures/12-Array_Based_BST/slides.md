@@ -12,11 +12,13 @@ footer: CMPS 3013   /   Advanced Structures and Algorithms
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-![Midwestern State University, Advanced Structures and Algorithms](./images/cmps-3013-header-dark.png)
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](./images/cmps-3013-header-array-bst-dark.png)
 
-# Binary search trees in an array
+<!-- _class: title -->
 
-Why does the fifth key land at index 9?
+## Binary search trees in an array
+
+How do nodes get crammed into an array?
 
 <!-- Ask what would happen if we simply appended each key. Return to this question when we place 5. -->
 
@@ -30,11 +32,11 @@ Why does the fifth key land at index 9?
 
 The circles show **array indices**. The root is at index 1.
 
-| Relative | Index from i |
-|---|---|
-| Left child | 2 × i |
-| Right child | 2 × i + 1 |
-| Parent | i / 2 |
+| Relative    | Index from i |
+| ----------- | ------------ |
+| Left child  | 2 × i        |
+| Right child | 2 × i + 1    |
+| Parent      | i / 2        |
 
 Use integer division for the parent. The root has no parent.
 
@@ -95,8 +97,8 @@ Gold marks the new key. Maroon marks the nodes we visit along the way.
 ![7 goes to the left of 13.](./images/tree_02.svg)
 
 | Compare | Move | Next index |
-|---|---|---|
-| 7 < 13 | Left | 2 × 1 = 2 |
+| ------- | ---- | ---------- |
+| 7 < 13  | Left | 2 × 1 = 2  |
 
 **Store 7 at index 2.**
 
@@ -115,9 +117,9 @@ Index 2 is the left child of index 1.
 ![3 goes to the left of 7.](./images/tree_03.svg)
 
 | Compare | Move | Next index |
-|---|---|---|
-| 3 < 13 | Left | 2 × 1 = 2 |
-| 3 < 7 | Left | 2 × 2 = 4 |
+| ------- | ---- | ---------- |
+| 3 < 13  | Left | 2 × 1 = 2  |
+| 3 < 7   | Left | 2 × 2 = 4  |
 
 **Store 3 at index 4.**
 
@@ -135,8 +137,8 @@ Index 3 stays open for the right child of 13.
 
 ![17 goes to the right of 13.](./images/tree_04.svg)
 
-| Compare | Move | Next index |
-|---|---|---|
+| Compare | Move  | Next index    |
+| ------- | ----- | ------------- |
 | 17 > 13 | Right | 2 × 1 + 1 = 3 |
 
 **Store 17 at index 3.**
@@ -191,11 +193,11 @@ Index 5 is free. Can we use it?
 
 ![5 goes to the right of 3.](./images/tree_05.svg)
 
-| Compare | Move | Next index |
-|---|---|---|
-| 5 < 13 | Left | 2 × 1 = 2 |
-| 5 < 7 | Left | 2 × 2 = 4 |
-| 5 > 3 | Right | 2 × 4 + 1 = 9 |
+| Compare | Move  | Next index    |
+| ------- | ----- | ------------- |
+| 5 < 13  | Left  | 2 × 1 = 2     |
+| 5 < 7   | Left  | 2 × 2 = 4     |
+| 5 > 3   | Right | 2 × 4 + 1 = 9 |
 
 **Store 5 at index 9.**
 
@@ -213,10 +215,10 @@ Index 5 belongs to the right child of 7.
 
 ![11 goes to the right of 7.](./images/tree_06.svg)
 
-| Compare | Move | Next index |
-|---|---|---|
-| 11 < 13 | Left | 2 × 1 = 2 |
-| 11 > 7 | Right | 2 × 2 + 1 = 5 |
+| Compare | Move  | Next index    |
+| ------- | ----- | ------------- |
+| 11 < 13 | Left  | 2 × 1 = 2     |
+| 11 > 7  | Right | 2 × 2 + 1 = 5 |
 
 **Store 11 at index 5.**
 
@@ -234,8 +236,8 @@ Index 5 holds 11. The key 5 is at index 9.
 
 ![23 goes to the right of 17.](./images/tree_07.svg)
 
-| Compare | Move | Next index |
-|---|---|---|
+| Compare | Move  | Next index    |
+| ------- | ----- | ------------- |
 | 23 > 13 | Right | 2 × 1 + 1 = 3 |
 | 23 > 17 | Right | 2 × 3 + 1 = 7 |
 
@@ -274,10 +276,10 @@ Index 6 stays open for a left child of 17.
 
 Compare two insertion orders in a BST that never rebalances.
 
-| Tree shape | Insertion order | Occupied indices | Last index |
-|---|---|---|---|
-| Complete | 11, 5, 17, 3, 7, 13, 23 | 1, 2, 3, 4, 5, 6, 7 | **7** |
-| Right chain | 3, 5, 7, 11, 13, 17, 23 | 1, 3, 7, 15, 31, 63, 127 | **127** |
+| Tree shape  | Insertion order         | Occupied indices         | Last index |
+| ----------- | ----------------------- | ------------------------ | ---------- |
+| Complete    | 11, 5, 17, 3, 7, 13, 23 | 1, 2, 3, 4, 5, 6, 7      | **7**      |
+| Right chain | 3, 5, 7, 11, 13, 17, 23 | 1, 3, 7, 15, 31, 63, 127 | **127**    |
 
 In increasing order, every key goes right. Each step takes us to 2 × i + 1.
 
@@ -329,11 +331,11 @@ What index would you need?
 
 ![The search for 19 visits 13, 17 and 23.](./images/tree_limit.svg)
 
-| Compare | Move | Next index |
-|---|---|---|
+| Compare | Move  | Next index    |
+| ------- | ----- | ------------- |
 | 19 > 13 | Right | 2 × 1 + 1 = 3 |
 | 19 > 17 | Right | 2 × 3 + 1 = 7 |
-| 19 < 23 | Left | 2 × 7 = 14 |
+| 19 < 23 | Left  | 2 × 7 = 14    |
 
 **Check bounds before access.**
 

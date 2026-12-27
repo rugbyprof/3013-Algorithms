@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 282" width="1168" height="282" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Every level handles n items</title><desc id="d">One piece of n, two of n/2, four of n/4, down to n pieces of 1. There are about log n levels.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="282" fill="#fff"/>
+<rect x="120" y="8" width="696" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="470" y="38" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">n</text>
+<text x="850" y="38" font-size="20" fill="#455968" text-anchor="start" font-weight="700">n items in all</text>
+<rect x="120" y="70" width="346" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="295" y="100" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">n/2</text>
+<rect x="470" y="70" width="346" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="645" y="100" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">n/2</text>
+<text x="850" y="100" font-size="20" fill="#455968" text-anchor="start" font-weight="700">n items in all</text>
+<rect x="120" y="132" width="171" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="207.5" y="162" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">n/4</text>
+<rect x="295" y="132" width="171" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="382.5" y="162" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">n/4</text>
+<rect x="470" y="132" width="171" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="557.5" y="162" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">n/4</text>
+<rect x="645" y="132" width="171" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="732.5" y="162" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">n/4</text>
+<text x="850" y="162" font-size="20" fill="#455968" text-anchor="start" font-weight="700">n items in all</text>
+<rect x="120" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="163.75" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="207.5" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="251.25" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="295" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="338.75" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="382.5" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="426.25" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="470" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="513.75" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="557.5" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="601.25" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="645" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="688.75" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="732.5" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<rect x="776.25" y="228" width="39.75" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="850" y="258" font-size="20" fill="#455968" text-anchor="start" font-weight="700">n pieces of 1</text>
+<text x="470" y="210" font-size="24" fill="#455968" text-anchor="middle" font-weight="700">. . .</text>
+<path d="M80 20V262" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M80 262V12" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="40" y="145" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">log n</text>
+</svg>

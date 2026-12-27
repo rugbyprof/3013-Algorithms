@@ -12,9 +12,11 @@ footer: CMPS 3013   /   Advanced Structures and Algorithms
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-![Midwestern State University, CMPS 3013, Advanced Structures and Algorithms](./images/cmps-3013-header-dark.png)
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](./images/cmps-3013-header-binary-heap-dark.png)
 
-# Binary heaps and priority queues
+<!-- _class: title -->
+
+## Binary heaps and priority queues
 
 How can an array always reveal the next smallest item quickly?
 
@@ -26,12 +28,12 @@ How can an array always reveal the next smallest item quickly?
 
 > Which waiting item has the highest priority right now?
 
-| Operation | Meaning in a min-priority queue |
-|---|---|
-| `push(x)` | Add a new item with priority `x` |
-| `top()` | Read the smallest priority |
+| Operation       | Meaning in a min-priority queue         |
+| --------------- | --------------------------------------- |
+| `push(x)`       | Add a new item with priority `x`        |
+| `top()`         | Read the smallest priority              |
 | `extract_min()` | Remove and return the smallest priority |
-| `empty()` | Check whether an item is available |
+| `empty()`       | Check whether an item is available      |
 
 An emergency room, event simulator, shortest-path algorithm, and scheduler all need this pattern.
 
@@ -41,10 +43,10 @@ An emergency room, event simulator, shortest-path algorithm, and scheduler all n
 
 ## Min-heaps and max-heaps differ only in direction
 
-| Heap type | Rule at every parent | Root stores |
-|---|---|---|
-| **Min-heap** | parent ≤ each child | smallest item |
-| **Max-heap** | parent ≥ each child | largest item |
+| Heap type    | Rule at every parent | Root stores   |
+| ------------ | -------------------- | ------------- |
+| **Min-heap** | parent ≤ each child  | smallest item |
+| **Max-heap** | parent ≥ each child  | largest item  |
 
 This deck uses a **min-heap**. Reverse the comparisons to make a max-heap.
 
@@ -62,7 +64,7 @@ Every level is filled from left to right. In a min-heap, each parent is no large
 
 ![A complete min-heap packed into a one-based array.](./images/heap-overview.svg)
 
-<!-- The diagram is a max-heap example; identify that its parent values are greater than their children. The shape rule makes an array representation compact. -->
+<!-- The diagram is a min-heap. Check that each parent is no larger than its children: 4 with 7 and 6, 7 with 12 and 9, and 6 with 10. The shape rule makes an array representation compact. -->
 
 ---
 
@@ -71,10 +73,10 @@ Every level is filled from left to right. In a min-heap, each parent is no large
 Reserve array position 0. For a node at index **i**:
 
 | Relationship | Array index |
-|---|---:|
-| Parent | `i / 2` |
-| Left child | `2 × i` |
-| Right child | `2 × i + 1` |
+| ------------ | ----------: |
+| Parent       |     `i / 2` |
+| Left child   |     `2 × i` |
+| Right child  | `2 × i + 1` |
 
 Use integer division for the parent. A node has a child only when that computed index is at most `size`.
 
@@ -92,17 +94,17 @@ The root is the smallest item. Reading array positions from left to right does *
 
 ![Only each parent-child relationship must satisfy the heap rule.](./images/heap-order.svg)
 
-<!-- Ask whether 14 must come before 11 or 19. The answer is no. To list every item in order, repeatedly extract the minimum or use a different structure. -->
+<!-- Ask whether 7 must come before 6, or 12 before 9, because of where they sit. The answer is no: siblings have no order. To list every item in order, repeatedly extract the minimum or use a different structure. -->
 
 ---
 
 ## Why use a heap instead of a list?
 
-| Representation | Insert | Read min | Extract min |
-|---|---:|---:|---:|
-| Unsorted array or list | O(1) | O(n) | O(n) |
-| Sorted array or linked list | O(n) | O(1) | O(1) |
-| **Binary min-heap** | **O(log n)** | **O(1)** | **O(log n)** |
+| Representation              |       Insert | Read min |  Extract min |
+| --------------------------- | -----------: | -------: | -----------: |
+| Unsorted array or list      |         O(1) |     O(n) |         O(n) |
+| Sorted array or linked list |         O(n) |     O(1) |         O(1) |
+| **Binary min-heap**         | **O(log n)** | **O(1)** | **O(log n)** |
 
 The heap avoids paying the full sorting cost on every insertion or every removal.
 
@@ -118,7 +120,7 @@ Append the new value at `heap[++size]`. Then compare it with its parent and swap
 
 ![Insert 5 and bubble it upward.](./images/bubble-up.svg)
 
-<!-- Point out that this first frame deliberately violates min-heap order: 5 is beneath 9. We have preserved shape but not order. -->
+<!-- Point out that this first frame deliberately violates min-heap order: 5 is beneath 6. We have preserved shape but not order. -->
 
 ---
 
@@ -126,7 +128,7 @@ Append the new value at `heap[++size]`. Then compare it with its parent and swap
 
 Compare 5 with its parent 6. Since 5 is smaller, swap them.
 
-Compare 5 with its new parent 9. It still belongs above its parent.
+Compare 5 with its new parent 4. Since 4 is smaller, stop.
 
 Each swap moves the new item one level closer to the root. Stop at the root or when the parent is no larger.
 
@@ -181,13 +183,15 @@ For a min-heap, compare the current item with **both** children. Swap with the s
 
 ## Continue down until the local rule holds
 
-At the next level, compare 9 with children 6 and 3. Swap with 3.
+First, 10 swaps with 5, the smaller of 5 and 7.
 
-At the next position, continue only while at least one child is smaller than the current item.
+At the next level, compare 10 with its children 12 and 9. Swap with 9.
+
+Now 10 has no children, so stop. In general, continue only while at least one child is smaller than the current item.
 
 The figure highlights the moved item in gold. It follows one path from root to leaf.
 
-<!-- Correct the spoken prompt: read the actual children from the diagram and pause before the final state. The essential rule is to stop when no child is smaller or there is no child. -->
+<!-- Read the children from the diagram on the previous slide, and pause before the final state. The essential rule is to stop when no child is smaller or there is no child. -->
 
 ---
 
@@ -197,7 +201,7 @@ Every untouched subtree was already a heap. Bubble-down repairs exactly the path
 
 `extract_min()` returns the saved old root and costs **O(log n)**.
 
-<!-- The diagrams use 9 as the replacement. Have students verify every parent-child pair, not just the root. -->
+<!-- The diagram uses 10 as the replacement. Have students verify every parent-child pair, not just the root. -->
 
 ---
 
@@ -226,10 +230,10 @@ The supplied `heap.cpp` is explicitly an incomplete starter: its `BubbleDown` ne
 
 Suppose the array already contains unsorted values.
 
-| Strategy | Work |
-|---|---:|
-| Call `push` n times | O(n log n) |
-| **Floyd's bottom-up build-heap** | **O(n)** |
+| Strategy                         |       Work |
+| -------------------------------- | ---------: |
+| Call `push` n times              | O(n log n) |
+| **Floyd's bottom-up build-heap** |   **O(n)** |
 
 Floyd’s algorithm begins at the last parent, index `size / 2`, and bubbles each parent down while moving backward to the root.
 
@@ -241,21 +245,123 @@ Floyd’s algorithm begins at the last parent, index `size / 2`, and bubbles eac
 
 ## Floyd's algorithm repairs subtrees from the bottom up
 
-Start at the last parent. By the time a parent is visited, both of its child subtrees are already heaps.
+With 10 items, the last parent is at `10 / 2 = 5`. Indexes 6 to 10 are leaves, so each one is already a heap (blue). White nodes still need a check.
 
-![Floyd's algorithm visits parents from right to left, then repairs the root.](./images/floyd-build.svg)
+![The unsorted array 9, 12, 6, 5, 10, 8, 3, 14, 11, 4 drawn as a tree. Indexes 6 to 10 are leaves.](./images/floyd-build.svg)
 
-<!-- Use these as a prediction pause: which parent is processed next? Explain that each bubble-down assumes its child subtrees are already heaps. -->
+<!-- We will visit indexes 5, 4, 3, 2, 1. Ask why that order works: by the time a parent is visited, both of its child subtrees are already heaps. Ask students to find the parents that break the rule now: 9 (above 6), 12 (above 5 and 10), 6 (above 3), and 10 (above 4). Only 5 is fine. -->
 
 ---
 
-## The root is processed last
+<!-- _class: figure -->
 
-Continue toward the root; each repair may move a value several levels down.
+## i = 5: one child, one swap
 
-After bubbling down the root, the whole array satisfies heap order.
+Index 5 has only a left child, at index 10. Since 4 is smaller than 10, swap them.
 
-<!-- The first processed index is size/2, not size/2 - 1, because this deck uses one-based indexing. Translate carefully when reading zero-based textbook code. -->
+![Compare 10 with 4, and swap. The array becomes 9, 12, 6, 5, 4, 8, 3, 14, 11, 10.](./images/floyd-1.svg)
+
+<!-- Gold is the value being bubbled down, and pink marks its children. The thick line is the swap. Index 5 has no right child because 2 * 5 + 1 = 11 is past size. This is what the child + 1 <= size test in bubble_down is for. -->
+
+---
+
+<!-- _class: figure -->
+
+## i = 4: nothing to do
+
+5 is no larger than either child, so it stays. Checking still takes two comparisons.
+
+![Compare 5 with 14 and 11. No swap. The array stays 9, 12, 6, 5, 4, 8, 3, 14, 11, 10.](./images/floyd-2.svg)
+
+<!-- One comparison finds the smaller child, 11. The other compares it with 5. -->
+
+---
+
+<!-- _class: figure -->
+
+## i = 3: pick the smaller child
+
+Both 8 and 3 are children of 6. The smaller one is 3, so swap with 3.
+
+![Compare 6 with 8 and 3, and swap with 3. The array becomes 9, 12, 3, 5, 4, 8, 6, 14, 11, 10.](./images/floyd-3.svg)
+
+<!-- Now every subtree in the bottom two levels is a heap. Next we go up a level, so a value can fall two levels. -->
+
+---
+
+<!-- _class: figure -->
+
+## i = 2: the first swap
+
+4 is smaller than 5, so 12 swaps with 4. Now 12 has a new child, so we aren't done.
+
+![Compare 12 with 5 and 4, and swap with 4. The array becomes 9, 4, 3, 5, 12, 8, 6, 14, 11, 10.](./images/floyd-4.svg)
+
+<!-- Ask what would happen if we swapped with 5 instead: 5 would be above 4, which breaks the rule. -->
+
+---
+
+<!-- _class: figure -->
+
+## i = 2, again: keep bubbling down
+
+At index 5, 12 is still larger than its child 10. Swap again, and now 12 is a leaf.
+
+![Compare 12 with 10, and swap. The array becomes 9, 4, 3, 5, 10, 8, 6, 14, 11, 12.](./images/floyd-5.svg)
+
+<!-- This is still the same call, bubble_down(2). A common mistake is to stop after one swap. The subtree at 5 was a heap, then the 12 broke it, and bubble_down fixes it on the way down. -->
+
+---
+
+<!-- _class: figure -->
+
+## i = 1: the root is last
+
+Both subtrees are heaps, so only the root can be wrong. Swap 9 with 3, the smaller child.
+
+![Compare 9 with 4 and 3, and swap with 3. The array becomes 3, 4, 9, 5, 10, 8, 6, 14, 11, 12.](./images/floyd-6.svg)
+
+<!-- The minimum is now at the root. The left side is not touched from here on. -->
+
+---
+
+<!-- _class: figure -->
+
+## i = 1, again: finish the job
+
+9 is larger than both 8 and 6. Swap with 6. Now 9 is a leaf, so we stop.
+
+![Compare 9 with 8 and 6, and swap with 6. The array becomes 3, 4, 6, 5, 10, 8, 9, 14, 11, 12.](./images/floyd-7.svg)
+
+<!-- The loop ends here, because i = 0 is not a node. -->
+
+---
+
+<!-- _class: figure -->
+
+## The whole array is a min-heap
+
+Every parent is no larger than its children. The array still isn't sorted: 6 comes before 5.
+
+![The finished heap: 3, 4, 6, 5, 10, 8, 9, 14, 11, 12.](./images/floyd-done.svg)
+
+<!-- Have students check all nine parent-child edges: 3-4, 3-6, 4-5, 4-10, 6-8, 6-9, 5-14, 5-11, 10-12. -->
+
+---
+
+## Count the work
+
+| Index | Value | Levels it could fall | Swaps |
+| ----: | ----: | -------------------: | ----: |
+|     5 |    10 |                    1 |     1 |
+|     4 |     5 |                    1 |     0 |
+|     3 |     6 |                    1 |     1 |
+|     2 |    12 |                    2 |     2 |
+|     1 |     9 |                    3 |     2 |
+
+That's **6** swaps in all, out of at most 8. Pushing the same values one at a time takes **9**.
+
+<!-- Five of the ten nodes are leaves, and cost nothing. Only the root could fall three levels. Pushing one at a time gives a different heap, 3, 4, 5, 11, 6, 9, 8, 14, 12, 10, which is also valid. With only 10 values the difference is small. For 1,000,000 values in descending order, this same code makes 999,988 swaps with make_heap, and 17,951,445 with push. -->
 
 ---
 
@@ -281,15 +387,29 @@ The loop includes every parent and skips the leaves. It relies on the same `bubb
 Most nodes are near the leaves and can move only a short distance.
 
 | Distance a node can fall | Approximate number of nodes |
-|---:|---:|
-| 0 levels | n / 2 |
-| 1 level | n / 4 |
-| 2 levels | n / 8 |
-| k levels | at most n / 2^(k+1) |
+| -----------------------: | --------------------------: |
+|                 0 levels |                       n / 2 |
+|                  1 level |                       n / 4 |
+|                 2 levels |                       n / 8 |
+|                 k levels |         at most n / 2^(k+1) |
 
 The total is bounded by `n/4 + 2n/8 + 3n/16 + …`, which is less than **n**.
 
 <!-- This is the reason “each heapify can be O(log n)” does not imply the entire loop is O(n log n). The expensive calls are rare. -->
+
+---
+
+## Your turn: build a heap
+
+Use Floyd's algorithm on this array, with one-based indices:
+
+`[ _, 9, 4, 6, 12, 7, 10 ]`
+
+1. Which index do you start at?
+2. Which calls to `bubble_down` make no swaps?
+3. What does the final array look like?
+
+<!-- 1. Index 3, because 6 / 2 = 3. 2. i = 3 (6 is below 10) and i = 2 (4 is below 12 and 7). 3. At i = 1, 9 swaps with 4, and then with 7. The result is [_, 4, 7, 6, 12, 9, 10]. That is the heap used in "Trace it yourself" near the end, so students can check their answer there. -->
 
 ---
 
@@ -302,7 +422,7 @@ The total is bounded by `n/4 + 2n/8 + 3n/16 + …`, which is less than **n**.
 3. Shrink the active heap by one and bubble down the new root.
 4. Repeat until one item remains.
 
-![Heap sort keeps an active max-heap and a sorted suffix.](./images/heap-sort.svg)
+![h:256 Heap sort keeps an active max-heap and a sorted suffix.](./images/heap-sort.svg)
 
 Heap sort runs in **O(n log n)** time and uses **O(1)** auxiliary array space, but it is not stable.
 
@@ -312,13 +432,13 @@ Heap sort runs in **O(n log n)** time and uses **O(1)** auxiliary array space, b
 
 ## One class, one indexing convention, clear edge cases
 
-| Concern | A sound min-heap design |
-|---|---|
-| Empty heap | Reject `top` and `extract_min`, or return an optional value |
-| Capacity | Use `std::vector` or grow the backing array |
-| Indexing | Keep formulas consistently one-based or zero-based |
-| Equal priorities | Document whether ties have a required order |
-| Generic values | Store `(priority, value)` pairs or provide a comparator |
+| Concern          | A sound min-heap design                                     |
+| ---------------- | ----------------------------------------------------------- |
+| Empty heap       | Reject `top` and `extract_min`, or return an optional value |
+| Capacity         | Use `std::vector` or grow the backing array                 |
+| Indexing         | Keep formulas consistently one-based or zero-based          |
+| Equal priorities | Document whether ties have a required order                 |
+| Generic values   | Store `(priority, value)` pairs or provide a comparator     |
 
 The heap property is an invariant: every public operation must restore it before returning.
 

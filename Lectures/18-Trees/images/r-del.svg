@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Removing D</title><desc id="d">E would be alone in P2, so P2 is taken apart. E is inserted again, into P4.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<rect x="16" y="30" width="500" height="330" fill="#fff" stroke="#c4ced8" stroke-width="2"/>
+<rect x="33" y="47" width="136" height="136" fill="none" stroke="#79032b" stroke-width="2.5"/>
+<text x="175" y="65" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">P1</text>
+<rect x="313" y="57" width="176" height="86" fill="none" stroke="#79032b" stroke-width="2.5"/>
+<text x="495" y="75" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">P2</text>
+<rect x="163" y="207" width="116" height="126" fill="none" stroke="#79032b" stroke-width="2.5"/>
+<text x="285" y="225" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">P3</text>
+<rect x="323" y="197" width="146" height="146" fill="none" stroke="#79032b" stroke-width="2.5"/>
+<text x="475" y="215" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">P4</text>
+<rect x="36" y="60" width="60" height="50" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="66" y="92" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="116" y="50" width="50" height="80" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="141" y="97" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<rect x="56" y="140" width="70" height="40" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="91" y="167" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="316" y="60" width="70" height="40" fill="#ffc039" stroke="#182637" stroke-width="1.5"/>
+<text x="351" y="87" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="416" y="80" width="70" height="60" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="451" y="117" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<rect x="166" y="210" width="70" height="50" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="201" y="242" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<rect x="196" y="280" width="80" height="50" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="236" y="312" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">G</text>
+<rect x="326" y="200" width="40" height="60" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="346" y="237" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">H</text>
+<rect x="386" y="250" width="80" height="40" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="426" y="277" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">I</text>
+<rect x="346" y="300" width="60" height="40" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="376" y="327" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">J</text>
+<path d="M530 195H632" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="581" y="175" font-size="18" fill="#79032b" text-anchor="middle" font-weight="700">remove D</text>
+<rect x="652" y="30" width="500" height="330" fill="#fff" stroke="#c4ced8" stroke-width="2"/>
+<rect x="669" y="47" width="136" height="136" fill="none" stroke="#79032b" stroke-width="2.5"/>
+<text x="811" y="65" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">P1</text>
+<rect x="799" y="207" width="116" height="126" fill="none" stroke="#79032b" stroke-width="2.5"/>
+<text x="921" y="225" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">P3</text>
+<rect x="959" y="77" width="166" height="266" fill="none" stroke="#79032b" stroke-width="2.5"/>
+<text x="1131" y="95" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">P4</text>
+<rect x="672" y="60" width="60" height="50" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="702" y="92" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="752" y="50" width="50" height="80" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="777" y="97" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<rect x="692" y="140" width="70" height="40" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="727" y="167" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="802" y="210" width="70" height="50" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="837" y="242" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<rect x="832" y="280" width="80" height="50" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="872" y="312" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">G</text>
+<rect x="962" y="200" width="40" height="60" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="982" y="237" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">H</text>
+<rect x="1022" y="250" width="80" height="40" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="1062" y="277" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">I</text>
+<rect x="982" y="300" width="60" height="40" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="1012" y="327" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">J</text>
+<rect x="1052" y="80" width="70" height="60" fill="#ffc039" stroke="#182637" stroke-width="1.5"/>
+<text x="1087" y="117" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+</svg>

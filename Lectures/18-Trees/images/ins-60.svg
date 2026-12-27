@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 390" width="592" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Inserting 60</title><desc id="d">40 moved up next to 20.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="592" height="390" fill="#fff"/>
+<path d="M181 134L152 194" stroke="#455968" stroke-width="3"/>
+<rect x="130" y="194" width="44" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="152" y="223" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">10</text>
+<path d="M225 134L214 194" stroke="#455968" stroke-width="3"/>
+<rect x="192" y="194" width="44" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="214" y="223" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<path d="M269 134L298 194" stroke="#455968" stroke-width="3"/>
+<rect x="254" y="194" width="44" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="276" y="223" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<rect x="298" y="194" width="44" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="320" y="223" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<rect x="181" y="90" width="44" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="203" y="119" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<rect x="225" y="90" width="44" height="44" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="247" y="119" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+</svg>

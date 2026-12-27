@@ -18,6 +18,8 @@ date_due:
 
 </details>
 
+![CMPS 3013: linked lists](./images/cmps-3013-header-linked-list-dark.png)
+
 # Linked lists
 
 **CMPS 3013 · Advanced Structures and Algorithms · Midwestern State University**
@@ -26,15 +28,15 @@ You already know what a node is and how to insert one. This lesson turns that in
 
 ## The slides
 
-| Part | Topic | Slides | What moves |
-| :---: | --- | --- | --- |
-| 1 | [Singly linked lists](#1-singly-linked-lists) | [HTML](./decks/1-singly.html) · [PDF](./decks/1-singly.pdf) · [source](./decks/1-singly.md) | Removing a value, reversing a list |
-| 2 | [Doubly linked lists](#2-doubly-linked-lists) | [HTML](./decks/2-doubly.html) · [PDF](./decks/2-doubly.pdf) · [source](./decks/2-doubly.md) | Inserting, removing, a recently used list |
-| 3 | [Circular lists and sorting](#3-circular-lists-and-sorting) | [HTML](./decks/3-circular-sorting.html) · [PDF](./decks/3-circular-sorting.pdf) · [source](./decks/3-circular-sorting.md) | Taking turns, finding a circle, merging |
+| Part  | Topic                                                       | Slides                                                                                                                    | What moves                                |
+| :---: | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
+|   1   | [Singly linked lists](#1-singly-linked-lists)               | [HTML](./decks/1-singly.html) · [PDF](./decks/1-singly.pdf) · [source](./decks/1-singly.md)                               | Removing a value, reversing a list        |
+|   2   | [Doubly linked lists](#2-doubly-linked-lists)               | [HTML](./decks/2-doubly.html) · [PDF](./decks/2-doubly.pdf) · [source](./decks/2-doubly.md)                               | Inserting, removing, a recently used list |
+|   3   | [Circular lists and sorting](#3-circular-lists-and-sorting) | [HTML](./decks/3-circular-sorting.html) · [PDF](./decks/3-circular-sorting.pdf) · [source](./decks/3-circular-sorting.md) | Taking turns, finding a circle, merging   |
 
 Step through an animation with the arrow keys, forward or back. **Gold** is what's happening now. GitHub shows HTML files as code, so download those to run them, or use the PDFs.
 
-You should already know [arrays and linked lists](../03-ListVsArray/) and [stack and heap memory](../02-StackMem_Vs_HeapMem/). After this lesson you should be able to:
+You should already know [arrays and linked lists](../03-List_Vs_Array/) and [stack and heap memory](../02-StackMem_Vs_HeapMem/). After this lesson you should be able to:
 
 - search, remove from, and reverse a singly linked list
 - write a list class that can be copied and destroyed safely
@@ -141,13 +143,13 @@ If your class owns memory, write a **destructor**, a **copy constructor**, and a
 
 Each node has a `prev` pointer and a `next` pointer.
 
-| | Singly linked | Doubly linked |
-| --- | --- | --- |
-| Walk backward | No | **Yes** |
-| Remove a node you're holding | Find the one before: O(n) | **O(1)** |
-| Remove the last node | O(n), even with a tail | **O(1)** with a tail |
-| Pointers per node | **1** | 2 |
-| Links to change for an insert | **2** | 4 |
+|                               | Singly linked             | Doubly linked        |
+| ----------------------------- | ------------------------- | -------------------- |
+| Walk backward                 | No                        | **Yes**              |
+| Remove a node you're holding  | Find the one before: O(n) | **O(1)**             |
+| Remove the last node          | O(n), even with a tail    | **O(1)** with a tail |
+| Pointers per node             | **1**                     | 2                    |
+| Links to change for an insert | **2**                     | 4                    |
 
 ### Inserting after a node
 
@@ -257,11 +259,11 @@ When one list runs out, hook on the rest of the other with one link. To split a 
 
 Is it fast? These are rounded results from [sorting.cpp](./examples/sorting.cpp), on an Apple laptop. Yours will differ.
 
-| Sort 1,000,000 ints | Milliseconds |
-| --- | ---: |
-| Linked list, merge sort | about 110 |
-| Linked list, copied to an array, sorted, and copied back | 17 |
-| Array, `std::sort` | 14 |
+| Sort 1,000,000 ints                                      | Milliseconds |
+| -------------------------------------------------------- | -----------: |
+| Linked list, merge sort                                  |    about 110 |
+| Linked list, copied to an array, sorted, and copied back |           17 |
+| Array, `std::sort`                                       |           14 |
 
 All of these are O(n log n), but hopping from node to node is slow. Merging by relinking makes more sense when the items are too big to copy cheaply, or when other code holds pointers to the nodes.
 
@@ -271,15 +273,15 @@ All of these are O(n log n), but hopping from node to node is slow. Merging by r
 
 ## Which list should I use?
 
-| You need to... | Use |
-| --- | --- |
-| Add and remove at the front only | Singly linked |
-| Also add at the back | Singly linked, with a tail |
-| Remove from anywhere, holding the node | Doubly linked |
-| Work at both ends | Doubly linked |
-| Take turns | Circular |
-| Avoid special cases | Add a dummy node |
-| Find item i, or sort a lot | Probably an array |
+| You need to...                         | Use                        |
+| -------------------------------------- | -------------------------- |
+| Add and remove at the front only       | Singly linked              |
+| Also add at the back                   | Singly linked, with a tail |
+| Remove from anywhere, holding the node | Doubly linked              |
+| Work at both ends                      | Doubly linked              |
+| Take turns                             | Circular                   |
+| Avoid special cases                    | Add a dummy node           |
+| Find item i, or sort a lot             | Probably an array          |
 
 ---
 
@@ -341,15 +343,15 @@ make sorting     # merge sort on a list, and some timings
 
 ## What's in this folder
 
-| Item | What it is |
-| --- | --- |
-| [decks/](./decks/) | The three slide decks, with speaker notes |
-| [examples/singly.cpp](./examples/singly.cpp) | A singly linked list class |
-| [examples/doubly.cpp](./examples/doubly.cpp) | A doubly linked list with a dummy node |
-| [examples/circular.cpp](./examples/circular.cpp) | Round robin, and Floyd's algorithm |
-| [examples/sorting.cpp](./examples/sorting.cpp) | Merge sort on a list, with timings |
-| [images/](./images/) | Figures, generated by [tools/figures.mjs](./tools/figures.mjs) |
-| [original.md](./original.md) | The earlier version of these notes |
+| Item                                             | What it is                                                     |
+| ------------------------------------------------ | -------------------------------------------------------------- |
+| [decks/](./decks/)                               | The three slide decks, with speaker notes                      |
+| [examples/singly.cpp](./examples/singly.cpp)     | A singly linked list class                                     |
+| [examples/doubly.cpp](./examples/doubly.cpp)     | A doubly linked list with a dummy node                         |
+| [examples/circular.cpp](./examples/circular.cpp) | Round robin, and Floyd's algorithm                             |
+| [examples/sorting.cpp](./examples/sorting.cpp)   | Merge sort on a list, with timings                             |
+| [images/](./images/)                             | Figures, generated by [tools/figures.mjs](./tools/figures.mjs) |
+| [original.md](./original.md)                     | The earlier version of these notes                             |
 
 ### Rebuilding the slides
 

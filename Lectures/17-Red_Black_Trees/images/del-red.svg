@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 272" width="1168" height="272" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Remove a red leaf</title><desc id="d">20 black (10 black (5 red, empty), 30 black). remove 5. Then: 20 black (10 black, 30 black). nothing to fix.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="272" fill="#fff"/>
+<path d="M323 34L261 110" stroke="#455968" stroke-width="3"/>
+<path d="M261 110L199 186" stroke="#455968" stroke-width="3"/>
+<path d="M323 34L385 110" stroke="#455968" stroke-width="3"/>
+<circle cx="199" cy="186" r="25" fill="#c62828" stroke="#ffc039" stroke-width="6"/>
+<text x="199" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<text x="199" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<circle cx="261" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="261" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">10</text>
+<text x="261" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="385" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="385" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">30</text>
+<text x="385" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="323" cy="34" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="323" y="37" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">20</text>
+<text x="323" y="52" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="292" y="264" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">remove 5</text>
+<path d="M876 34L814 110" stroke="#455968" stroke-width="3"/>
+<path d="M876 34L938 110" stroke="#455968" stroke-width="3"/>
+<circle cx="814" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="814" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">10</text>
+<text x="814" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="938" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="938" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">30</text>
+<text x="938" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="876" cy="34" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="876" y="37" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">20</text>
+<text x="876" y="52" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="876" y="264" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">nothing to fix</text>
+<path d="M556 34H612" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

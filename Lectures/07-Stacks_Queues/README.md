@@ -34,7 +34,7 @@ Stacks and queues can do less than an array or a list, and that's what makes the
 
 Step through an animation with the arrow keys, forward or back. **Gold** is what's happening now. GitHub shows HTML files as code, so download those to run them, or use the PDFs.
 
-You should already know [arrays](../03-ListVsArray/) and [linked lists](../05-Linked_List/). After this lesson you should be able to:
+You should already know [arrays](../03-List_Vs_Array/) and [linked lists](../05-Linked_List/). After this lesson you should be able to:
 
 - choose which end of an array or a list to use for a stack or a queue
 - use a stack to match brackets, undo changes, and evaluate an expression

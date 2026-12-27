@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 218" width="1168" height="218" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Three disks on peg A</title><desc id="d">Peg A: 3 2 1. Peg B: empty. Peg C: empty.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="218" fill="#fff"/>
+<path d="M60 178H1108" stroke="#182637" stroke-width="5"/>
+<path d="M234 178V44" stroke="#455968" stroke-width="8"/>
+<text x="234" y="208" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">A</text>
+<rect x="109" y="138" width="250" height="36" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="234" y="163" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="139" y="100" width="190" height="36" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="234" y="125" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="169" y="62" width="130" height="36" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="234" y="87" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<path d="M584 178V44" stroke="#455968" stroke-width="8"/>
+<text x="584" y="208" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">B</text>
+<path d="M934 178V44" stroke="#455968" stroke-width="8"/>
+<text x="934" y="208" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">C</text>
+</svg>

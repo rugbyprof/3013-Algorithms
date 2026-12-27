@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 348" width="1168" height="348" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The sibling is red</title><desc id="d">20 black (empty, 40 red (30 black, 50 black)). the sibling, 40, is red. Then: 40 black (20 red (empty, 30 black), 50 black). now the sibling is black. Then: 40 black (20 black (empty, 30 red), 50 black). paint 30 red and 20 black.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="348" fill="#fff"/>
+<path d="M123.66666666666666 34L65.66666666666666 110" stroke="#455968" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M123.66666666666666 34L247.66666666666666 110" stroke="#455968" stroke-width="3"/>
+<path d="M247.66666666666666 110L185.66666666666666 186" stroke="#455968" stroke-width="3"/>
+<path d="M247.66666666666666 110L309.66666666666663 186" stroke="#455968" stroke-width="3"/>
+<circle cx="65.66666666666666" cy="110" r="25" fill="#fff" stroke="#79032b" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="65.66666666666666" y="116" font-size="15" fill="#79032b" text-anchor="middle" font-weight="700">short</text>
+<circle cx="185.66666666666666" cy="186" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="185.66666666666666" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">30</text>
+<text x="185.66666666666666" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="309.66666666666663" cy="186" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="309.66666666666663" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">50</text>
+<text x="309.66666666666663" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="247.66666666666666" cy="110" r="25" fill="#c62828" stroke="#ffc039" stroke-width="6"/>
+<text x="247.66666666666666" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">40</text>
+<text x="247.66666666666666" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<text x="289.66666666666663" y="98" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">S</text>
+<circle cx="123.66666666666666" cy="34" r="25" fill="#182637" stroke="#ffc039" stroke-width="6"/>
+<text x="123.66666666666666" y="37" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">20</text>
+<text x="123.66666666666666" y="52" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="81.66666666666666" y="22" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">P</text>
+<text x="194.66666666666666" y="340" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">the sibling, 40, is red</text>
+<path d="M637 34L513 110" stroke="#455968" stroke-width="3"/>
+<path d="M513 110L455 186" stroke="#455968" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M513 110L575 186" stroke="#455968" stroke-width="3"/>
+<path d="M637 34L699 110" stroke="#455968" stroke-width="3"/>
+<circle cx="455" cy="186" r="25" fill="#fff" stroke="#79032b" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="455" y="192" font-size="15" fill="#79032b" text-anchor="middle" font-weight="700">short</text>
+<circle cx="575" cy="186" r="25" fill="#182637" stroke="#ffc039" stroke-width="6"/>
+<text x="575" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">30</text>
+<text x="575" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="617" y="174" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">S</text>
+<circle cx="513" cy="110" r="25" fill="#c62828" stroke="#ffc039" stroke-width="6"/>
+<text x="513" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">20</text>
+<text x="513" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<text x="471" y="98" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">P</text>
+<circle cx="699" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="699" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">50</text>
+<text x="699" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="637" cy="34" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="637" y="37" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">40</text>
+<text x="637" y="52" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="584" y="340" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">now the sibling is black</text>
+<path d="M361.3333333333333 34H417.3333333333333" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M1004.3333333333333 34L880.3333333333333 110" stroke="#455968" stroke-width="3"/>
+<path d="M880.3333333333333 110L942.3333333333333 186" stroke="#455968" stroke-width="3"/>
+<path d="M1004.3333333333333 34L1066.3333333333333 110" stroke="#455968" stroke-width="3"/>
+<circle cx="942.3333333333333" cy="186" r="25" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="942.3333333333333" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">30</text>
+<text x="942.3333333333333" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<circle cx="880.3333333333333" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="880.3333333333333" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">20</text>
+<text x="880.3333333333333" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="1066.3333333333333" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="1066.3333333333333" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">50</text>
+<text x="1066.3333333333333" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="1004.3333333333333" cy="34" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="1004.3333333333333" y="37" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">40</text>
+<text x="1004.3333333333333" y="52" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="973.3333333333333" y="340" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">paint 30 red and 20 black</text>
+<path d="M750.6666666666666 34H806.6666666666666" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

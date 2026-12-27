@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 348" width="1168" height="348" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Case 4: a bend</title><desc id="d">40 black (20 black (10 red (empty, 15 red), empty), 60 black). x is on the inside. Then: 40 black (20 black (15 red (10 red, empty), empty), 60 black). now a straight line: case 5.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="348" fill="#fff"/>
+<path d="M354 34L292 110" stroke="#455968" stroke-width="3"/>
+<path d="M292 110L168 186" stroke="#455968" stroke-width="3"/>
+<path d="M168 186L230 262" stroke="#455968" stroke-width="3"/>
+<path d="M354 34L416 110" stroke="#455968" stroke-width="3"/>
+<circle cx="230" cy="262" r="25" fill="#c62828" stroke="#ffc039" stroke-width="6"/>
+<text x="230" y="265" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">15</text>
+<text x="230" y="280" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<text x="272" y="250" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">x</text>
+<circle cx="168" cy="186" r="25" fill="#c62828" stroke="#ffc039" stroke-width="6"/>
+<text x="168" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">10</text>
+<text x="168" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<text x="126" y="174" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">P</text>
+<circle cx="292" cy="110" r="25" fill="#182637" stroke="#ffc039" stroke-width="6"/>
+<text x="292" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">20</text>
+<text x="292" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="250" y="98" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">G</text>
+<circle cx="416" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="416" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">60</text>
+<text x="416" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="354" cy="34" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="354" y="37" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">40</text>
+<text x="354" y="52" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="292" y="340" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">x is on the inside</text>
+<path d="M938 34L876 110" stroke="#455968" stroke-width="3"/>
+<path d="M876 110L814 186" stroke="#455968" stroke-width="3"/>
+<path d="M814 186L752 262" stroke="#455968" stroke-width="3"/>
+<path d="M938 34L1000 110" stroke="#455968" stroke-width="3"/>
+<circle cx="752" cy="262" r="25" fill="#c62828" stroke="#ffc039" stroke-width="6"/>
+<text x="752" y="265" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">10</text>
+<text x="752" y="280" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<text x="710" y="250" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">x</text>
+<circle cx="814" cy="186" r="25" fill="#c62828" stroke="#ffc039" stroke-width="6"/>
+<text x="814" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">15</text>
+<text x="814" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<text x="772" y="174" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">P</text>
+<circle cx="876" cy="110" r="25" fill="#182637" stroke="#ffc039" stroke-width="6"/>
+<text x="876" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">20</text>
+<text x="876" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="834" y="98" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">G</text>
+<circle cx="1000" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="1000" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">60</text>
+<text x="1000" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="938" cy="34" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="938" y="37" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">40</text>
+<text x="938" y="52" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="876" y="340" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">now a straight line: case 5</text>
+<path d="M556 34H612" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

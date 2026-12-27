@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 390" width="592" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">One way across</title><desc id="d">From S, one path goes right, down, right, down to E.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="592" height="390" fill="#fff"/>
+<rect x="122" y="21" width="116" height="116" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="180" y="89" font-size="30" fill="#182637" text-anchor="middle" font-weight="700">S</text>
+<rect x="238" y="21" width="116" height="116" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="296" y="89" font-size="30" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<rect x="354" y="21" width="116" height="116" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="412" y="89" font-size="30" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<rect x="122" y="137" width="116" height="116" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="180" y="205" font-size="30" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<rect x="238" y="137" width="116" height="116" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="296" y="205" font-size="30" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<rect x="354" y="137" width="116" height="116" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="412" y="205" font-size="30" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<rect x="122" y="253" width="116" height="116" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="180" y="321" font-size="30" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<rect x="238" y="253" width="116" height="116" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="296" y="321" font-size="30" fill="#182637" text-anchor="middle" font-weight="700"></text>
+<rect x="354" y="253" width="116" height="116" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="412" y="321" font-size="30" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<path d="M202 79H296V195H412V287" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

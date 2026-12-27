@@ -8,13 +8,17 @@ description: The same search with a queue and a stack, and a trick with a deque.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-stacks-queues-dark.png)
+
+<!-- _class: title -->
+
 ### CMPS 3013 / STACKS AND QUEUES 3 OF 3
 
-# Choosing one
+## Choosing one
 
 The container decides who goes next, and that changes the answer.
 
@@ -132,10 +136,10 @@ while (!todo.empty()) {
 }
 ```
 
-| | Search | Path it finds |
-| --- | --- | --- |
+|       | Search        | Path it finds    |
+| ----- | ------------- | ---------------- |
 | Queue | Breadth-first | The **shortest** |
-| Stack | Depth-first | Just a path |
+| Stack | Depth-first   | Just a path      |
 
 <!-- In maze.cpp it's one template that runs with both. Marking squares as seen is what keeps it from walking in circles forever. We'll do both again on graphs in unit 3. -->
 
@@ -243,9 +247,9 @@ for (int i = 0; i < n; i++) {
 Each item goes in **once** and comes out **at most once**. With a million items:
 
 | Window | Look at them all | Deque |
-| ---: | ---: | ---: |
-| 10 | 3 ms | 9 ms |
-| 1,000 | 246 ms | 9 ms |
+| -----: | ---------------: | ----: |
+|     10 |             3 ms |  9 ms |
+|  1,000 |           246 ms |  9 ms |
 
 <!-- Count the total work, not the worst single step. That's the same argument as for the growing array. For a window of 10, the simple way is faster, because the compiler can do several comparisons at once. From make window; yours will differ. -->
 
@@ -257,11 +261,11 @@ Each item goes in **once** and comes out **at most once**. With a million items:
 
 A **priority queue** takes out the most important item, however long it has been there.
 
-| Take out | Use |
-| --- | --- |
-| The newest | Stack |
-| The oldest | Queue |
-| Either end | Deque |
+| Take out           | Use            |
+| ------------------ | -------------- |
+| The newest         | Stack          |
+| The oldest         | Queue          |
+| Either end         | Deque          |
 | The most important | Priority queue |
 
 You could keep a sorted list, or an unsorted one and search it. **Which operation do you want to be slow?**

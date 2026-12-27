@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 370" width="1168" height="370" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">EF, weight 8</title><desc id="d">Both ends are in the same group already, so skip it.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="370" fill="#fff"/>
+<path d="M87.84615268179937 67.0688260334948L222.15384731820063 52.9311739665052" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M73.2747950449805 94.65319079782091L116.7252049550195 175.3468092021791" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M277.8610413258797 52.78610413258797L422.1389586741203 67.21389586741203" stroke="#455968" stroke-width="3" stroke-dasharray="4 8" fill="none"/>
+<path d="M232.50853866847612 71.86432666440484L147.49146133152388 178.13567333559516" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M267.2990034540933 72.01691348702784L342.7009965459067 167.98308651297216" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M433.2 92.4L376.8 167.6" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M157.97357243394168 198.7837577202634L332.0264275660583 191.2162422797366" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M148.92028959848568 220.64031592562077L221.07971040151432 299.35968407437923" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M341.0081571234742 210.57449644956966L258.9918428765258 299.42550355043034" stroke="#455968" stroke-width="3" stroke-dasharray="4 8" fill="none"/>
+<path d="M378.60218748723776 210.92746092314246L461.39781251276224 304.07253907685754" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M267.9939255883871 320.5832067830914L452.0060744116129 324.4167932169086" stroke="#455968" stroke-width="3" fill="none"/>
+<rect x="142" y="46" width="26" height="28" rx="6" fill="#fff"/>
+<text x="155" y="67" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">7</text>
+<rect x="82" y="121" width="26" height="28" rx="6" fill="#fff"/>
+<text x="95" y="142" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">5</text>
+<rect x="337" y="46" width="26" height="28" rx="6" fill="#fff"/>
+<text x="350" y="67" font-size="21" fill="#9aa8b5" text-anchor="middle" font-weight="700">8</text>
+<rect x="177" y="111" width="26" height="28" rx="6" fill="#fff"/>
+<text x="190" y="132" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<rect x="292" y="106" width="26" height="28" rx="6" fill="#fff"/>
+<text x="305" y="127" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">7</text>
+<rect x="392" y="116" width="26" height="28" rx="6" fill="#fff"/>
+<text x="405" y="137" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">5</text>
+<rect x="225" y="181" width="40" height="28" rx="6" fill="#fff"/>
+<text x="245" y="202" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">15</text>
+<rect x="172" y="246" width="26" height="28" rx="6" fill="#fff"/>
+<text x="185" y="267" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">6</text>
+<rect x="287" y="241" width="26" height="28" rx="6" fill="#fff"/>
+<text x="300" y="262" font-size="21" fill="#9aa8b5" text-anchor="middle" font-weight="700">8</text>
+<rect x="407" y="243.5" width="26" height="28" rx="6" fill="#fff"/>
+<text x="420" y="264.5" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">9</text>
+<rect x="340" y="308.5" width="40" height="28" rx="6" fill="#fff"/>
+<text x="360" y="329.5" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">11</text>
+<circle cx="60" cy="70" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="60" y="78" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="250" cy="50" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="250" y="58" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="450" cy="70" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="450" y="78" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="130" cy="200" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="130" y="208" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<circle cx="360" cy="190" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="360" y="198" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<circle cx="240" cy="320" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="240" y="328" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<circle cx="480" cy="325" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="480" y="333" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">G</text>
+<text x="600" y="44" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Edges, from lightest to heaviest</text>
+<rect x="600" y="60" width="90" height="48" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<text x="645" y="92" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">AD 5</text>
+<rect x="694" y="60" width="90" height="48" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<text x="739" y="92" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">CE 5</text>
+<rect x="788" y="60" width="90" height="48" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<text x="833" y="92" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">DF 6</text>
+<rect x="882" y="60" width="90" height="48" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<text x="927" y="92" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">AB 7</text>
+<rect x="976" y="60" width="90" height="48" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<text x="1021" y="92" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">BE 7</text>
+<rect x="1070" y="60" width="90" height="48" rx="4" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="1115" y="92" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">BC 8</text>
+<rect x="600" y="120" width="90" height="48" rx="4" fill="#ffc039" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="645" y="152" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">EF 8</text>
+<rect x="694" y="120" width="90" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="739" y="152" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">BD 9</text>
+<rect x="788" y="120" width="90" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="833" y="152" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">EG 9</text>
+<rect x="882" y="120" width="90" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="927" y="152" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">FG 11</text>
+<rect x="976" y="120" width="90" height="48" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1021" y="152" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">DE 15</text>
+<text x="600" y="220" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Groups</text>
+<text x="600" y="252" font-size="24" fill="#182637" text-anchor="start" font-weight="700">ABCDEF, G</text>
+<text x="600" y="320" font-size="22" fill="#79032b" text-anchor="start" font-weight="700">Total so far: 30</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 190" width="1168" height="190" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Cut the exponent in half</title><desc id="d">2 to the 10 asks for 2 to the 5, then 2, then 1, then 0.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="190" fill="#fff"/>
+<rect x="16" y="44" width="200" height="88" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="116" y="78" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">2^10</text>
+<text x="116" y="112" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">half × half</text>
+<rect x="250" y="44" width="200" height="88" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="350" y="78" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">2^5</text>
+<text x="350" y="112" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">half × half × 2</text>
+<path d="M216 72H247" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<rect x="484" y="44" width="200" height="88" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="78" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">2^2</text>
+<text x="584" y="112" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">half × half</text>
+<path d="M450 72H481" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<rect x="718" y="44" width="200" height="88" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="818" y="78" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">2^1</text>
+<text x="818" y="112" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">half × half × 2</text>
+<path d="M684 72H715" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<rect x="952" y="44" width="200" height="88" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="1052" y="78" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">2^0</text>
+<text x="1052" y="112" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">base case</text>
+<path d="M918 72H949" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

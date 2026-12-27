@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 394" width="1168" height="394" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">red uncle</title><desc id="d">7 black (3 black, 18 red (10 black (8 red, 11 red (empty, 15 red)), 22 black (empty, 26 red))).</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="394" fill="#fff"/>
+<path d="M308 34L216 110" stroke="#455968" stroke-width="3"/>
+<path d="M308 34L768 110" stroke="#455968" stroke-width="3"/>
+<path d="M768 110L492 186" stroke="#455968" stroke-width="3"/>
+<path d="M492 186L400 262" stroke="#455968" stroke-width="3"/>
+<path d="M492 186L584 262" stroke="#455968" stroke-width="3"/>
+<path d="M584 262L676 338" stroke="#455968" stroke-width="3"/>
+<path d="M768 110L860 186" stroke="#455968" stroke-width="3"/>
+<path d="M860 186L952 262" stroke="#455968" stroke-width="3"/>
+<circle cx="216" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="216" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="216" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="400" cy="262" r="25" fill="#c62828" stroke="#ffc039" stroke-width="6"/>
+<text x="400" y="265" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">8</text>
+<text x="400" y="280" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<text x="358" y="250" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">U</text>
+<circle cx="676" cy="338" r="25" fill="#c62828" stroke="#ffc039" stroke-width="6"/>
+<text x="676" y="341" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">15</text>
+<text x="676" y="356" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<text x="718" y="326" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">x</text>
+<circle cx="584" cy="262" r="25" fill="#c62828" stroke="#ffc039" stroke-width="6"/>
+<text x="584" y="265" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">11</text>
+<text x="584" y="280" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<text x="626" y="250" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">P</text>
+<circle cx="492" cy="186" r="25" fill="#182637" stroke="#ffc039" stroke-width="6"/>
+<text x="492" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">10</text>
+<text x="492" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="450" y="174" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">G</text>
+<circle cx="952" cy="262" r="25" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="952" y="265" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">26</text>
+<text x="952" y="280" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<circle cx="860" cy="186" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="860" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">22</text>
+<text x="860" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="768" cy="110" r="25" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="768" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">18</text>
+<text x="768" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<circle cx="308" cy="34" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="308" y="37" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">7</text>
+<text x="308" y="52" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+</svg>

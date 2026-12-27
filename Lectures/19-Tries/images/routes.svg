@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A routing table as a trie</title><desc id="d">Routes 0, 011, 01101, and 10. The address 01100110 walks 0, 1, 1, 0, 0 and passes routes 0 and 011.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<path d="M225 30L110 98" stroke="#79032b" stroke-width="5"/>
+<path d="M225 30L340 98" stroke="#455968" stroke-width="3"/>
+<path d="M110 98L110 166" stroke="#79032b" stroke-width="5"/>
+<path d="M110 166L110 234" stroke="#79032b" stroke-width="5"/>
+<path d="M110 234L110 302" stroke="#79032b" stroke-width="5"/>
+<path d="M110 302L110 370" stroke="#455968" stroke-width="3"/>
+<path d="M340 98L340 166" stroke="#455968" stroke-width="3"/>
+<rect x="203" y="8" width="44" height="44" rx="22" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="225" y="36" font-size="16" fill="#455968" text-anchor="middle" font-weight="700">root</text>
+<rect x="83" y="71" width="54" height="54" rx="27" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="88" y="76" width="44" height="44" rx="22" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="110" y="106" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">0</text>
+<text x="146" y="105" font-size="19" fill="#79032b" text-anchor="start" font-weight="700">port 1</text>
+<rect x="88" y="144" width="44" height="44" rx="22" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="110" y="174" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="83" y="207" width="54" height="54" rx="27" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="88" y="212" width="44" height="44" rx="22" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="110" y="242" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<text x="146" y="241" font-size="19" fill="#79032b" text-anchor="start" font-weight="700">port 2</text>
+<rect x="88" y="280" width="44" height="44" rx="22" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="110" y="310" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">0</text>
+<rect x="83" y="343" width="54" height="54" rx="27" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="88" y="348" width="44" height="44" rx="22" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="110" y="378" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<text x="146" y="377" font-size="19" fill="#79032b" text-anchor="start" font-weight="700">port 3</text>
+<rect x="318" y="76" width="44" height="44" rx="22" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="340" y="106" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="313" y="139" width="54" height="54" rx="27" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="318" y="144" width="44" height="44" rx="22" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="340" y="174" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">0</text>
+<text x="376" y="173" font-size="19" fill="#79032b" text-anchor="start" font-weight="700">port 4</text>
+<text x="590" y="60" font-size="23" fill="#182637" text-anchor="start" font-weight="700">Routes: 0, 011, 01101, 10</text>
+<text x="590" y="130" font-size="23" fill="#182637" text-anchor="start" font-weight="700">Address: 0110 0110</text>
+<text x="590" y="190" font-size="21" fill="#182637" text-anchor="start" font-weight="700">Passed 0: port 1</text>
+<text x="590" y="232" font-size="21" fill="#182637" text-anchor="start" font-weight="700">Passed 011: port 2</text>
+<text x="590" y="274" font-size="21" fill="#182637" text-anchor="start" font-weight="700">At 0110, the next bit is 0. No link.</text>
+<text x="590" y="336" font-size="23" fill="#79032b" text-anchor="start" font-weight="700">Longest match: 011, so port 2</text>
+</svg>

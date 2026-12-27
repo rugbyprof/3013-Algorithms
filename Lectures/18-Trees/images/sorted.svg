@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 390" width="1168" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Sorting by x alone</title><desc id="d">The search window is small, but the strip with the same x values runs from the top of the map to the bottom.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="390" fill="#fff"/>
+<rect x="16" y="16" width="530" height="349.8" fill="#fff" stroke="#c4ced8" stroke-width="2"/>
+<rect x="259.79999999999995" y="228" width="95.39999999999999" height="42.4" fill="#ffc039" fill-opacity=".45" stroke="#182637" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="37.2" y="47.8" width="63.599999999999994" height="53" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="69" y="81.3" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="122" y="37.2" width="53" height="84.8" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="148.5" y="86.6" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<rect x="58.4" y="132.6" width="74.2" height="42.4" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="95.5" y="160.79999999999998" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="334" y="47.8" width="74.2" height="42.4" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="371.09999999999997" y="76" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="440" y="69" width="74.2" height="63.599999999999994" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="477.09999999999997" y="107.8" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<rect x="175" y="206.79999999999998" width="74.2" height="53" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="212.1" y="240.29999999999998" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<rect x="206.79999999999998" y="281" width="84.8" height="53" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="249.2" y="314.5" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">G</text>
+<rect x="344.59999999999997" y="196.2" width="42.4" height="63.599999999999994" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="365.8" y="235" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">H</text>
+<rect x="408.2" y="249.2" width="84.8" height="42.4" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="450.59999999999997" y="277.4" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">I</text>
+<rect x="365.8" y="302.2" width="63.599999999999994" height="42.4" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="397.59999999999997" y="330.4" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">J</text>
+<rect x="259.79999999999995" y="16" width="95.39999999999999" height="349.8" fill="#79032b" fill-opacity=".10" stroke="#79032b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="610" y="120" font-size="22" fill="#182637" text-anchor="start" font-weight="700">The question: what touches the gold window?</text>
+<text x="610" y="185" font-size="22" fill="#79032b" text-anchor="start" font-weight="700">Right x: D, G, H</text>
+<text x="610" y="230" font-size="22" fill="#79032b" text-anchor="start" font-weight="700">Right y: F, H, I</text>
+<text x="610" y="275" font-size="22" fill="#79032b" text-anchor="start" font-weight="700">Right both: H</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 330" width="1168" height="330" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">One node with three keys and four children</title><desc id="d">The root holds 40, 70, and 80. Its children hold the keys below 40, from 40 to 70, from 70 to 80, and above 80.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="330" fill="#fff"/>
+<path d="M489.5 104L277 190" stroke="#455968" stroke-width="3"/>
+<rect x="190" y="190" width="58" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="219" y="224" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="248" y="190" width="58" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="277" y="224" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="306" y="190" width="58" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="335" y="224" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<path d="M547.5 104L525 190" stroke="#455968" stroke-width="3"/>
+<rect x="438" y="190" width="58" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="467" y="224" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<rect x="496" y="190" width="58" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="525" y="224" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">65</text>
+<rect x="554" y="190" width="58" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="583" y="224" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">68</text>
+<path d="M605.5 104L715 190" stroke="#455968" stroke-width="3"/>
+<rect x="686" y="190" width="58" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="715" y="224" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">78</text>
+<path d="M663.5 104L876 190" stroke="#455968" stroke-width="3"/>
+<rect x="818" y="190" width="58" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="847" y="224" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">82</text>
+<rect x="876" y="190" width="58" height="54" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="905" y="224" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">90</text>
+<rect x="489.5" y="50" width="58" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="518.5" y="84" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+<rect x="547.5" y="50" width="58" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="576.5" y="84" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<rect x="605.5" y="50" width="58" height="54" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="634.5" y="84" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<text x="277" y="290" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">less than 40</text>
+<text x="525" y="290" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">40 to 70</text>
+<text x="715" y="290" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">70 to 80</text>
+<text x="876" y="290" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">more than 80</text>
+</svg>

@@ -8,11 +8,18 @@ description: Taking turns on a circle, finding a circle that should not be there
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
+<!-- _class: cover -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+![CMPS 3013 linked lists](../images/cmps-3013-header-linked-list-dark.png)
+
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / LINKED LISTS 3 OF 3
+### LINKED LISTS 3 OF 3
 
 # Circular lists and sorting
 
@@ -60,10 +67,10 @@ Why `do ... while`, and not just `while (p != start)`?
 Three jobs share one processor. Each gets a short turn, and then the next one goes. That's **round-robin** scheduling.
 
 | Job | Turns it needs |
-| --- | ---: |
-| A | 3 |
-| B | 1 |
-| C | 2 |
+| --- | -------------: |
+| A   |              3 |
+| B   |              1 |
+| C   |              2 |
 
 In what order do they run? When does each one finish?
 
@@ -356,11 +363,11 @@ To split the list, use **slow and fast**. When `fast` reaches the end, `slow` is
 
 ## Is it fast?
 
-| Sort 1,000,000 ints | Milliseconds |
-| --- | ---: |
-| Linked list, merge sort | about 110 |
-| Linked list, copied to an array, sorted, copied back | **17** |
-| Array, `std::sort` | **14** |
+| Sort 1,000,000 ints                                  | Milliseconds |
+| ---------------------------------------------------- | -----------: |
+| Linked list, merge sort                              |    about 110 |
+| Linked list, copied to an array, sorted, copied back |       **17** |
+| Array, `std::sort`                                   |       **14** |
 
 All of these are O(n log n).
 
@@ -374,15 +381,15 @@ Merge sort suits a list, but it still has to **hop from node to node**. Copying 
 
 ## Which list should I use?
 
-| You need to... | Use |
-| --- | --- |
-| Add and remove at the front only | Singly linked |
-| Also add at the back | Singly linked, with a tail |
-| Remove from anywhere, holding the node | Doubly linked |
-| Work at both ends | Doubly linked |
-| Take turns | Circular |
-| Avoid special cases | Add a dummy node |
-| Find item i, or sort a lot | Probably an array |
+| You need to...                         | Use                        |
+| -------------------------------------- | -------------------------- |
+| Add and remove at the front only       | Singly linked              |
+| Also add at the back                   | Singly linked, with a tail |
+| Remove from anywhere, holding the node | Doubly linked              |
+| Work at both ends                      | Doubly linked              |
+| Take turns                             | Circular                   |
+| Avoid special cases                    | Add a dummy node           |
+| Find item i, or sort a lot             | Probably an array          |
 
 <!-- Remind them of the race results from the arrays and lists lecture: a vector is the right first choice most of the time. These lists matter because trees, graphs, and hash tables are all built from linked nodes. -->
 

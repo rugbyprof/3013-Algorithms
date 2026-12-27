@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 306" width="1168" height="306" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Every call for paths(2,2)</title><desc id="d">paths(2,2) calls paths(1,2) and paths(2,1). Each of those calls paths(1,1).</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="306" fill="#fff"/>
+<path d="M584 48L294 82" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<path d="M294 130L149 164" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="91" y="168" width="116" height="44" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="149" y="197" font-size="18" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<path d="M294 130L439 164" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<path d="M439 212L366.5 246" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="308.5" y="250" width="116" height="44" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="366.5" y="279" font-size="18" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<path d="M439 212L511.5 246" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="453.5" y="250" width="116" height="44" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="511.5" y="279" font-size="18" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="381" y="168" width="116" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="439" y="197" font-size="18" fill="#182637" text-anchor="middle" font-weight="700">paths(1,1)</text>
+<rect x="236" y="86" width="116" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="294" y="115" font-size="18" fill="#182637" text-anchor="middle" font-weight="700">paths(1,2)</text>
+<path d="M584 48L874 82" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<path d="M874 130L729 164" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<path d="M729 212L656.5 246" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="598.5" y="250" width="116" height="44" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="656.5" y="279" font-size="18" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<path d="M729 212L801.5 246" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="743.5" y="250" width="116" height="44" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="801.5" y="279" font-size="18" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="671" y="168" width="116" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="729" y="197" font-size="18" fill="#182637" text-anchor="middle" font-weight="700">paths(1,1)</text>
+<path d="M874 130L1019 164" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="961" y="168" width="116" height="44" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="1019" y="197" font-size="18" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="816" y="86" width="116" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="874" y="115" font-size="18" fill="#182637" text-anchor="middle" font-weight="700">paths(2,1)</text>
+<rect x="526" y="4" width="116" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="33" font-size="18" fill="#182637" text-anchor="middle" font-weight="700">paths(2,2)</text>
+</svg>

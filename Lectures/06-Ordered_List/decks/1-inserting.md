@@ -8,13 +8,17 @@ description: Finding the right spot, handling the ends, and what it costs.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / ORDERED LISTS 1 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-ordered-list-dark.png)
 
-# Keeping a list in order
+<!-- _class: title -->
+
+### ORDERED LISTS 1 OF 3
+
+## Keeping a list in order
 
 What if every item went straight to where it belongs?
 
@@ -122,12 +126,12 @@ Finding the spot was O(n). Linking the node in was O(1).
 
 ## Four places it can land
 
-| Where | Example | What's different |
-| --- | --- | --- |
-| Empty list | Anyone | There's nothing to walk |
-| Front | Aaron | `prev` is null, and `head` changes |
-| Middle | Gerald | Nothing |
-| Back | Zelda | `p` is null, and `tail` changes |
+| Where      | Example | What's different                   |
+| ---------- | ------- | ---------------------------------- |
+| Empty list | Anyone  | There's nothing to walk            |
+| Front      | Aaron   | `prev` is null, and `head` changes |
+| Middle     | Gerald  | Nothing                            |
+| Back       | Zelda   | `p` is null, and `tail` changes    |
 
 > Test all four, every time. The middle is the easy one.
 
@@ -293,10 +297,10 @@ One extra comparison can save the whole walk.
 Comparisons to insert 1,000 items, checking the back first:
 
 | The items arrive | Comparisons |
-| --- | ---: |
-| Already in order | 999 |
-| In reverse order | 1,998 |
-| In random order | 251,563 |
+| ---------------- | ----------: |
+| Already in order |         999 |
+| In reverse order |       1,998 |
+| In random order  |     251,563 |
 
 On average, a random item walks **half** of the list so far. That adds up to about **n² / 4**.
 

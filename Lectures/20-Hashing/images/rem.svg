@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 440" width="1168" height="440" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Removing 19</title><desc id="d">Above, slot 2 is just emptied, so a search for 28 stops there. Below, slot 2 is marked as removed, so the search goes on to slot 5.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="440" fill="#fff"/>
+<text x="116" y="34" font-size="21" fill="#79032b" text-anchor="start" font-weight="700">Slot 2 emptied: the search for 28 stops too soon</text>
+<rect x="116" y="92" width="104" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="168" y="179" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">0</text>
+<rect x="220" y="92" width="104" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="272" y="132" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">10</text>
+<text x="272" y="179" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">1</text>
+<rect x="324" y="92" width="104" height="62" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<text x="376" y="130" font-size="18" fill="#79032b" text-anchor="middle" font-weight="700">empty</text>
+<text x="376" y="179" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">2</text>
+<rect x="428" y="92" width="104" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="480" y="132" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">12</text>
+<text x="480" y="179" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">3</text>
+<rect x="532" y="92" width="104" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="132" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">13</text>
+<text x="584" y="179" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">4</text>
+<rect x="636" y="92" width="104" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="688" y="132" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">28</text>
+<text x="688" y="179" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">5</text>
+<rect x="740" y="92" width="104" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="792" y="179" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">6</text>
+<rect x="844" y="92" width="104" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="896" y="179" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">7</text>
+<rect x="948" y="92" width="104" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="1000" y="179" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">8</text>
+<path d="M272 87C272 57.333333333333336 376 57.333333333333336 376 86" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="116" y="262" font-size="21" fill="#79032b" text-anchor="start" font-weight="700">Slot 2 marked "removed": the search goes on</text>
+<rect x="116" y="320" width="104" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="168" y="407" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">0</text>
+<rect x="220" y="320" width="104" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="272" y="360" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">10</text>
+<text x="272" y="407" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">1</text>
+<rect x="324" y="320" width="104" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="376" y="358" font-size="18" fill="#79032b" text-anchor="middle" font-weight="700">removed</text>
+<text x="376" y="407" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">2</text>
+<rect x="428" y="320" width="104" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="480" y="360" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">12</text>
+<text x="480" y="407" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">3</text>
+<rect x="532" y="320" width="104" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="360" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">13</text>
+<text x="584" y="407" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">4</text>
+<rect x="636" y="320" width="104" height="62" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="688" y="360" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">28</text>
+<text x="688" y="407" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">5</text>
+<rect x="740" y="320" width="104" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="792" y="407" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">6</text>
+<rect x="844" y="320" width="104" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="896" y="407" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">7</text>
+<rect x="948" y="320" width="104" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="1000" y="407" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">8</text>
+<path d="M272 315C272 285.3333333333333 376 285.3333333333333 376 314" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M376 315C376 285.3333333333333 480 285.3333333333333 480 314" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M480 315C480 285.3333333333333 584 285.3333333333333 584 314" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M584 315C584 285.3333333333333 688 285.3333333333333 688 314" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

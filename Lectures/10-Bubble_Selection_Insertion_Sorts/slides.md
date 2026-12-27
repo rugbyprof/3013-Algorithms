@@ -8,13 +8,15 @@ description: Trace three elementary sorting algorithms and compare their movemen
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](./images/cmps-3013-header-sorting-dark.png)
 
-# Bubble, selection, and insertion sort
+<!-- _class: title -->
+
+## Bubble, Selection, and Insertion sort
 
 Three quadratic sorts; three different movement strategies
 
@@ -226,14 +228,14 @@ Once 2 is not greater than 4, nothing further left can be either.
 
 Starting from **[2, 5, 1, 4, 3]**:
 
-| After | Bubble | Selection | Insertion |
-| --- | --- | --- | --- |
-| Pass 1 | [2, 1, 4, 3, 5] | [1, 5, 2, 4, 3] | [2, 5, 1, 4, 3] |
-| Pass 2 | [1, 2, 3, 4, 5] | [1, 2, 5, 4, 3] | [1, 2, 5, 4, 3] |
-| Pass 3 | No swaps, stop | [1, 2, 3, 4, 5] | [1, 2, 4, 5, 3] |
-| Pass 4 | | [1, 2, 3, 4, 5] | [1, 2, 3, 4, 5] |
-| Comparisons | 9 | 10 | 8 |
-| Movement | 5 swaps | 3 swaps | 5 shifts |
+| After       | Bubble          | Selection       | Insertion       |
+| ----------- | --------------- | --------------- | --------------- |
+| Pass 1      | [2, 1, 4, 3, 5] | [1, 5, 2, 4, 3] | [2, 5, 1, 4, 3] |
+| Pass 2      | [1, 2, 3, 4, 5] | [1, 2, 5, 4, 3] | [1, 2, 5, 4, 3] |
+| Pass 3      | No swaps, stop  | [1, 2, 3, 4, 5] | [1, 2, 4, 5, 3] |
+| Pass 4      |                 | [1, 2, 3, 4, 5] | [1, 2, 3, 4, 5] |
+| Comparisons | 9               | 10              | 8               |
+| Movement    | 5 swaps         | 3 swaps         | 5 shifts        |
 
 <!-- Selection and Insertion match after pass 2. That is a coincidence of this input: Selection's prefix is final, while Insertion's prefix is only sorted so far. A swap costs about three assignments and a shift costs one, so 5 swaps and 5 shifts are not the same amount of work. -->
 
@@ -313,13 +315,13 @@ Before iteration <code>i</code>, <code>[0, i)</code> is sorted. Shifts create ex
 
 ## Same worst case, different behavior
 
-| Property | Bubble | Selection | Insertion |
-| --- | ---: | ---: | ---: |
-| Best case | Θ(n), early exit | Θ(n²) | Θ(n) |
-| Average / worst | Θ(n²) / Θ(n²) | Θ(n²) / Θ(n²) | Θ(n²) / Θ(n²) |
-| Extra space | Θ(1) | Θ(1) | Θ(1) |
-| Stable? | Yes | No | Yes |
-| Adaptive? | Yes | No | Yes |
+| Property        |           Bubble |     Selection |     Insertion |
+| --------------- | ---------------: | ------------: | ------------: |
+| Best case       | Θ(n), early exit |         Θ(n²) |          Θ(n) |
+| Average / worst |    Θ(n²) / Θ(n²) | Θ(n²) / Θ(n²) | Θ(n²) / Θ(n²) |
+| Extra space     |             Θ(1) |          Θ(1) |          Θ(1) |
+| Stable?         |              Yes |            No |           Yes |
+| Adaptive?       |              Yes |            No |           Yes |
 
 Selection Sort pays Θ(n²) comparisons even on sorted data. Bubble and Insertion Sort can take advantage of existing order.
 
@@ -345,11 +347,11 @@ Selection Sort pays Θ(n²) comparisons even on sorted data. Bubble and Insertio
 
 Suppose <code>2a</code> and <code>2b</code> have equal numeric keys but different associated records.
 
-| Algorithm | Stable? | Why |
-| --- | --- | --- |
-| Bubble Sort | Yes | Strict inversions swap |
-| Selection Sort | No | A distant minimum swap can jump over an equal key |
-| Insertion Sort | Yes | It shifts values strictly greater than the key |
+| Algorithm      | Stable? | Why                                               |
+| -------------- | ------- | ------------------------------------------------- |
+| Bubble Sort    | Yes     | Strict inversions swap                            |
+| Selection Sort | No      | A distant minimum swap can jump over an equal key |
+| Insertion Sort | Yes     | It shifts values strictly greater than the key    |
 
 Selection Sort turns <code>[2a, 2b, 1]</code> into <code>[1, 2b, 2a]</code> on its first swap.
 
@@ -361,12 +363,12 @@ Selection Sort turns <code>[2a, 2b, 1]</code> into <code>[1, 2b, 2a]</code> on i
 
 ## Choose for the constraint you actually have
 
-| Situation | Better fit | Reason |
-| --- | --- | --- |
-| Explain adjacent swaps and bounds | Bubble Sort | Each comparison has a visible local effect |
-| Minimize swaps on a small collection | Selection Sort | At most one swap per outer pass |
-| Small or nearly sorted range | Insertion Sort | Few inversions mean few shifts |
-| Large general-purpose collection | <code>std::sort</code> or a scalable algorithm | Quadratic growth does not scale |
+| Situation                            | Better fit                                     | Reason                                     |
+| ------------------------------------ | ---------------------------------------------- | ------------------------------------------ |
+| Explain adjacent swaps and bounds    | Bubble Sort                                    | Each comparison has a visible local effect |
+| Minimize swaps on a small collection | Selection Sort                                 | At most one swap per outer pass            |
+| Small or nearly sorted range         | Insertion Sort                                 | Few inversions mean few shifts             |
+| Large general-purpose collection     | <code>std::sort</code> or a scalable algorithm | Quadratic growth does not scale            |
 
 > Insertion Sort often appears inside hybrid algorithms as a fast base case for small subarrays.
 

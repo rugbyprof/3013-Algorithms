@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 348" width="1168" height="348" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">No red to borrow</title><desc id="d">40 black (20 red (10 black, 30 black), 60 black). remove 10. Then: 40 black (20 red (empty, 30 black), 60 black). 30 has no red child. Then: 40 black (20 black (empty, 30 red), 60 black). 30 turns red, 20 black.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="348" fill="#fff"/>
+<path d="M256.66666666666663 34L132.66666666666666 110" stroke="#455968" stroke-width="3"/>
+<path d="M132.66666666666666 110L70.66666666666666 186" stroke="#455968" stroke-width="3"/>
+<path d="M132.66666666666666 110L194.66666666666666 186" stroke="#455968" stroke-width="3"/>
+<path d="M256.66666666666663 34L318.66666666666663 110" stroke="#455968" stroke-width="3"/>
+<circle cx="70.66666666666666" cy="186" r="25" fill="#182637" stroke="#ffc039" stroke-width="6"/>
+<text x="70.66666666666666" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">10</text>
+<text x="70.66666666666666" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="194.66666666666666" cy="186" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="194.66666666666666" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">30</text>
+<text x="194.66666666666666" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="132.66666666666666" cy="110" r="25" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="132.66666666666666" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">20</text>
+<text x="132.66666666666666" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<circle cx="318.66666666666663" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="318.66666666666663" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">60</text>
+<text x="318.66666666666663" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="256.66666666666663" cy="34" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="256.66666666666663" y="37" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">40</text>
+<text x="256.66666666666663" y="52" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="194.66666666666666" y="340" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">remove 10</text>
+<path d="M637 34L513 110" stroke="#455968" stroke-width="3"/>
+<path d="M513 110L455 186" stroke="#455968" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M513 110L575 186" stroke="#455968" stroke-width="3"/>
+<path d="M637 34L699 110" stroke="#455968" stroke-width="3"/>
+<circle cx="455" cy="186" r="25" fill="#fff" stroke="#79032b" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="455" y="192" font-size="15" fill="#79032b" text-anchor="middle" font-weight="700">short</text>
+<circle cx="575" cy="186" r="25" fill="#182637" stroke="#ffc039" stroke-width="6"/>
+<text x="575" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">30</text>
+<text x="575" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="617" y="174" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">S</text>
+<circle cx="513" cy="110" r="25" fill="#c62828" stroke="#ffc039" stroke-width="6"/>
+<text x="513" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">20</text>
+<text x="513" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<text x="471" y="98" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">P</text>
+<circle cx="699" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="699" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">60</text>
+<text x="699" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="637" cy="34" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="637" y="37" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">40</text>
+<text x="637" y="52" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="584" y="340" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">30 has no red child</text>
+<path d="M361.3333333333333 34H417.3333333333333" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M1004.3333333333333 34L880.3333333333333 110" stroke="#455968" stroke-width="3"/>
+<path d="M880.3333333333333 110L942.3333333333333 186" stroke="#455968" stroke-width="3"/>
+<path d="M1004.3333333333333 34L1066.3333333333333 110" stroke="#455968" stroke-width="3"/>
+<circle cx="942.3333333333333" cy="186" r="25" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="942.3333333333333" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">30</text>
+<text x="942.3333333333333" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<circle cx="880.3333333333333" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="880.3333333333333" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">20</text>
+<text x="880.3333333333333" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="1066.3333333333333" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="1066.3333333333333" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">60</text>
+<text x="1066.3333333333333" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="1004.3333333333333" cy="34" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="1004.3333333333333" y="37" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">40</text>
+<text x="1004.3333333333333" y="52" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="973.3333333333333" y="340" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">30 turns red, 20 black</text>
+<path d="M750.6666666666666 34H806.6666666666666" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

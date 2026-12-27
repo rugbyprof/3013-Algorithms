@@ -12,9 +12,11 @@ footer: CMPS 3013   /   Advanced Structures and Algorithms
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-### CMPS 3013 / LINKED LISTS 1 OF 3
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-linked-list-dark.png)
 
-# Singly linked lists
+### ARRAYS AND LISTS 1 OF 3
+
+## Linked Lists
 
 You can relink three nodes on paper. Can you build a list you would trust?
 
@@ -22,7 +24,7 @@ You can relink three nodes on paper. Can you build a list you would trust?
 
 ---
 
-<!-- _class: compact -->
+<!-- _class: compact  -->
 
 ## From loose nodes to a class
 
@@ -83,7 +85,7 @@ What if the list were **sorted**? Could we use binary search?
 
 ---
 
-<!-- _class: dark -->
+<!-- _class:  -->
 
 ## Remove a value
 
@@ -97,7 +99,7 @@ But we can't go backward, and by the time we find the value, we've already passe
 
 ---
 
-<!-- _class: walk -->
+<!-- _class: walk  -->
 
 ## Look for 5
 
@@ -109,7 +111,7 @@ Remove **5**. Start with `p` at the head and `prev` null, since nothing comes be
 
 ---
 
-<!-- _class: walk -->
+<!-- _class: walk  -->
 
 ## Look for 5
 
@@ -126,7 +128,7 @@ Move `prev` **first**. If `p` moved first, `prev` would catch up to it.
 
 ---
 
-<!-- _class: walk -->
+<!-- _class: walk  -->
 
 ## Found it
 
@@ -138,7 +140,7 @@ Found it, and `prev` is right where we need it.
 
 ---
 
-<!-- _class: walk -->
+<!-- _class: walk  -->
 
 ## Go around it, then delete
 
@@ -155,7 +157,7 @@ The walk was O(n). The change was O(1).
 
 ---
 
-<!-- _class: compact -->
+<!-- _class: compact  -->
 
 ## The whole function
 
@@ -180,7 +182,7 @@ Test four cases: the **middle**, the **first**, the **last**, and **not found**.
 
 ---
 
-<!-- _class: dark -->
+<!-- _class:  -->
 
 ## Reverse the list
 
@@ -196,7 +198,7 @@ Try it on paper first. **What do you lose** when you turn the first link around?
 
 ---
 
-<!-- _class: walk -->
+<!-- _class: walk  -->
 
 ## Reverse: four lines, repeated
 
@@ -215,7 +217,7 @@ p = after;
 
 ---
 
-<!-- _class: walk -->
+<!-- _class: walk  -->
 
 ## One link turned
 
@@ -229,7 +231,7 @@ For a moment there are two separate lists. `prev` has one, and `p` has the other
 
 ---
 
-<!-- _class: walk -->
+<!-- _class: walk  -->
 
 ## Two
 
@@ -241,7 +243,7 @@ For a moment there are two separate lists. `prev` has one, and `p` has the other
 
 ---
 
-<!-- _class: walk -->
+<!-- _class: walk  -->
 
 ## Three
 
@@ -287,7 +289,7 @@ The list made the nodes, so the list has to delete them.
 
 ---
 
-<!-- _class: walk -->
+<!-- _class: walk  -->
 
 ## What does copying do?
 
@@ -303,7 +305,7 @@ If we don't write a copy constructor, C++ copies the **members**. The only membe
 
 ---
 
-<!-- _class: walk -->
+<!-- _class: walk  -->
 
 ## Then one of them is destroyed
 
@@ -317,7 +319,7 @@ Passing a list to a function **by value** is enough to cause this.
 
 ---
 
-<!-- _class: walk -->
+<!-- _class: walk  -->
 
 ## Make a deep copy
 
@@ -335,7 +337,7 @@ That's the **rule of three**.
 
 ---
 
-<!-- _class: compact -->
+<!-- _class: compact  -->
 
 ## Your turn
 
@@ -358,7 +360,7 @@ int mystery(Node *p) {
 
 ---
 
-<!-- _class: dark -->
+<!-- _class:  -->
 
 ## What to remember
 

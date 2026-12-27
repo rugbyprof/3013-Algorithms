@@ -8,13 +8,17 @@ description: First in, first out, in an array that never runs off the end.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-stacks-queues-dark.png)
+
+<!-- _class: title -->
+
 ### CMPS 3013 / STACKS AND QUEUES 2 OF 3
 
-# Queues
+## Queues
 
 Everybody gets a turn. The hard part is fitting it into an array.
 

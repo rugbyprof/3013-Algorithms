@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 390" width="592" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Sizes known: images, old, code</title><desc id="d">course holds notes 4, images (a 10, b 20), and code (main 3, old (v1 5)). images, old, code known.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="592" height="390" fill="#fff"/>
+<rect x="30" y="6" width="150" height="36" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="105" y="31" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">course/</text>
+<text x="500" y="31" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">?</text>
+<rect x="90" y="48" width="150" height="36" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="165" y="73" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">notes</text>
+<text x="500" y="73" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<rect x="90" y="90" width="150" height="36" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="165" y="115" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">images/</text>
+<text x="500" y="115" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">30</text>
+<rect x="150" y="132" width="150" height="36" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="225" y="157" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">a</text>
+<text x="500" y="157" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">10</text>
+<rect x="150" y="174" width="150" height="36" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="225" y="199" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">b</text>
+<text x="500" y="199" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<rect x="90" y="216" width="150" height="36" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="165" y="241" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">code/</text>
+<text x="500" y="241" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">8</text>
+<rect x="150" y="258" width="150" height="36" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="225" y="283" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">main</text>
+<text x="500" y="283" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="150" y="300" width="150" height="36" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="225" y="325" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">old/</text>
+<text x="500" y="325" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">5</text>
+<rect x="210" y="342" width="150" height="36" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="285" y="367" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">v1</text>
+<text x="500" y="367" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+</svg>

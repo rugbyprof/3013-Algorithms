@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 278" width="1168" height="278" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">How many are smaller?</title><desc id="d">Input: 4 1 3 4 0 3 1 3. Goes next at: 0 1 3 3 6. Output: empty empty empty empty empty empty empty empty.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="278" fill="#fff"/>
+<text x="60" y="42" font-size="21" fill="#455968" text-anchor="start" font-weight="700">Input</text>
+<rect x="250" y="8" width="72" height="50" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="286" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<rect x="322" y="8" width="72" height="50" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="358" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="394" y="8" width="72" height="50" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="430" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="466" y="8" width="72" height="50" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="502" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<rect x="538" y="8" width="72" height="50" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="574" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">0</text>
+<rect x="610" y="8" width="72" height="50" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="646" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="682" y="8" width="72" height="50" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="718" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="754" y="8" width="72" height="50" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="790" y="41" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<text x="60" y="132" font-size="21" fill="#455968" text-anchor="start" font-weight="700">Goes next at</text>
+<rect x="250" y="98" width="72" height="50" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="286" y="131" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">0</text>
+<text x="286" y="174" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">0</text>
+<rect x="322" y="98" width="72" height="50" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="358" y="131" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<text x="358" y="174" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">1</text>
+<rect x="394" y="98" width="72" height="50" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="430" y="131" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<text x="430" y="174" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">2</text>
+<rect x="466" y="98" width="72" height="50" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="502" y="131" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<text x="502" y="174" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">3</text>
+<rect x="538" y="98" width="72" height="50" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="574" y="131" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">6</text>
+<text x="574" y="174" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">4</text>
+<text x="60" y="242" font-size="21" fill="#455968" text-anchor="start" font-weight="700">Output</text>
+<rect x="250" y="208" width="72" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="322" y="208" width="72" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="394" y="208" width="72" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="466" y="208" width="72" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="538" y="208" width="72" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="610" y="208" width="72" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="682" y="208" width="72" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="754" y="208" width="72" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="660" y="132" font-size="22" fill="#79032b" text-anchor="start" font-weight="700">How many are smaller?</text>
+</svg>

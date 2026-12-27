@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 300" width="1168" height="300" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A B+ tree</title><desc id="d">Every key is in a leaf, and the leaves are linked. 30, 50, and 80 are in the root too, as signs. The keys from 20 to 60 are gold.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="300" fill="#fff"/>
+<path d="M433 92L218 180" stroke="#455968" stroke-width="3"/>
+<rect x="160" y="180" width="58" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="189" y="213" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">10</text>
+<rect x="218" y="180" width="58" height="52" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="247" y="213" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<path d="M491 92L400 180" stroke="#455968" stroke-width="3"/>
+<rect x="342" y="180" width="58" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="371" y="213" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<rect x="400" y="180" width="58" height="52" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="429" y="213" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+<path d="M549 92L611 180" stroke="#455968" stroke-width="3"/>
+<rect x="524" y="180" width="58" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="553" y="213" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<rect x="582" y="180" width="58" height="52" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="611" y="213" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">60</text>
+<rect x="640" y="180" width="58" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="669" y="213" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">70</text>
+<path d="M607 92L822 180" stroke="#455968" stroke-width="3"/>
+<rect x="764" y="180" width="58" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="793" y="213" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<rect x="822" y="180" width="58" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="851" y="213" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">90</text>
+<rect x="433" y="40" width="58" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="462" y="73" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<rect x="491" y="40" width="58" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="520" y="73" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<rect x="549" y="40" width="58" height="52" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="578" y="73" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">80</text>
+<path d="M280 206H338" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M462 206H520" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M702 206H760" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<rect x="342" y="180" width="58" height="52" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="371" y="213" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<rect x="524" y="180" width="58" height="52" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="553" y="213" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">50</text>
+<text x="584" y="280" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">Every key from 20 to 60: find 20, then follow the links.</text>
+</svg>

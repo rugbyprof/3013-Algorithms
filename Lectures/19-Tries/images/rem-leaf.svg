@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Removing DOG</title><desc id="d">G has no children, so it goes. O ends the word DO, so it stays.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<path d="M333.125 36L241.25 116" stroke="#455968" stroke-width="3"/>
+<path d="M333.125 36L425 116" stroke="#455968" stroke-width="3"/>
+<path d="M241.25 116L241.25 196" stroke="#455968" stroke-width="3"/>
+<path d="M241.25 196L162.5 276" stroke="#455968" stroke-width="3"/>
+<path d="M241.25 196L320 276" stroke="#455968" stroke-width="3"/>
+<path d="M162.5 276L110 356" stroke="#455968" stroke-width="3"/>
+<path d="M162.5 276L215 356" stroke="#455968" stroke-width="3"/>
+<path d="M425 116L425 196" stroke="#455968" stroke-width="3"/>
+<path d="M425 196L425 276" stroke="#455968" stroke-width="3" stroke-dasharray="6 6"/>
+<rect x="309.125" y="12" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="333.125" y="42" font-size="16" fill="#455968" text-anchor="middle" font-weight="700">root</text>
+<rect x="217.25" y="92" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="241.25" y="124" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="217.25" y="172" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="241.25" y="204" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="133.5" y="247" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="138.5" y="252" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="162.5" y="284" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">R</text>
+<rect x="81" y="327" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="86" y="332" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="110" y="364" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="186" y="327" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="191" y="332" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="215" y="364" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T</text>
+<rect x="291" y="247" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="296" y="252" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="320" y="284" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T</text>
+<rect x="401" y="92" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="425" y="124" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="396" y="167" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="401" y="172" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="425" y="204" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">O</text>
+<rect x="396" y="247" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="401" y="252" width="48" height="48" rx="24" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="425" y="284" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">G</text>
+<path d="M520 190H630" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="575" y="170" font-size="19" fill="#79032b" text-anchor="middle" font-weight="700">remove</text>
+<path d="M953.125 36L861.25 116" stroke="#455968" stroke-width="3"/>
+<path d="M953.125 36L1045 116" stroke="#455968" stroke-width="3"/>
+<path d="M861.25 116L861.25 196" stroke="#455968" stroke-width="3"/>
+<path d="M861.25 196L782.5 276" stroke="#455968" stroke-width="3"/>
+<path d="M861.25 196L940 276" stroke="#455968" stroke-width="3"/>
+<path d="M782.5 276L730 356" stroke="#455968" stroke-width="3"/>
+<path d="M782.5 276L835 356" stroke="#455968" stroke-width="3"/>
+<path d="M1045 116L1045 196" stroke="#455968" stroke-width="3"/>
+<rect x="929.125" y="12" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="953.125" y="42" font-size="16" fill="#455968" text-anchor="middle" font-weight="700">root</text>
+<rect x="837.25" y="92" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="861.25" y="124" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="837.25" y="172" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="861.25" y="204" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="753.5" y="247" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="758.5" y="252" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="782.5" y="284" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">R</text>
+<rect x="701" y="327" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="706" y="332" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="730" y="364" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="806" y="327" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="811" y="332" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="835" y="364" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T</text>
+<rect x="911" y="247" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="916" y="252" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="940" y="284" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T</text>
+<rect x="1021" y="92" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1045" y="124" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="1016" y="167" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="1021" y="172" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1045" y="204" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">O</text>
+</svg>

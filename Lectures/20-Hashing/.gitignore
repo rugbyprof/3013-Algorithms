@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+npm-debug.log*
+examples/demo
+examples/functions
+examples/test
+examples/compare
+*.dSYM/

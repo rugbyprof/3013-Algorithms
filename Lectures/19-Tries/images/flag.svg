@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The same shape, with different words</title><desc id="d">Two tries with the path C, A, R, T. On the left only T ends a word. On the right R does too.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<path d="M300 36L300 116" stroke="#455968" stroke-width="3"/>
+<path d="M300 116L300 196" stroke="#455968" stroke-width="3"/>
+<path d="M300 196L300 276" stroke="#455968" stroke-width="3"/>
+<path d="M300 276L300 356" stroke="#455968" stroke-width="3"/>
+<rect x="276" y="12" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="300" y="42" font-size="16" fill="#455968" text-anchor="middle" font-weight="700">root</text>
+<rect x="276" y="92" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="300" y="124" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="276" y="172" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="300" y="204" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="276" y="252" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="300" y="284" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">R</text>
+<rect x="271" y="327" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="276" y="332" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="300" y="364" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T</text>
+<path d="M800 36L800 116" stroke="#455968" stroke-width="3"/>
+<path d="M800 116L800 196" stroke="#455968" stroke-width="3"/>
+<path d="M800 196L800 276" stroke="#455968" stroke-width="3"/>
+<path d="M800 276L800 356" stroke="#455968" stroke-width="3"/>
+<rect x="776" y="12" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="800" y="42" font-size="16" fill="#455968" text-anchor="middle" font-weight="700">root</text>
+<rect x="776" y="92" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="800" y="124" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="776" y="172" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="800" y="204" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="771" y="247" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="776" y="252" width="48" height="48" rx="24" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="800" y="284" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">R</text>
+<rect x="771" y="327" width="58" height="58" rx="29" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="776" y="332" width="48" height="48" rx="24" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="800" y="364" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T</text>
+<text x="350" y="205" font-size="24" fill="#182637" text-anchor="start" font-weight="700">CART</text>
+<text x="850" y="205" font-size="24" fill="#182637" text-anchor="start" font-weight="700">CAR and CART</text>
+</svg>

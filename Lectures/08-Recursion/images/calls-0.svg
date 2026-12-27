@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 190" width="1168" height="190" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">factorial(3) starts</title><desc id="d">factorial(3): 3 × factorial(2).</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="190" fill="#fff"/>
+<text x="15" y="26" font-size="18" fill="#455968" text-anchor="start" font-weight="700">oldest frame</text>
+<rect x="15" y="44" width="262" height="88" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="146" y="78" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">factorial(3)</text>
+<text x="146" y="112" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">3 × factorial(2)</text>
+</svg>

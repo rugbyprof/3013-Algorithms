@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 360" width="1168" height="360" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Visit D</title><desc id="d">Nothing new to add.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="360" fill="#fff"/>
+<path d="M97.71858582251267 86.04020202535533L252.28141417748733 63.959797974644665" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M79.24981189238697 116.4280339782485L130.75018810761304 263.5719660217515" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M307.7432447052404 63.78316973253278L472.2567552947596 86.21683026746722" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M293.1008561717329 84.74606165771773L356.8991438282671 205.25393834228225" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M480.94736921771624 110.51821776553638L389.05263078228376 209.48178223446362" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M167.09328362711165 282.93218687988394L342.90671637288835 237.06781312011609" stroke="#455968" stroke-width="3" fill="none"/>
+<path d="M396.4280339782485 239.24981189238696L543.5719660217516 290.75018810761304" stroke="#455968" stroke-width="3" fill="none"/>
+<circle cx="70" cy="90" r="28" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="70" y="98" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<text x="70" y="53" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">0</text>
+<circle cx="280" cy="60" r="28" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="280" y="68" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<text x="280" y="23" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">1</text>
+<circle cx="500" cy="90" r="28" fill="#f2dbe2" stroke="#182637" stroke-width="2.5"/>
+<text x="500" y="98" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<text x="500" y="53" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">2</text>
+<circle cx="140" cy="290" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="140" y="298" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<text x="140" y="341" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">1</text>
+<circle cx="370" cy="230" r="28" fill="#f2dbe2" stroke="#182637" stroke-width="2.5"/>
+<text x="370" y="238" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<text x="370" y="193" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">2</text>
+<circle cx="570" cy="300" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="570" y="308" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<text x="700" y="70" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Queue (front is at the left)</text>
+<rect x="700" y="82" width="50" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="725" y="111" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="750" y="82" width="50" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="775" y="111" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<text x="700" y="170" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Visited, in order</text>
+<rect x="700" y="182" width="50" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="725" y="211" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="750" y="182" width="50" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="775" y="211" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<rect x="800" y="182" width="50" height="44" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="825" y="211" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<text x="700" y="290" font-size="19" fill="#79032b" text-anchor="start" font-weight="700">Red number: how many edges from A</text>
+<text x="700" y="324" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Pink: seen, and waiting in the queue</text>
+</svg>

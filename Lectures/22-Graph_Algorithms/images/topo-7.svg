@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 360" width="1168" height="360" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Take jacket</title><desc id="d">Nothing else is ready yet.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="360" fill="#fff"/>
+<path d="M146 70L261 70" stroke="#455968" stroke-width="3" stroke-dasharray="4 8" fill="none"/>
+<path d="M274 70l-15 8l0 -16z" fill="#455968"/>
+<path d="M118 98L292.80761184457486 272.80761184457486" stroke="#455968" stroke-width="3" stroke-dasharray="4 8" fill="none"/>
+<path d="M302 282l-16.26345596729059 -4.949747468305832l11.31370849898476 -11.31370849898476z" fill="#455968"/>
+<path d="M146 190L261 190" stroke="#455968" stroke-width="3" stroke-dasharray="4 8" fill="none"/>
+<path d="M274 190l-15 8l0 -16z" fill="#455968"/>
+<path d="M146 310L261 310" stroke="#455968" stroke-width="3" stroke-dasharray="4 8" fill="none"/>
+<path d="M274 310l-15 8l0 -16z" fill="#455968"/>
+<path d="M386 84.6086956521739L491.42097545884104 112.10981968491505" stroke="#455968" stroke-width="3" stroke-dasharray="4 8" fill="none"/>
+<path d="M504 115.3913043478261l-16.533634263128683 3.9546097219697103l4.038750354352045 -15.481876358349504z" fill="#455968"/>
+<path d="M386 175.3913043478261L491.42097545884104 147.89018031508496" stroke="#455968" stroke-width="3" stroke-dasharray="4 8" fill="none"/>
+<path d="M504 144.6086956521739l-12.49488390877664 11.527266636379794l-4.038750354352045 -15.481876358349504z" fill="#455968"/>
+<rect x="34" y="45" width="112" height="50" rx="25" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="90" y="78" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">pants</text>
+<rect x="34" y="165" width="112" height="50" rx="25" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="90" y="198" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">shirt</text>
+<rect x="34" y="285" width="112" height="50" rx="25" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="90" y="318" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">socks</text>
+<rect x="274" y="45" width="112" height="50" rx="25" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="330" y="78" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">belt</text>
+<rect x="274" y="165" width="112" height="50" rx="25" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="330" y="198" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">tie</text>
+<rect x="274" y="285" width="112" height="50" rx="25" fill="#c5d2de" stroke="#182637" stroke-width="2.5"/>
+<text x="330" y="318" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">shoes</text>
+<rect x="504" y="105" width="112" height="50" rx="25" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="560" y="138" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">jacket</text>
+<text x="690" y="70" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Ready</text>
+<text x="690" y="112" font-size="20" fill="#455968" text-anchor="start" font-weight="700">empty</text>
+<text x="690" y="180" font-size="19" fill="#455968" text-anchor="start" font-weight="700">Done, in order</text>
+<rect x="690" y="192" width="84" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="732" y="221" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">pants</text>
+<rect x="774" y="192" width="84" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="816" y="221" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">shirt</text>
+<rect x="858" y="192" width="84" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="900" y="221" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">socks</text>
+<rect x="942" y="192" width="84" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="984" y="221" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">belt</text>
+<rect x="1026" y="192" width="84" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1068" y="221" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">tie</text>
+<rect x="690" y="240" width="84" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="732" y="269" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">shoes</text>
+<rect x="774" y="240" width="84" height="44" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="816" y="269" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">jacket</text>
+<text x="690" y="330" font-size="19" fill="#79032b" text-anchor="start" font-weight="700">Red number: arrows that still point here</text>
+</svg>

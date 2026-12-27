@@ -78,3 +78,6 @@ section.compact h2 {margin-bottom:18px;}
 /* Walkthrough steps start at the top so the array stays put between slides. */
 section.walk {font-size:27px; align-content:start; justify-content:flex-start;}
 section.walk h2 {margin-bottom:18px;}
+section.centered {
+  text-align: center;
+}

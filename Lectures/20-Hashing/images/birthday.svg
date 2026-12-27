@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The chance that two people share a birthday</title><desc id="d">The chance passes one half at 23 people, and is above 99 percent at 60.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<path d="M90 330H1066" stroke="#d5dce6" stroke-width="2"/>
+<text x="76" y="337" font-size="19" fill="#455968" text-anchor="end" font-weight="700">0%</text>
+<path d="M90 185H1066" stroke="#d5dce6" stroke-width="2"/>
+<text x="76" y="192" font-size="19" fill="#455968" text-anchor="end" font-weight="700">50%</text>
+<path d="M90 40H1066" stroke="#d5dce6" stroke-width="2"/>
+<text x="76" y="47" font-size="19" fill="#455968" text-anchor="end" font-weight="700">100%</text>
+<text x="90" y="360" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">0</text>
+<text x="250" y="360" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">10</text>
+<text x="410" y="360" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">20</text>
+<text x="570" y="360" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">30</text>
+<text x="730" y="360" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">40</text>
+<text x="890" y="360" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">50</text>
+<text x="1050" y="360" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">60</text>
+<path d="M106.0 330.0L122.0 329.2L138.0 327.6L154.0 325.3L170.0 322.1L186.0 318.3L202.0 313.7L218.0 308.4L234.0 302.6L250.0 296.1L266.0 289.1L282.0 281.6L298.0 273.6L314.0 265.3L330.0 256.7L346.0 247.8L362.0 238.6L378.0 229.4L394.0 220.1L410.0 210.7L426.0 201.3L442.0 192.0L458.0 182.9L474.0 173.9L490.0 165.1L506.0 156.5L522.0 148.2L538.0 140.2L554.0 132.5L570.0 125.2L586.0 118.2L602.0 111.5L618.0 105.3L634.0 99.4L650.0 93.8L666.0 88.7L682.0 83.9L698.0 79.4L714.0 75.3L730.0 71.5L746.0 68.1L762.0 64.9L778.0 62.1L794.0 59.5L810.0 57.1L826.0 55.0L842.0 53.1L858.0 51.4L874.0 49.9L890.0 48.6L906.0 47.4L922.0 46.4L938.0 45.5L954.0 44.7L970.0 44.0L986.0 43.4L1002.0 42.9L1018.0 42.4L1034.0 42.0L1050.0 41.7" fill="none" stroke="#79032b" stroke-width="5"/>
+<circle cx="458" cy="182.88380204604417" r="9" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="480" y="206.88380204604417" font-size="23" fill="#182637" text-anchor="start" font-weight="700">23 people: 51%</text>
+<text x="578" y="388" font-size="19" fill="#455968" text-anchor="middle" font-weight="700">number of people</text>
+</svg>

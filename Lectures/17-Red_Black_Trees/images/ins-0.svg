@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 318" width="1168" height="318" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Before</title><desc id="d">7 black (3 black, 18 red (10 black (8 red, 11 red), 22 black (empty, 26 red))).</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="318" fill="#fff"/>
+<path d="M354 34L262 110" stroke="#455968" stroke-width="3"/>
+<path d="M354 34L722 110" stroke="#455968" stroke-width="3"/>
+<path d="M722 110L538 186" stroke="#455968" stroke-width="3"/>
+<path d="M538 186L446 262" stroke="#455968" stroke-width="3"/>
+<path d="M538 186L630 262" stroke="#455968" stroke-width="3"/>
+<path d="M722 110L814 186" stroke="#455968" stroke-width="3"/>
+<path d="M814 186L906 262" stroke="#455968" stroke-width="3"/>
+<circle cx="262" cy="110" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="262" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="262" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="446" cy="262" r="25" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="446" y="265" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">8</text>
+<text x="446" y="280" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<circle cx="630" cy="262" r="25" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="630" y="265" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">11</text>
+<text x="630" y="280" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<circle cx="538" cy="186" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="538" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">10</text>
+<text x="538" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="906" cy="262" r="25" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="906" y="265" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">26</text>
+<text x="906" y="280" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<circle cx="814" cy="186" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="814" y="189" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">22</text>
+<text x="814" y="204" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="722" cy="110" r="25" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="722" y="113" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">18</text>
+<text x="722" y="128" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">R</text>
+<circle cx="354" cy="34" r="25" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="354" y="37" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">7</text>
+<text x="354" y="52" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+</svg>

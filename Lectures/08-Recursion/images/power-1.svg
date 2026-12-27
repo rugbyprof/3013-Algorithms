@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 190" width="1168" height="190" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Build the answer on the way back</title><desc id="d">The answers come back: 1, 2, 4, 32, 1024.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="190" fill="#fff"/>
+<rect x="16" y="44" width="200" height="88" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="116" y="78" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">2^10</text>
+<text x="116" y="112" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">32 × 32</text>
+<text x="116" y="170" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">returns 1024</text>
+<rect x="250" y="44" width="200" height="88" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="350" y="78" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">2^5</text>
+<text x="350" y="112" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">4 × 4 × 2</text>
+<path d="M216 72H247" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="350" y="170" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">returns 32</text>
+<path d="M250 106H219" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<rect x="484" y="44" width="200" height="88" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="78" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">2^2</text>
+<text x="584" y="112" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">2 × 2</text>
+<path d="M450 72H481" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="584" y="170" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">returns 4</text>
+<path d="M484 106H453" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<rect x="718" y="44" width="200" height="88" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="818" y="78" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">2^1</text>
+<text x="818" y="112" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">1 × 1 × 2</text>
+<path d="M684 72H715" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="818" y="170" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">returns 2</text>
+<path d="M718 106H687" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<rect x="952" y="44" width="200" height="88" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1052" y="78" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">2^0</text>
+<text x="1052" y="112" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">base case</text>
+<path d="M918 72H949" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<text x="1052" y="170" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">returns 1</text>
+<path d="M952 106H921" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+</svg>

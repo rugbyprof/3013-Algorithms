@@ -8,13 +8,17 @@ description: An ordered list program that prints the right answer, and what is w
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-ordered-list-dark.png)
+
+<!-- _class: title -->
+
 ### CMPS 3013 / ORDERED LISTS 3 OF 3
 
-# Find the bugs
+## Find the bugs
 
 It compiles. It prints the right answer. Would you turn it in?
 
@@ -209,13 +213,13 @@ int count = 0;
 
 ## How would you have caught these?
 
-| Try this | It finds |
-| --- | --- |
-| A duplicate of the **first** item | The circle |
-| A count that's too small, and a missing file | The reading loop |
-| `-fsanitize=address` | The overflow |
-| `leaks` on a Mac, or the sanitizer on Linux | The missing destructor |
-| `-Wall` | None of these |
+| Try this                                     | It finds               |
+| -------------------------------------------- | ---------------------- |
+| A duplicate of the **first** item            | The circle             |
+| A count that's too small, and a missing file | The reading loop       |
+| `-fsanitize=address`                         | The overflow           |
+| `leaks` on a Mac, or the sanitizer on Linux  | The missing destructor |
+| `-Wall`                                      | None of these          |
 
 > Test the edges, and let the tools do the rest.
 

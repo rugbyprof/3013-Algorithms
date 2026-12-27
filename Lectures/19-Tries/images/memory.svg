@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 330" width="1168" height="330" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Memory for the dictionary, in megabytes</title><desc id="d">Trie, 26 links: 71.9, Trie, map in each node: 31.6, std::unordered_set: 8.3, std::set: 7.1, Sorted array: 3</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="330" fill="#fff"/>
+<text x="330" y="48" font-size="22" fill="#182637" text-anchor="end" font-weight="700">Trie, 26 links</text>
+<rect x="350" y="22" width="683.0500000000001" height="38" fill="#ffc039"/>
+<text x="1045.0500000000002" y="48" font-size="22" fill="#182637" text-anchor="start" font-weight="700">71.9 MB</text>
+<text x="330" y="108" font-size="22" fill="#182637" text-anchor="end" font-weight="700">Trie, map in each node</text>
+<rect x="350" y="82" width="300.2" height="38" fill="#9fb0c0"/>
+<text x="662.2" y="108" font-size="22" fill="#182637" text-anchor="start" font-weight="700">31.6 MB</text>
+<text x="330" y="168" font-size="22" fill="#182637" text-anchor="end" font-weight="700">std::unordered_set</text>
+<rect x="350" y="142" width="78.85000000000001" height="38" fill="#9fb0c0"/>
+<text x="440.85" y="168" font-size="22" fill="#182637" text-anchor="start" font-weight="700">8.3 MB</text>
+<text x="330" y="228" font-size="22" fill="#182637" text-anchor="end" font-weight="700">std::set</text>
+<rect x="350" y="202" width="67.45" height="38" fill="#9fb0c0"/>
+<text x="429.45" y="228" font-size="22" fill="#182637" text-anchor="start" font-weight="700">7.1 MB</text>
+<text x="330" y="288" font-size="22" fill="#182637" text-anchor="end" font-weight="700">Sorted array</text>
+<rect x="350" y="262" width="28.5" height="38" fill="#9fb0c0"/>
+<text x="390.5" y="288" font-size="22" fill="#182637" text-anchor="start" font-weight="700">3.0 MB</text>
+</svg>

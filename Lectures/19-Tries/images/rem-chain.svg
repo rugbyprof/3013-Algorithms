@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 400" width="1168" height="400" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Removing CARTON</title><desc id="d">N, O, T, and R all go. A stays, because CAT needs it.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="400" fill="#fff"/>
+<path d="M267.5 26L185 84" stroke="#455968" stroke-width="3"/>
+<path d="M267.5 26L350 84" stroke="#455968" stroke-width="3"/>
+<path d="M185 84L185 142" stroke="#455968" stroke-width="3"/>
+<path d="M185 142L130 200" stroke="#455968" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M185 142L240 200" stroke="#455968" stroke-width="3"/>
+<path d="M130 200L130 258" stroke="#455968" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M130 258L130 316" stroke="#455968" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M130 316L130 374" stroke="#455968" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M350 84L350 142" stroke="#455968" stroke-width="3"/>
+<rect x="247.5" y="6" width="40" height="40" rx="20" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="267.5" y="32" font-size="16" fill="#455968" text-anchor="middle" font-weight="700">root</text>
+<rect x="165" y="64" width="40" height="40" rx="20" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="185" y="92" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="165" y="122" width="40" height="40" rx="20" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="185" y="150" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="110" y="180" width="40" height="40" rx="20" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="130" y="208" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">R</text>
+<rect x="110" y="238" width="40" height="40" rx="20" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="130" y="266" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">T</text>
+<rect x="110" y="296" width="40" height="40" rx="20" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="130" y="324" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">O</text>
+<rect x="105" y="349" width="50" height="50" rx="25" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="110" y="354" width="40" height="40" rx="20" fill="#fff" stroke="#455968" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="130" y="382" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">N</text>
+<rect x="215" y="175" width="50" height="50" rx="25" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="220" y="180" width="40" height="40" rx="20" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="240" y="208" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T</text>
+<rect x="330" y="64" width="40" height="40" rx="20" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="350" y="92" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="325" y="117" width="50" height="50" rx="25" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="330" y="122" width="40" height="40" rx="20" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="350" y="150" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">O</text>
+<path d="M480 190H590" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="535" y="170" font-size="19" fill="#79032b" text-anchor="middle" font-weight="700">remove</text>
+<path d="M867.5 26L785 84" stroke="#455968" stroke-width="3"/>
+<path d="M867.5 26L950 84" stroke="#455968" stroke-width="3"/>
+<path d="M785 84L785 142" stroke="#455968" stroke-width="3"/>
+<path d="M785 142L840 200" stroke="#455968" stroke-width="3"/>
+<path d="M950 84L950 142" stroke="#455968" stroke-width="3"/>
+<rect x="847.5" y="6" width="40" height="40" rx="20" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="867.5" y="32" font-size="16" fill="#455968" text-anchor="middle" font-weight="700">root</text>
+<rect x="765" y="64" width="40" height="40" rx="20" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="785" y="92" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="765" y="122" width="40" height="40" rx="20" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="785" y="150" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="815" y="175" width="50" height="50" rx="25" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="820" y="180" width="40" height="40" rx="20" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="840" y="208" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">T</text>
+<rect x="930" y="64" width="40" height="40" rx="20" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="950" y="92" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="925" y="117" width="50" height="50" rx="25" fill="#fff" stroke="#79032b" stroke-width="4"/>
+<rect x="930" y="122" width="40" height="40" rx="20" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="950" y="150" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">O</text>
+</svg>

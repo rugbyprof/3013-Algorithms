@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 216" width="1168" height="216" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Before the call or after it</title><desc id="d">Printing on the way in gives 1 2 3. Printing on the way back gives 3 2 1.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="216" fill="#fff"/>
+<rect x="300" y="82" width="110" height="56" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="355" y="118" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<text x="355" y="36" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">print 1</text>
+<text x="355" y="200" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">print 1</text>
+<path d="M355 48V78" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M355 180V142" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M410 98H526" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<path d="M530 122H414" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="530" y="82" width="110" height="56" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="585" y="118" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<text x="585" y="36" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">print 2</text>
+<text x="585" y="200" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">print 2</text>
+<path d="M585 48V78" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M585 180V142" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M640 98H756" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<path d="M760 122H644" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="760" y="82" width="110" height="56" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="815" y="118" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<text x="815" y="36" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">print 3</text>
+<text x="815" y="200" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">print 3</text>
+<path d="M815 48V78" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M815 180V142" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="60" y="36" font-size="22" fill="#182637" text-anchor="start" font-weight="700">Going in</text>
+<text x="60" y="200" font-size="22" fill="#182637" text-anchor="start" font-weight="700">Coming back</text>
+<text x="930" y="36" font-size="22" fill="#182637" text-anchor="start" font-weight="700">prints 1 2 3</text>
+<text x="930" y="200" font-size="22" fill="#182637" text-anchor="start" font-weight="700">prints 3 2 1</text>
+</svg>

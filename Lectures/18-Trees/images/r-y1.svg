@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 390" width="1168" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Where should Y go?</title><desc id="d">Y is outside every box. P1 would grow by 836, P2 would grow by 548, P3 would grow by 424, P4 would grow by 584.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="390" fill="#fff"/>
+<rect x="16" y="16" width="530" height="349.8" fill="#fff" stroke="#c4ced8" stroke-width="2"/>
+<rect x="34.2" y="34.2" width="143.79999999999998" height="143.79999999999998" fill="none" stroke="#79032b" stroke-width="2.5"/>
+<text x="184" y="52.2" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">P1</text>
+<rect x="331" y="44.8" width="186.2" height="90.8" fill="none" stroke="#79032b" stroke-width="2.5"/>
+<text x="523.2" y="62.8" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">P2</text>
+<rect x="172" y="203.79999999999998" width="122.6" height="133.2" fill="none" stroke="#79032b" stroke-width="2.5"/>
+<text x="300.59999999999997" y="221.79999999999998" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">P3</text>
+<rect x="341.59999999999997" y="193.2" width="154.4" height="154.4" fill="none" stroke="#79032b" stroke-width="2.5"/>
+<text x="502" y="211.2" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">P4</text>
+<rect x="37.2" y="47.8" width="63.599999999999994" height="53" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="69" y="81.3" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="122" y="37.2" width="53" height="84.8" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="148.5" y="86.6" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<rect x="58.4" y="132.6" width="74.2" height="42.4" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="95.5" y="160.79999999999998" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="334" y="47.8" width="74.2" height="42.4" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="371.09999999999997" y="76" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="440" y="69" width="74.2" height="63.599999999999994" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="477.09999999999997" y="107.8" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<rect x="175" y="206.79999999999998" width="74.2" height="53" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="212.1" y="240.29999999999998" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<rect x="206.79999999999998" y="281" width="84.8" height="53" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="249.2" y="314.5" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">G</text>
+<rect x="344.59999999999997" y="196.2" width="42.4" height="63.599999999999994" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="365.8" y="235" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">H</text>
+<rect x="408.2" y="249.2" width="84.8" height="42.4" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="450.59999999999997" y="277.4" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">I</text>
+<rect x="365.8" y="302.2" width="63.599999999999994" height="42.4" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="397.59999999999997" y="330.4" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">J</text>
+<rect x="445.3" y="307.5" width="37.1" height="31.799999999999997" fill="#dbe4ec" stroke="#182637" stroke-width="1.5"/>
+<text x="463.84999999999997" y="330.4" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">X</text>
+<rect x="291.59999999999997" y="153.79999999999998" width="31.799999999999997" height="31.799999999999997" fill="#ffc039" stroke="#182637" stroke-width="1.5"/>
+<text x="307.5" y="176.7" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">Y</text>
+<path d="M866.5 110L976 166" stroke="#455968" stroke-width="2.5"/>
+<path d="M832.5 110L852 166" stroke="#455968" stroke-width="2.5"/>
+<path d="M798.5 110L762 166" stroke="#455968" stroke-width="2.5"/>
+<path d="M764.5 110L655 166" stroke="#455968" stroke-width="2.5"/>
+<rect x="604" y="166" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="621" y="193" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<rect x="638" y="166" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="655" y="193" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<rect x="672" y="166" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="689" y="193" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<rect x="728" y="166" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="745" y="193" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="762" y="166" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="779" y="193" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<rect x="818" y="166" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="835" y="193" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<rect x="852" y="166" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="869" y="193" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">G</text>
+<rect x="908" y="166" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="925" y="193" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">H</text>
+<rect x="942" y="166" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="959" y="193" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">I</text>
+<rect x="976" y="166" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="993" y="193" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">J</text>
+<rect x="1010" y="166" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1027" y="193" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">X</text>
+<rect x="747.5" y="70" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="764.5" y="97" font-size="16" fill="#79032b" text-anchor="middle" font-weight="700">P1</text>
+<rect x="781.5" y="70" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="798.5" y="97" font-size="16" fill="#79032b" text-anchor="middle" font-weight="700">P2</text>
+<rect x="815.5" y="70" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="832.5" y="97" font-size="16" fill="#79032b" text-anchor="middle" font-weight="700">P3</text>
+<rect x="849.5" y="70" width="34" height="40" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="866.5" y="97" font-size="16" fill="#79032b" text-anchor="middle" font-weight="700">P4</text>
+<text x="604" y="300" font-size="20" fill="#182637" text-anchor="start" font-weight="700">Growth to hold Y:</text>
+<text x="640" y="340" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">P1  +836</text>
+<text x="770" y="340" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">P2  +548</text>
+<text x="900" y="340" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">P3  +424</text>
+<text x="1030" y="340" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">P4  +584</text>
+</svg>

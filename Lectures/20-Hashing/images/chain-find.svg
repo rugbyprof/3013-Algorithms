@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 390" width="592" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Looking for 28</title><desc id="d">The search goes through 10 and 19 before it gets to 28.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="592" height="390" fill="#fff"/>
+<text x="74" y="48" font-size="18" fill="#455968" text-anchor="end" font-weight="400">0</text>
+<rect x="90" y="22" width="50" height="38" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="74" y="86" font-size="18" fill="#455968" text-anchor="end" font-weight="400">1</text>
+<rect x="90" y="60" width="50" height="38" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<circle cx="115" cy="79" r="5" fill="#182637"/>
+<path d="M115 79H180" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<rect x="182" y="64" width="70" height="30" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="217" y="86" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">10</text>
+<path d="M252 79H292" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<rect x="294" y="64" width="70" height="30" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="329" y="86" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">19</text>
+<path d="M364 79H404" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<rect x="406" y="64" width="70" height="30" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="441" y="86" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">28</text>
+<text x="74" y="124" font-size="18" fill="#455968" text-anchor="end" font-weight="400">2</text>
+<rect x="90" y="98" width="50" height="38" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="74" y="162" font-size="18" fill="#455968" text-anchor="end" font-weight="400">3</text>
+<rect x="90" y="136" width="50" height="38" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="115" cy="155" r="5" fill="#182637"/>
+<path d="M115 155H180" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="182" y="140" width="70" height="30" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="217" y="162" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">12</text>
+<text x="74" y="200" font-size="18" fill="#455968" text-anchor="end" font-weight="400">4</text>
+<rect x="90" y="174" width="50" height="38" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="115" cy="193" r="5" fill="#182637"/>
+<path d="M115 193H180" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="182" y="178" width="70" height="30" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="217" y="200" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">13</text>
+<text x="74" y="238" font-size="18" fill="#455968" text-anchor="end" font-weight="400">5</text>
+<rect x="90" y="212" width="50" height="38" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="74" y="276" font-size="18" fill="#455968" text-anchor="end" font-weight="400">6</text>
+<rect x="90" y="250" width="50" height="38" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="74" y="314" font-size="18" fill="#455968" text-anchor="end" font-weight="400">7</text>
+<rect x="90" y="288" width="50" height="38" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="74" y="352" font-size="18" fill="#455968" text-anchor="end" font-weight="400">8</text>
+<rect x="90" y="326" width="50" height="38" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+</svg>

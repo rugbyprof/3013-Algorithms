@@ -8,13 +8,17 @@ description: Last in, first out: matching brackets, undo, and arithmetic.
 footer: CMPS 3013   /   Advanced Structures and Algorithms
 ---
 
-<!-- _class: title -->
+<!-- _class: cover -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](../images/cmps-3013-header-stacks-queues-dark.png)
+
+<!-- _class: title -->
+
 ### CMPS 3013 / STACKS AND QUEUES 1 OF 3
 
-# Stacks
+## Stacks
 
 You can only touch the top. Why would you want that?
 

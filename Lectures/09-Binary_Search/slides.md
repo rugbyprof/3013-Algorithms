@@ -12,11 +12,13 @@ footer: CMPS 3013   /   Advanced Structures and Algorithms
 <!-- _paginate: false -->
 <!-- _footer: "" -->
 
-![Midwestern State University, CMPS 3013, Advanced Structures and Algorithms](./images/cmps-3013-header-dark.png)
+![Midwestern State University, Advanced Structures and Algorithms, CMPS 3013](./images/cmps-3013-header-binary-search-dark.png)
 
-# Binary search
+<!-- _class: title -->
 
-How can three indices find 23 without reading every value?
+## Binary search
+
+How can three indices find a key without reading every value in a sorted array?
 
 <!-- Start with the question, then point to 9 as the first middle value. Explain that the visual sequence will keep the same target and array while the pointers move. -->
 
@@ -38,11 +40,11 @@ Linear search works on any sequence. Binary search earns its speed by requiring 
 
 For an ascending array, compare the target with `data[mid]`.
 
-| Comparison | What it proves | Next range |
-|---|---|---|
-| `target == data[mid]` | Found the target | Stop |
-| `target < data[mid]` | Target can only be left of `mid` | `high = mid - 1` |
-| `target > data[mid]` | Target can only be right of `mid` | `low = mid + 1` |
+| Comparison            | What it proves                    | Next range       |
+| --------------------- | --------------------------------- | ---------------- |
+| `target == data[mid]` | Found the target                  | Stop             |
+| `target < data[mid]`  | Target can only be left of `mid`  | `high = mid - 1` |
+| `target > data[mid]`  | Target can only be right of `mid` | `low = mid + 1`  |
 
 > Without sorted order, a middle comparison cannot rule out either half.
 
@@ -139,11 +141,11 @@ int binary_search(const std::vector<int>& data, int target) {
 
 Search for **14** in the same array. The comparisons visit 9, 17, and 13.
 
-| After comparing | Update | Candidate indices |
-|---|---|---|
-| 9 | `low = 5` | 5–9 |
-| 17 | `high = 6` | 5–6 |
-| 13 | `low = 7` | none |
+| After comparing | Update     | Candidate indices |
+| --------------- | ---------- | ----------------- |
+| 9               | `low = 5`  | 5–9               |
+| 17              | `high = 6` | 5–6               |
+| 13              | `low = 7`  | none              |
 
 Because `low = 7` and `high = 6`, the loop ends and returns `-1`.
 
@@ -153,12 +155,12 @@ Because `low = 7` and `high = 6`, the loop ends and returns `-1`.
 
 ## Each comparison halves the candidate range
 
-| Array size | At most about this many comparisons |
-|---:|---:|
-| 16 | 4 |
-| 1,024 | 10 |
-| 1,048,576 | 20 |
-| 1,073,741,824 | 30 |
+|    Array size | At most about this many comparisons |
+| ------------: | ----------------------------------: |
+|            16 |                                   4 |
+|         1,024 |                                  10 |
+|     1,048,576 |                                  20 |
+| 1,073,741,824 |                                  30 |
 
 Binary search takes **O(log n)** comparisons in the worst case.
 
@@ -180,11 +182,11 @@ Binary search relies on indexed access to `data[mid]`.
 
 ## Sorting changes the total cost
 
-| Situation | Good first choice |
-|---|---|
-| One search in unsorted data | Linear search |
-| Many searches in mostly fixed data | Sort once, then binary search |
-| Frequent inserts and searches | Consider a balanced tree or heap, depending on the operation |
+| Situation                          | Good first choice                                            |
+| ---------------------------------- | ------------------------------------------------------------ |
+| One search in unsorted data        | Linear search                                                |
+| Many searches in mostly fixed data | Sort once, then binary search                                |
+| Frequent inserts and searches      | Consider a balanced tree or heap, depending on the operation |
 
 Sorting unsorted data costs time. Binary search pays off when later searches can reuse that order.
 
@@ -196,11 +198,11 @@ Sorting unsorted data costs time. Binary search pays off when later searches can
 
 The basic algorithm returns **an** matching index. With duplicates, that might not be the first or last copy.
 
-| Need | Keep searching after a match toward |
-|---|---|
-| First occurrence | the left |
-| Last occurrence | the right |
-| Insertion point | the first value not less than the target |
+| Need             | Keep searching after a match toward      |
+| ---------------- | ---------------------------------------- |
+| First occurrence | the left                                 |
+| Last occurrence  | the right                                |
+| Insertion point  | the first value not less than the target |
 
 The boundary update changes, but the sorted-range invariant stays the same.
 

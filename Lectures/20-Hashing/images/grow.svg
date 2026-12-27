@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 470" width="1168" height="470" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Growing from 5 slots to 11</title><desc id="d">With 5 slots, 31 makes six keys. With 11 slots, almost every key is in a different place, and no slot has more than one.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="470" fill="#fff"/>
+<text x="74" y="158" font-size="18" fill="#455968" text-anchor="end" font-weight="400">0</text>
+<rect x="90" y="130" width="50" height="42" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="115" cy="151" r="5" fill="#182637"/>
+<path d="M115 151H180" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="182" y="134" width="70" height="34" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="217" y="158" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">25</text>
+<text x="74" y="200" font-size="18" fill="#455968" text-anchor="end" font-weight="400">1</text>
+<rect x="90" y="172" width="50" height="42" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="115" cy="193" r="5" fill="#182637"/>
+<path d="M115 193H180" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="182" y="176" width="70" height="34" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="217" y="200" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">11</text>
+<path d="M252 193H292" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="294" y="176" width="70" height="34" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="329" y="200" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">31</text>
+<text x="74" y="242" font-size="18" fill="#455968" text-anchor="end" font-weight="400">2</text>
+<rect x="90" y="214" width="50" height="42" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="74" y="284" font-size="18" fill="#455968" text-anchor="end" font-weight="400">3</text>
+<rect x="90" y="256" width="50" height="42" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="115" cy="277" r="5" fill="#182637"/>
+<path d="M115 277H180" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="182" y="260" width="70" height="34" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="217" y="284" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">13</text>
+<path d="M252 277H292" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="294" y="260" width="70" height="34" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="329" y="284" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">18</text>
+<text x="74" y="326" font-size="18" fill="#455968" text-anchor="end" font-weight="400">4</text>
+<rect x="90" y="298" width="50" height="42" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="115" cy="319" r="5" fill="#182637"/>
+<path d="M115 319H180" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="182" y="302" width="70" height="34" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="217" y="326" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">19</text>
+<path d="M500 235H640" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="570" y="212" font-size="19" fill="#79032b" text-anchor="middle" font-weight="700">hash them again</text>
+<text x="744" y="46.5" font-size="18" fill="#455968" text-anchor="end" font-weight="400">0</text>
+<rect x="760" y="20" width="50" height="39" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="785" cy="39.5" r="5" fill="#182637"/>
+<path d="M785 39.5H850" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="852" y="24" width="70" height="31" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="887" y="46.5" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">11</text>
+<text x="744" y="85.5" font-size="18" fill="#455968" text-anchor="end" font-weight="400">1</text>
+<rect x="760" y="59" width="50" height="39" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="744" y="124.5" font-size="18" fill="#455968" text-anchor="end" font-weight="400">2</text>
+<rect x="760" y="98" width="50" height="39" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="785" cy="117.5" r="5" fill="#182637"/>
+<path d="M785 117.5H850" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="852" y="102" width="70" height="31" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="887" y="124.5" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">13</text>
+<text x="744" y="163.5" font-size="18" fill="#455968" text-anchor="end" font-weight="400">3</text>
+<rect x="760" y="137" width="50" height="39" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="785" cy="156.5" r="5" fill="#182637"/>
+<path d="M785 156.5H850" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="852" y="141" width="70" height="31" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="887" y="163.5" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">25</text>
+<text x="744" y="202.5" font-size="18" fill="#455968" text-anchor="end" font-weight="400">4</text>
+<rect x="760" y="176" width="50" height="39" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="744" y="241.5" font-size="18" fill="#455968" text-anchor="end" font-weight="400">5</text>
+<rect x="760" y="215" width="50" height="39" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="744" y="280.5" font-size="18" fill="#455968" text-anchor="end" font-weight="400">6</text>
+<rect x="760" y="254" width="50" height="39" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="744" y="319.5" font-size="18" fill="#455968" text-anchor="end" font-weight="400">7</text>
+<rect x="760" y="293" width="50" height="39" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="785" cy="312.5" r="5" fill="#182637"/>
+<path d="M785 312.5H850" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="852" y="297" width="70" height="31" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="887" y="319.5" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">18</text>
+<text x="744" y="358.5" font-size="18" fill="#455968" text-anchor="end" font-weight="400">8</text>
+<rect x="760" y="332" width="50" height="39" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="785" cy="351.5" r="5" fill="#182637"/>
+<path d="M785 351.5H850" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="852" y="336" width="70" height="31" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="887" y="358.5" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">19</text>
+<text x="744" y="397.5" font-size="18" fill="#455968" text-anchor="end" font-weight="400">9</text>
+<rect x="760" y="371" width="50" height="39" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<circle cx="785" cy="390.5" r="5" fill="#182637"/>
+<path d="M785 390.5H850" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<rect x="852" y="375" width="70" height="31" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="887" y="397.5" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">31</text>
+<text x="744" y="436.5" font-size="18" fill="#455968" text-anchor="end" font-weight="400">10</text>
+<rect x="760" y="410" width="50" height="39" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+</svg>

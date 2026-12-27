@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 390" width="592" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Inserting 40</title><desc id="d">Four keys are one too many.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="592" height="390" fill="#fff"/>
+<rect x="123" y="143" width="190" height="58" rx="9" fill="none" stroke="#79032b" stroke-width="4"/>
+<rect x="130" y="150" width="44" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="152" y="179" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">10</text>
+<rect x="174" y="150" width="44" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="196" y="179" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">20</text>
+<rect x="218" y="150" width="44" height="44" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="240" y="179" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">30</text>
+<rect x="262" y="150" width="44" height="44" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="284" y="179" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">40</text>
+</svg>

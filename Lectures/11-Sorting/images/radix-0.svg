@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 270" width="1168" height="270" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Eight numbers</title><desc id="d">Start: 437 052 318 254 417 058 312 234.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="270" fill="#fff"/>
+<text x="60" y="38" font-size="21" fill="#79032b" text-anchor="start" font-weight="700">Start</text>
+<rect x="220" y="6" width="104" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="252" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<text x="272" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<text x="292" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<rect x="324" y="6" width="104" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="356" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">0</text>
+<text x="376" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<text x="396" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="428" y="6" width="104" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="460" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<text x="480" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<text x="500" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<rect x="532" y="6" width="104" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="564" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<text x="584" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<text x="604" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<rect x="636" y="6" width="104" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="668" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<text x="688" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<text x="708" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">7</text>
+<rect x="740" y="6" width="104" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="772" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">0</text>
+<text x="792" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<text x="812" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<rect x="844" y="6" width="104" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="876" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<text x="896" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<text x="916" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="948" y="6" width="104" height="50" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="980" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<text x="1000" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<text x="1020" y="40" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 330" width="1168" height="330" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Joining two groups</title><desc id="d">A is the parent of D, and D is the parent of F. C is the parent of E. After joining them, C points to A.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="330" fill="#fff"/>
+<text x="40" y="34" font-size="21" fill="#79032b" text-anchor="start" font-weight="700">Two groups</text>
+<path d="M116.05694564217319 157.06150622546687L152.79612966910014 104.57695761557122" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<path d="M223.9430543578268 157.06150622546687L187.20387033089986 104.57695761557122" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<path d="M100 252L100 210" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="170" cy="80" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="170" y="88" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="100" cy="180" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="100" y="188" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<circle cx="240" cy="180" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="240" y="188" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="100" cy="280" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="100" y="288" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<path d="M400 152L400 110" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="400" cy="80" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="400" y="88" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="400" cy="180" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="400" y="188" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<path d="M500 170H620" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="560" y="150" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">join</text>
+<text x="690" y="34" font-size="21" fill="#79032b" text-anchor="start" font-weight="700">One group, and its name is A</text>
+<path d="M761.5101958287265 162.07483680939455L836.9533616120788 99.2055319899344" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<path d="M860 152L860 110" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<path d="M740 252L740 210" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<path d="M958.4898041712735 162.07483680939455L883.0466383879212 99.2055319899344" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M980 252L980 210" fill="none" stroke="#455968" stroke-width="3" marker-end="url(#g)"/>
+<circle cx="860" cy="80" r="28" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="860" y="88" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<circle cx="740" cy="180" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="740" y="188" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<circle cx="860" cy="180" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="860" y="188" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<circle cx="980" cy="180" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="980" y="188" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<circle cx="740" cy="280" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="740" y="288" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<circle cx="980" cy="280" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="980" y="288" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+</svg>

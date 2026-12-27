@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 390" width="1168" height="390" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The same graph, two ways</title><desc id="d">Breadth-first visits A, B, D, C, E, F. Depth-first visits A, B, C, E, D, F.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="390" fill="#fff"/>
+<text x="20" y="28" font-size="23" fill="#79032b" text-anchor="start" font-weight="700">Breadth-first: A B D C E F</text>
+<path d="M80.56541871832665 126.18437639040881L207.93458128167333 106.31562360959119" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M61.44644941082274 157.16379947547324L105.25355058917725 293.83620052452676" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M263.29465953632405 106.12381294036173L399.3053404636759 126.37618705963827" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M247.8152754153061 127.1949805820171L301.68472458469387 238.30501941798292" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M408.86118926932687 151.83034329955373L332.0388107306731 242.16965670044627" stroke="#c4ced8" stroke-width="3" fill="none"/>
+<path d="M140.72875611494254 312.8291399372727L286.97124388505745 271.1708600627273" stroke="#c4ced8" stroke-width="3" fill="none"/>
+<path d="M340.054925886614 273.49599178999904L461.74507411338595 320.00400821000096" stroke="#79032b" stroke-width="7" fill="none"/>
+<circle cx="52.9" cy="130.5" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="52.9" y="138.5" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<text x="52.9" y="93.5" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">1</text>
+<circle cx="235.6" cy="102" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="235.6" y="110" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<text x="235.6" y="65" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">2</text>
+<circle cx="427" cy="130.5" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="427" y="138.5" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<text x="427" y="93.5" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">4</text>
+<circle cx="113.8" cy="320.5" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="113.8" y="328.5" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<text x="113.8" y="371.5" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">3</text>
+<circle cx="313.9" cy="263.5" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="313.9" y="271.5" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<text x="313.9" y="226.5" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">5</text>
+<circle cx="487.9" cy="330" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="487.9" y="338" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<text x="487.9" y="293" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">6</text>
+<text x="620" y="28" font-size="23" fill="#79032b" text-anchor="start" font-weight="700">Depth-first: A B C E D F</text>
+<path d="M680.5654187183267 126.18437639040881L807.9345812816733 106.31562360959119" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M661.4464494108228 157.16379947547324L705.2535505891772 293.83620052452676" stroke="#c4ced8" stroke-width="3" fill="none"/>
+<path d="M863.294659536324 106.12381294036173L999.305340463676 126.37618705963827" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M847.8152754153061 127.1949805820171L901.6847245846939 238.30501941798292" stroke="#c4ced8" stroke-width="3" fill="none"/>
+<path d="M1008.8611892693268 151.83034329955373L932.0388107306732 242.16965670044627" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M740.7287561149425 312.8291399372727L886.9712438850574 271.1708600627273" stroke="#79032b" stroke-width="7" fill="none"/>
+<path d="M940.054925886614 273.49599178999904L1061.7450741133862 320.00400821000096" stroke="#79032b" stroke-width="7" fill="none"/>
+<circle cx="652.9" cy="130.5" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="652.9" y="138.5" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<text x="652.9" y="93.5" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">1</text>
+<circle cx="835.6" cy="102" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="835.6" y="110" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<text x="835.6" y="65" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">2</text>
+<circle cx="1027" cy="130.5" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="1027" y="138.5" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">C</text>
+<text x="1027" y="93.5" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">3</text>
+<circle cx="713.8" cy="320.5" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="713.8" y="328.5" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<text x="713.8" y="371.5" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">5</text>
+<circle cx="913.9" cy="263.5" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="913.9" y="271.5" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<text x="913.9" y="226.5" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">4</text>
+<circle cx="1087.9" cy="330" r="28" fill="#fff" stroke="#182637" stroke-width="2.5"/>
+<text x="1087.9" y="338" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">F</text>
+<text x="1087.9" y="293" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">6</text>
+</svg>

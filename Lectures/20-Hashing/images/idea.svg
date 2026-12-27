@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 300" width="1168" height="300" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">From a key to a slot</title><desc id="d">The key 13 goes into the hash function, 13 mod 5, which gives 3. So 13 is stored in slot 3 of an array.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="300" fill="#fff"/>
+<rect x="60" y="110" width="110" height="62" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="115" y="150" font-size="26" fill="#182637" text-anchor="middle" font-weight="700">13</text>
+<text x="115" y="205" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">key</text>
+<path d="M178 141H288" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<rect x="296" y="96" width="210" height="90" rx="45" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="401" y="150" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">13 mod 5</text>
+<text x="401" y="220" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">hash function</text>
+<path d="M514 141C570 141 560 40 640 40H961V104" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="800" y="27" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">slot 3</text>
+<rect x="640" y="110" width="92" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="686" y="197" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">0</text>
+<rect x="732" y="110" width="92" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="778" y="197" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">1</text>
+<rect x="824" y="110" width="92" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="870" y="197" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">2</text>
+<rect x="916" y="110" width="92" height="62" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="962" y="150" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">13</text>
+<text x="962" y="197" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">3</text>
+<rect x="1008" y="110" width="92" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="1054" y="197" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">4</text>
+</svg>
