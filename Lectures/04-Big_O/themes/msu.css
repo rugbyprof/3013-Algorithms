@@ -32,7 +32,7 @@ section pre { font-size:25px; line-height:1.35; padding:20px 24px; background:#f
 section code { font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace; }
 section footer, section::after {position:absolute; bottom:21px; color:var(--gray); font:600 17px/1.2 Arial,sans-serif; letter-spacing:.035em; }
 section footer {left:56px;}
-section::after {right:56px;}
+section::after {right:56px; content:attr(data-marpit-pagination) " / " attr(data-marpit-pagination-total);}
 section table { display:table; width:100%; font-size:26px; margin:15px 0 24px; border-collapse:collapse; }
 section table th, section table td { border:0; padding:15px 16px; text-align:left; }
 section table th { background:var(--ink); color:white; font-size:23px; }

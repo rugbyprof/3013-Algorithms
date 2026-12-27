@@ -360,7 +360,7 @@ int mystery(Node *p) {
 
 ---
 
-<!-- _class:  -->
+<!-- _class: dark -->
 
 ## What to Remember
 
