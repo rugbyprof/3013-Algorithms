@@ -451,7 +451,7 @@ Pop 14 and 20. **One number is left, and that's the answer.**
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - A stack fits when the **newest** thing has to be finished first.
 - Brackets, undo, and function calls are all **nested**, so they all use one.
@@ -461,3 +461,15 @@ Pop 14 and 20. **One number is left, and that's the answer.**
 Next: the other end of the line.
 
 <!-- If time is short, skip the conversion to postfix and keep the evaluation. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

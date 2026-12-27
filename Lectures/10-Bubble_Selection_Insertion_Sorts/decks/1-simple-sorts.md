@@ -391,6 +391,21 @@ For **[4, 2, 5, 1, 3]**:
 
 ---
 
+<!-- _class: dark -->
+
+## What to Remember
+
+- **Bubble Sort** swaps neighbors, and can stop early if a pass makes no swaps.
+- **Selection Sort** makes at most n − 1 swaps, but always does every comparison.
+- **Insertion Sort** is quick when the data is **nearly sorted**.
+- All three are **Θ(n²)** in the worst case. Only Selection Sort isn't **stable**.
+
+Next: **merge sort and quicksort**, which split the problem in half.
+
+<!-- This is about the versions in this lesson. Bubble Sort can stop early only because of the swapped flag. -->
+
+---
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->

@@ -226,7 +226,9 @@ Search for **31** in:
 
 ---
 
-## Takeaways
+<!-- _class: dark -->
+
+## What to Remember
 
 - Binary search needs sorted data and efficient indexed access.
 - Compare the target with the middle value, then keep only one half.

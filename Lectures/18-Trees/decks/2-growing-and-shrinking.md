@@ -278,7 +278,7 @@ Use **order 3**, so at most 2 keys in a node.
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Too full: **split**, and move the middle key up.
 - Too empty: **borrow** through the parent, or **join**.
@@ -288,3 +288,15 @@ Use **order 3**, so at most 2 keys in a node.
 Next: what if your data isn't a line of numbers, but a **map**?
 
 <!-- Ask why the leaves are always level. If they can answer that, they understand it. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

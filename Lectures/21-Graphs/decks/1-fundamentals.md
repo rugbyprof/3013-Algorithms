@@ -341,6 +341,19 @@ E → F is the last one. Every edge leaves one vertex and enters one, so both to
 
 ---
 
+<!-- _class: dark -->
+
+## What to Remember
+
+- A graph is a set of **vertices** and a set of **edges**.
+- **Order** is the number of vertices, and **size** is the number of edges.
+- The degrees add up to **2|E|**, so the sum is always even.
+- In a directed graph, the in-degrees and the out-degrees each add up to **|E|**.
+
+<!-- Quick check: can a graph have exactly one vertex with an odd degree? No, because the sum has to be even. -->
+
+---
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->

@@ -479,6 +479,19 @@ A **self-loop** connects a vertex to itself. It adds **2** to the degree, one fo
 
 ---
 
+<!-- _class: dark -->
+
+## What to Remember
+
+- Edges can have a **direction**, a **weight**, both, or neither.
+- A **DAG** is directed and has no cycles, so its vertices can be put in order.
+- A **bipartite** graph has two groups, and every edge goes between them.
+- **Density** compares the edges you have with the most you could have, and it affects which algorithm is faster.
+
+<!-- One graph can be several of these at once. Ask for a graph that is directed, weighted, and acyclic. -->
+
+---
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->

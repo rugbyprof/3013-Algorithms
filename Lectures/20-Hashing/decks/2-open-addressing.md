@@ -261,7 +261,7 @@ Use **7** slots, key mod 7, and **linear probing**. Insert **9, 16, 4, 23, 11, 5
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - If a slot is taken, **probe** for another. A search stops at an **empty** slot.
 - Linear probing makes **clusters**. Quadratic and double hashing spread out.
@@ -271,3 +271,15 @@ Use **7** slots, key mod 7, and **linear probing**. Insert **9, 16, 4, 23, 11, 5
 Next: what makes a **hash function** good?
 
 <!-- If you only have one day, skip to the slide about table sizes in the next deck, and leave the rest for reading. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

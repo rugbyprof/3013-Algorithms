@@ -269,7 +269,7 @@ void f(int n) {
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - A **base case**, and a step that gets **closer** to it.
 - Every call has its own variables, and **waits** for the one it made.
@@ -279,3 +279,15 @@ void f(int n) {
 Next: what does all that waiting cost?
 
 <!-- If time is short, this deck and the first half of the next one are enough for binary search and the sorts. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

@@ -258,7 +258,7 @@ Use the first map, with P1 to P4:
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Store **boxes around boxes**.
 - Search every child whose box **touches** the window.
@@ -268,3 +268,15 @@ Use the first map, with P1 to P4:
 Next: **tries**. The path through the tree spells the word.
 
 <!-- Good last question: B-tree or R-tree, for phone numbers, for bus stops, for dates? B, R, B. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

@@ -276,7 +276,7 @@ Use **7** slots, key mod 7, and chaining. Insert **9, 16, 4, 23, 11, 5**.
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - A **hash function** turns a key into a slot.
 - **Collisions** always happen. Chaining keeps a list in each slot.
@@ -286,3 +286,15 @@ Use **7** slots, key mod 7, and chaining. Insert **9, 16, 4, 23, 11, 5**.
 Next: what if we don't want any lists?
 
 <!-- Quick check: why can't a hash table give you the smallest key quickly? Because the slots have nothing to do with the order. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

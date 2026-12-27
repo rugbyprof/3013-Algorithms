@@ -255,7 +255,7 @@ A queue adds at the back and removes from the **front**. In an array, does that 
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - To grow, get a bigger block and **copy**.
 - Doubling makes adding **amortized O(1)**. Growing by one doesn't.
@@ -265,3 +265,15 @@ A queue adds at the back and removes from the **front**. In an array, does that 
 Next: **Big O**, and how to count work properly.
 
 <!-- The first program is a stack that grows, using several different rules. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

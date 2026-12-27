@@ -574,6 +574,22 @@ void insert_node_(FibNode *node, FibNode *root) {
 
 ---
 
+<!-- _class: dark -->
+
+## What to Remember
+
+- Be **lazy**: insert and merge just add to the root list.
+- **extractMin** cleans up, until every root has a different degree.
+- **decreaseKey** cuts a node loose. A node that loses a second child is cut too.
+- Amortized: extractMin is **O(log n)**, and the others are **O(1)**.
+- A better Big O doesn't always mean a **faster program**.
+
+Next: **binary search trees**.
+
+<!-- The others are insert, merge, findMin, and decreaseKey. Removing any node uses extractMin, so it is O(log n) amortized too. -->
+
+---
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->

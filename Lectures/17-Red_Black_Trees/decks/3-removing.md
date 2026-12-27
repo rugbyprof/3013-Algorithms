@@ -191,7 +191,7 @@ For each tree, remove the key. Which case is it, and what do you get?
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Taking out a **red** node breaks nothing.
 - Taking out a **black** one leaves a path short. Borrow a red from the sibling's side, or move the problem up.
@@ -199,3 +199,15 @@ For each tree, remove the key. Which case is it, and what do you get?
 - This is what's inside `std::set` and `std::map`.
 
 <!-- The older worksheet, handouts/worksheet.md, has two trees with inserts and removals. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

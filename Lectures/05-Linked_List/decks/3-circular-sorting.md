@@ -397,7 +397,7 @@ Merge sort suits a list, but it still has to **hop from node to node**. Copying 
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - In a circular list, stop when you're **back where you started**.
 - **Slow and fast** pointers find a circle, or the middle.
@@ -407,3 +407,15 @@ Merge sort suits a list, but it still has to **hop from node to node**. Copying 
 Next: **stacks and queues**, built from what you know now.
 
 <!-- This week's worksheet covers all three decks, plus stacks and queues. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

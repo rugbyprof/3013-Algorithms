@@ -289,7 +289,7 @@ It's dependable: no input makes it slow. The price is the second array.
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Merging two sorted halves is **O(n)**.
 - log n levels, n work on each: **O(n log n)**, always.
@@ -299,3 +299,15 @@ It's dependable: no input makes it slow. The price is the second array.
 Next: what if we did the work **before** them?
 
 <!-- That's quicksort. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

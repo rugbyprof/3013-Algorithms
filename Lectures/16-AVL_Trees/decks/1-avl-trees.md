@@ -507,6 +507,22 @@ BF(50) is −2 and BF(20) is +1. This is a left-right case.
 
 ---
 
+<!-- _class: dark -->
+
+## What to Remember
+
+- At **every** node, the two heights differ by at most **1**.
+- A rotation changes links, but the **inorder** sequence stays the same.
+- A straight line (LL, RR) takes **one** rotation. A bend (LR, RL) takes **two**.
+- Repair the **lowest** unbalanced node first.
+- The height stays **O(log n)**, whatever the insertion order.
+
+Next: **red-black trees**, which use colors to stay short.
+
+<!-- After an insert, one repair is enough. After a removal, there may be more than one on the way up. -->
+
+---
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->

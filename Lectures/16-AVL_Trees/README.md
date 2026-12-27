@@ -42,7 +42,7 @@ By the end of the lesson you should be able to calculate a balance factor, choos
 | 27–31 | [Complexity](#why-height-is-logarithmic), [lab](#run-the-lab) and [Graphviz](#reading-the-graphviz-files) | Where does the implementation spend its time? |
 | 32–33 | [Practice](#check-your-understanding) | Can you defend every link after an LR repair? |
 
-Download the folder and open `decks/1-avl-trees.html` in a browser for offline presentation. Use the arrow keys to advance. The PDF works well for GitHub viewing and omits presenter comments. The last slide contains the practice solution.
+Download the folder and open `decks/1-avl-trees.html` in a browser for offline presentation. Use the arrow keys to advance. The PDF works well for GitHub viewing and omits presenter comments. The practice solution is on the slide after the problem.
 
 ## Two invariants
 

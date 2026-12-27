@@ -193,7 +193,7 @@ This tree has 34 keys, and we'll look in only **three** nodes.
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - One node is one **disk page**.
 - Lots of children means very few **levels**.
@@ -203,3 +203,15 @@ This tree has 34 keys, and we'll look in only **three** nodes.
 Next: how do you add keys and keep all of the leaves level?
 
 <!-- If this is all you have time for, tell them that databases and file systems are built on this. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

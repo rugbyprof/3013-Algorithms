@@ -247,7 +247,7 @@ The trie holds **TEN, TEA, TO, TEAM, IN, INN, I**
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Autocomplete: **walk**, then **collect**.
 - Visiting in preorder, A to Z, gives **alphabetical** order.
@@ -257,3 +257,15 @@ The trie holds **TEN, TEA, TO, TEAM, IN, INN, I**
 Next: what does all of this **cost**?
 
 <!-- The next deck has a surprise in it, so do not promise that a trie is always the fastest. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

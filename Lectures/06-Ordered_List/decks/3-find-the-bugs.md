@@ -244,7 +244,7 @@ When it passes, compare it with [ordered_list.hpp](../examples/ordered_list.hpp)
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - The right answer on one input doesn't mean the program is **right**.
 - Test the **read**, not `eof()`.
@@ -254,3 +254,15 @@ When it passes, compare it with [ordered_list.hpp](../examples/ordered_list.hpp)
 Next: **stacks and queues**.
 
 <!-- Ask everyone to name one test they'll add to their own first program. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

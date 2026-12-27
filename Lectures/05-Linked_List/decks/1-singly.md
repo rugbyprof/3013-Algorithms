@@ -362,7 +362,7 @@ int mystery(Node *p) {
 
 <!-- _class:  -->
 
-## What to remember
+## What to Remember
 
 - Removing needs the node **before**, so walk with two pointers.
 - To reverse, **save the next node** before you turn a link around.
@@ -372,3 +372,15 @@ int mystery(Node *p) {
 Next: nodes that can also look **backward**.
 
 <!-- If time is short, move the copying slides to the day you introduce the first program. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

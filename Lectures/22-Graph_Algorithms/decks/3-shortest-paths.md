@@ -309,7 +309,7 @@ Edges, no arrows: PQ 4, PR 1, QR 2, QS 5, RS 8, ST 3, RT 9
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Take the **closest** vertex that isn't done. Then check its edges.
 - Follow **previous** backward to get the path.
@@ -319,4 +319,16 @@ Edges, no arrows: PQ 4, PR 1, QR 2, QS 5, RS 8, ST 3, RT 9
 
 Next: **compression**, where a greedy algorithm builds a tree from letters.
 
-<!-- Worksheet: Dijkstras_Worksheet.pdf, with boxes for the distances and the previous vertices. -->
+<!-- Worksheet: handouts/dijkstra-worksheet.pdf, with boxes for the distances and the previous vertices. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

@@ -343,7 +343,7 @@ On average, that's **O(n)**. What if they all land in the **same** bucket?
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Comparison sorts need about **n log n** comparisons. That's **proven**.
 - Counting sort: **O(n + k)**, for small ranges.
@@ -351,3 +351,15 @@ On average, that's **O(n)**. What if they all land in the **same** bucket?
 - To beat the limit, you have to **know something** about the data.
 
 <!-- This is the end of unit 1. A good review question: for each sort, what input makes it slow? -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

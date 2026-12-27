@@ -290,7 +290,7 @@ Which one would you use, and why?
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - The container decides **who goes next**.
 - Queue: spreads out, finds the **shortest** path. Stack: goes deep, and **backtracks**.
@@ -300,3 +300,15 @@ Which one would you use, and why?
 Next: **recursion**, where the language keeps the stack for you.
 
 <!-- To lead into recursion: the maze search with a stack can be written with no stack at all, if the function calls itself. Ask them where the stack went. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

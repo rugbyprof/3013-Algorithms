@@ -375,7 +375,7 @@ Edges: PQ 4, PR 1, QR 2, QS 5, RS 8, ST 3, RT 9
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - A spanning tree has **V − 1** edges and no cycles.
 - **Kruskal**: lightest edge first, and skip it if it makes a cycle.
@@ -384,4 +384,16 @@ Edges: PQ 4, PR 1, QR 2, QS 5, RS 8, ST 3, RT 9
 
 Next: the cheapest way from **one place to another**.
 
-<!-- Worksheet: Prims_Kruskels_Worksheet.pdf. -->
+<!-- Worksheet: handouts/prim-kruskal-worksheet.pdf. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

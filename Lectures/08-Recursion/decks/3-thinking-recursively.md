@@ -350,7 +350,7 @@ For each one: what's the smallest problem, and how do you use the smaller answer
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Use recursion when the problem is **made of smaller copies** of itself.
 - Trust the smaller call, and most of the code disappears.
@@ -360,3 +360,15 @@ For each one: what's the smallest problem, and how do you use the smaller answer
 Next: **binary search**, which throws away half every time.
 
 <!-- Come back to this deck when you start trees in unit 2. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

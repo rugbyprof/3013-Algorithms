@@ -165,7 +165,7 @@ We can't choose the order that data arrives in. But we can **change the shape** 
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - The cost is the **height**, and the height depends on the **insertion order**.
 - Shuffled: about **twice** the shortest. Sorted: a **chain**.
@@ -175,3 +175,15 @@ We can't choose the order that data arrives in. But we can **change the shape** 
 Next: **AVL trees**, which keep themselves short.
 
 <!-- Go straight on to lecture 16 if there's time. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

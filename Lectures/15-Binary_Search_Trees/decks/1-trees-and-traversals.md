@@ -294,7 +294,7 @@ Insert these into an empty tree, in this order. Smaller goes left, and larger go
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - A tree is a root with a left subtree and a right subtree, and each of those is a **tree** too.
 - Height h holds at most **2ʰ − 1** nodes.
@@ -304,3 +304,15 @@ Insert these into an empty tree, in this order. Smaller goes left, and larger go
 Next: how to **find, insert, and delete**.
 
 <!-- If there's time, run make run and look at Part 1. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

@@ -312,7 +312,7 @@ On average, a random item walks **half** of the list so far. That adds up to abo
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Keep the rule true: every node **≤** the next one.
 - Stop at the first item that comes **after** the new one.
@@ -322,3 +322,15 @@ On average, a random item walks **half** of the list so far. That adds up to abo
 Next: what do we **get** for all that work?
 
 <!-- If time is short, skip the pointer to a pointer slides. Nothing later depends on them. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

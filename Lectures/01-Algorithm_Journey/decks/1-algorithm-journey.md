@@ -361,6 +361,21 @@ Start at the chosen location. Use a queue to visit locations by distance. Record
 
 ---
 
+<!-- _class: dark -->
+
+## What to Remember
+
+- Choose a structure by the **operation you need to be cheap**.
+- A stack takes the newest, a queue the oldest, and a priority queue the **smallest**.
+- An array gives direct access by position. A linked list makes **local changes** cheap.
+- A cost depends on what you **already have**, such as an index or a pointer.
+
+Next: **stack memory and heap memory**, where these structures live.
+
+<!-- Ask each student to name one operation and the structure that makes it cheap. -->
+
+---
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->

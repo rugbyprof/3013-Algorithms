@@ -272,7 +272,7 @@ Draw the tree, with colors, after each insert.
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - New nodes are **red**.
 - Red uncle: change **colors**, and move up.
@@ -281,4 +281,16 @@ Draw the tree, with colors, after each insert.
 
 Next: removing, which is harder.
 
-<!-- The handout, 02-RB_Tree_Insertion_Handout.md, has four single inserts and makes a good in-class exercise here. -->
+<!-- The handout, handouts/insertion-handout.md, has four single inserts and makes a good in-class exercise here. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

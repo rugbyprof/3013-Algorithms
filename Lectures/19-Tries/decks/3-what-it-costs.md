@@ -195,7 +195,7 @@ The older `find_the_bugs.cpp` has three of these. Can you find them?
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Time: **O(L)**, whatever the number of words.
 - Memory: up to one node per letter, **times the size of the alphabet**.
@@ -205,3 +205,15 @@ The older `find_the_bugs.cpp` has three of these. Can you find them?
 Next: **hash tables**. No order at all, and that's the point.
 
 <!-- B-trees, from the last lesson, go the other way: many keys in each node, on purpose. The next folder has hash tables, which won the exact lookups in this deck. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

@@ -297,7 +297,7 @@ A ring has 6 slots, `front` is 4, and `count` is 3.
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Move the **front**, not the items.
 - `% capacity` wraps around, and a **count** tells empty from full.
@@ -307,3 +307,15 @@ A ring has 6 slots, `front` is 4, and `count` is 3.
 Next: swap the container in a program, and see what happens.
 
 <!-- The third deck puts both of them to work. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

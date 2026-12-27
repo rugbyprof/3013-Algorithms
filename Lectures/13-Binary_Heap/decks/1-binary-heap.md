@@ -462,7 +462,9 @@ Start with this min-heap array, using one-based indices:
 
 ---
 
-## Takeaways
+<!-- _class: dark -->
+
+## What to Remember
 
 - A binary heap is a **complete** binary tree stored compactly in an array.
 - `top` is O(1); `push` and `extract_min` repair one root-to-leaf path in O(log n).

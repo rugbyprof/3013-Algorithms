@@ -271,7 +271,7 @@ Two sorted lists:
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Order lets you **stop early**, but searching is still O(n).
 - Two sorted lists can be compared in **one trip**: O(n + m).
@@ -281,3 +281,15 @@ Two sorted lists:
 Next: a program that looks right, and **isn't**.
 
 <!-- The third deck works well as a lab or an in-class exercise. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

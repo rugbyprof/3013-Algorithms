@@ -588,6 +588,19 @@ What are the vertices and edges? Is the graph directed? Weighted?
 
 ---
 
+<!-- _class: dark -->
+
+## What to Remember
+
+- First ask: what are the **vertices**, and what are the **edges**?
+- Then ask whether it's **directed**, and whether it's **weighted**.
+- Then ask what you **want**: a path, an order, or everything you can reach.
+- Very different problems turn out to be the **same graph problem**.
+
+<!-- Have students take a problem of their own through these questions. -->
+
+---
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->

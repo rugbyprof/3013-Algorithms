@@ -279,7 +279,7 @@ Insert these into an empty trie: **TEN, TEA, TO, TEAM, IN, INN, I**
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - The **path** spells the word.
 - Words with the same start **share** nodes.
@@ -289,3 +289,15 @@ Insert these into an empty trie: **TEN, TEA, TO, TEAM, IN, INN, I**
 Next: what else can you do with all those shared **prefixes**?
 
 <!-- If they remember only one thing for the code: check for the empty link, and check the flag. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

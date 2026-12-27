@@ -276,7 +276,7 @@ Ours isn't faster than merge sort on this computer. But it needs **no second arr
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Partition puts the **pivot** where it belongs, in O(n).
 - Average **O(n log n)**, worst **O(n²)**.
@@ -286,3 +286,15 @@ Ours isn't faster than merge sort on this computer. But it needs **no second arr
 Next: can anything beat n log n?
 
 <!-- This is a good place to end the first day. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

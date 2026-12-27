@@ -621,6 +621,19 @@ LZ77 is a relative of LZW. It says "copy 5 letters from 20 back" instead of usin
 
 ---
 
+<!-- _class: dark -->
+
+## What to Remember
+
+- Compression needs **redundancy**. No lossless method shrinks every file.
+- **RLE** counts runs. **Huffman** gives common symbols shorter codes. **LZW** numbers repeated phrases.
+- In a prefix code, no code is the **start** of another, so the bits can be read only one way.
+- Huffman's decoder needs the **tree**. LZW's decoder **rebuilds** its dictionary.
+
+<!-- Ask which of the three would do best on a log file, where the same phrases keep coming back. LZW. -->
+
+---
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->

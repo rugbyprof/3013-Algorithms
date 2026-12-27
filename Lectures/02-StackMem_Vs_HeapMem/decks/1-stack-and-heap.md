@@ -705,7 +705,7 @@ int *build(int n) {
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Each call pushes a **frame**, and returning pops it.
 - A pointer and what it points to are **two things**, often in two places.
@@ -716,3 +716,15 @@ int *build(int n) {
 Next: **arrays and linked lists**, where all of this starts to matter.
 
 <!-- Exit question: draw the stack and heap for a vector of three ints that's a local variable in main. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

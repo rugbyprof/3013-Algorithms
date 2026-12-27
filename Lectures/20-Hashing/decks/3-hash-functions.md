@@ -214,7 +214,7 @@ If all of the keys are known ahead of time, you can even build a **perfect** has
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Repeatable, even, quick, and uses the **whole key**.
 - With plain mod, pick a **prime** size.
@@ -224,3 +224,15 @@ If all of the keys are known ahead of time, you can even build a **perfect** has
 Next: **graphs**, where anything can be connected to anything.
 
 <!-- Last question: what are the two things that have to be true for O(1)? A good hash function, and a small load factor. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

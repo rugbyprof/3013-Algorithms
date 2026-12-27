@@ -22,7 +22,7 @@ footer: CMPS 3013   /   Advanced Structures and Algorithms
 
 How do you visit everything once, and what does the order tell you?
 
-<!-- First of three decks. It goes with Monday, April 12: DFS, BFS, and topological sort. Students have seen the visited array and recursive DFS, in the graph lecture. The worksheet Dfs_Bfs.pdf uses a different graph, so this deck doesn't give it away. -->
+<!-- First of three decks. It goes with Monday, April 12: DFS, BFS, and topological sort. Students have seen the visited array and recursive DFS, in the graph lecture. The worksheet handouts/bfs-dfs-worksheet.pdf uses a different graph, so this deck doesn't give it away. -->
 
 ---
 
@@ -364,7 +364,7 @@ That's how a build tool finds "circular dependency", and how a spreadsheet finds
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - **Queue**: breadth-first, and the fewest edges.
 - **Stack**, or recursion: depth-first.
@@ -373,4 +373,16 @@ That's how a build tool finds "circular dependency", and how a spreadsheet finds
 
 Next: the cheapest way to **connect** everything.
 
-<!-- Worksheet: Dfs_Bfs.pdf has two graphs to trace, with boxes for the stack and the queue. -->
+<!-- Worksheet: handouts/bfs-dfs-worksheet.pdf has two graphs to trace, with boxes for the stack and the queue. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

@@ -229,7 +229,7 @@ Gold is everything that **isn't your data**. For small items it's a lot. For big
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - An array is one block. `a[i]` is **one calculation**.
 - A list is separate nodes. Item i is **i hops** away.
@@ -238,3 +238,15 @@ Gold is everything that **isn't your data**. For small items it's a lot. For big
 Next: what happens when we **insert and remove**?
 
 <!-- If time is short, the 2D array slide is the easiest to skip. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

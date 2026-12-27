@@ -331,7 +331,7 @@ recent.splice(recent.begin(), recent, w);      // move it to the front
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Inserting changes **four** links. Hook up the new node first.
 - If you're holding a node, you can remove it in **O(1)**.
@@ -341,3 +341,15 @@ recent.splice(recent.begin(), recent, w);      // move it to the front
 Next: lists that have **no end** at all.
 
 <!-- The worksheet uses the textbook's DLList, which works the same way as this one. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

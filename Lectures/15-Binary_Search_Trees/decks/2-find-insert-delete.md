@@ -317,7 +317,7 @@ Start with the tree from the end of part 1:
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - The rule is about whole **subtrees**.
 - **Find**: each step throws away one side.
@@ -328,3 +328,15 @@ Start with the tree from the end of part 1:
 Next: how tall does the tree **get**?
 
 <!-- The demo saves a drawing of each delete in examples/output. Bst.hpp is the file to study. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

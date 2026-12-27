@@ -498,6 +498,19 @@ Every diamond doubles the work: **8** visits to J. After 30 diamonds, it's over 
 
 ---
 
+<!-- _class: dark -->
+
+## What to Remember
+
+- A tree is a graph that's **connected** and has **no cycles**. It has n − 1 edges.
+- In a tree, there's exactly **one path** between any two vertices.
+- On a graph, plain recursion can go around in **circles** forever.
+- Mark a vertex **visited** before you look at its neighbors, even when there are no cycles.
+
+<!-- With no cycles, recursion does end, but it can visit the same vertex a huge number of times. -->
+
+---
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->

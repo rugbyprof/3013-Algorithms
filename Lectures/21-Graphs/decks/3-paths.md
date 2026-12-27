@@ -537,6 +537,19 @@ Use the graph from this deck. For 1 to 3, is it a walk, a trail, or a path? Give
 
 ---
 
+<!-- _class: dark -->
+
+## What to Remember
+
+- A **walk** can repeat anything, a **trail** repeats no edge, and a **path** repeats no vertex.
+- **Length** counts edges, and **cost** adds up weights. The shortest isn't always the cheapest.
+- A **connected component** is a piece where everyone can reach everyone.
+- In a directed graph, **strongly connected** means there's a route in both directions.
+
+<!-- Connected components are for undirected graphs. For directed graphs, the matching idea is strongly connected components. -->
+
+---
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->

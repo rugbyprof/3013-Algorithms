@@ -451,7 +451,7 @@ What went wrong on the last line?
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Arrays **shift**. Inserting starts at the end, and removing starts at the gap.
 - Lists **relink**. Hook up the new node first, and save a node before you delete it.
@@ -460,3 +460,15 @@ What went wrong on the last line?
 Next: arrays that **grow**, and how to **choose**.
 
 <!-- The worksheet for this week covers these two decks. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

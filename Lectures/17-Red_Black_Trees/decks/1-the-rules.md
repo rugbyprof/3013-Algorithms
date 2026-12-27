@@ -135,7 +135,7 @@ For a million keys, that's at most **39**. A search never looks at more nodes th
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - No two **reds** in a row.
 - The same number of **blacks** on every path.
@@ -145,3 +145,15 @@ For a million keys, that's at most **39**. A search never looks at more nodes th
 Next: how do you keep the rules when you **insert**?
 
 <!-- If this is all you have time for, tell them that insertion fixes the tree with a few color changes and at most two rotations. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

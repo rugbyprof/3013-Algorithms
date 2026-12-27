@@ -347,6 +347,21 @@ Use at least 15 cells to store 19 as the left child of 23, or reject the inserti
 
 ---
 
+<!-- _class: dark -->
+
+## What to Remember
+
+- With the root at index 1, the children of i are at **2i** and **2i + 1**.
+- The parent of i is at **i / 2**, using integer division.
+- Gaps in the tree are **empty slots** in the array. A chain of 7 keys needs index 127.
+- Check the **bounds** before you read or write.
+
+Next: **binary heaps**, a tree with no gaps.
+
+<!-- Seven keys fit in indices 1 to 7 when the tree is full. The same seven keys in a chain of right children reach index 127. -->
+
+---
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->

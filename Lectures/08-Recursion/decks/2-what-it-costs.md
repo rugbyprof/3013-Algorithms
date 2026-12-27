@@ -261,7 +261,7 @@ The last row took 372 ms. Remembering the answers, it took less than **0.001 ms*
 
 <!-- _class: dark -->
 
-## What to remember
+## What to Remember
 
 - Time is **all** the calls. Space is the **deepest** chain.
 - One call on **n − 1**: O(n) deep. One call on **n / 2**: O(log n) deep.
@@ -271,3 +271,15 @@ The last row took 372 ms. Remembering the answers, it took less than **0.001 ms*
 Next: problems that are hard to do any **other** way.
 
 <!-- Binary search is next in the course, and it's the same shape as fastPower. -->
+
+---
+
+<!-- _class: title -->
+<!-- _paginate: false -->
+<!-- _footer: "" -->
+
+### CMPS 3013
+
+# Questions?
+
+Thank you

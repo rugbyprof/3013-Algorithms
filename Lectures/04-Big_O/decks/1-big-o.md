@@ -398,6 +398,22 @@ Count the work inside each loop, then add the cost of the final pass.
 
 ---
 
+<!-- _class: dark -->
+
+## What to Remember
+
+- Count the **work**, not the seconds.
+- Keep the term that grows **fastest**, and drop constant factors.
+- Loops in a row **add**. Nested loops often **multiply**, but check the limits.
+- Say which **case** you mean: best, average, or worst.
+- Time and **extra space** are separate questions.
+
+Next: **linked lists**, and what each operation costs.
+
+<!-- Quick check: what happens to the work when n doubles, for n, n squared, and log n? It doubles, it goes up four times, and it grows by one step. -->
+
+---
+
 <!-- _class: title -->
 <!-- _paginate: false -->
 <!-- _footer: "" -->
