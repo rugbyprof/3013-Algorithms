@@ -23,6 +23,8 @@
 | Yes | [Q08](./Q08/) | AVL Trees & Tries | AVL insert and delete, building, searching, and pruning a trie, what a trie costs, and a short look at red-black trees | Apr 7th @ 4:30 PM | 100 |
 | Yes | [W09](./W09/) | Hash Tables & Graphs | Hash functions, chaining, open addressing, and load factor, then graph terms, adjacency matrices and lists, paths, and connected components | Apr 12th @ 11:59 PM | 105 |
 | Yes | [Q09](./Q09/) | Hash Tables & Graphs | Hash functions, chaining, open addressing, and load factor, then graph terms, adjacency matrices and lists, paths, and connected components | Apr 14th @ 4:30 PM | 107 |
+| Yes | [W10](./W10/) | Searching Graphs & Spanning Trees | Breadth-first and depth-first search, topological sort, minimum spanning trees, Kruskal and Prim, and union-find | Apr 19th @ 11:59 PM | 112 |
+| Yes | [Q10](./Q10/) | Searching Graphs & Spanning Trees | Breadth-first and depth-first search, topological sort, minimum spanning trees, Kruskal and Prim, and union-find | Apr 28th @ 4:30 PM | 121 |
 | Yes | [P03](./P03/) | Find the Way | Routes on the real streets of Wichita Falls with BFS and Dijkstra, drawn with GeoJSON | May 5th @ 11:59 PM | 128 |
 
-<sup>Last Updated: 2026-12-28 (Mon @ 15:14)</sup>
+<sup>Last Updated: 2026-12-28 (Mon @ 15:27)</sup>
