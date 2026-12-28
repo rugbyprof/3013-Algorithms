@@ -241,11 +241,11 @@ Starting from **[2, 5, 1, 4, 3]**:
 
 ---
 
+<!-- _class: compact -->
+
 ## Bubble Sort: the right end becomes final
 
 ~~~cpp
-#include <cstddef>
-
 for (std::size_t end = a.size(); end > 1; --end) {
     bool swapped = false;
     for (std::size_t j = 0; j + 1 < end; ++j) {
@@ -260,7 +260,7 @@ for (std::size_t end = a.size(); end > 1; --end) {
 
 After each pass, <code>a[end - 1]</code> holds the largest value from the remaining region.
 
-> No swaps in a full pass means no adjacent inversion remains, so the array is sorted.
+> No swaps in a full pass? Then every neighbor is in order: it's sorted.
 
 <!-- Explain the bounds: j + 1 remains a valid index. The flag makes the best case linear. -->
 
