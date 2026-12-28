@@ -1,23 +1,15 @@
 ## CMPS 3013 — Tentative Schedule (Spring 2027)
 
-> This schedule is **tentative**. Class questions and interests may change the order or pace (see *Teaching Approach* in the [README](./README.md)). Exam dates are firm unless announced in class. A study guide is posted before every exam.
-
 - **Meets:** MW 3:30 – 4:50 p.m., BO 313 (29 class meetings)
 - **No class:** Mon Jan 18 (MLK Day, before the semester starts) · Spring Break Mar 15 – 19
 - **Last day for a "W":** Wed Apr 28
 - **Final Exam:** Wed May 12, 5:45 – 7:45 p.m. (comprehensive)
 
-**Algorithm strategies** are covered as they come up: *brute force* (wk 2), *recursion / divide & conquer* (wks 4–5), *greedy* (wks 12 and 14), *dynamic programming* and *backtracking* (wks 14–15).
-
->[!IMPORTANT]
-> **Due-date rule:** everything is due on a **class day**, uploaded to your course repo by **11:59 p.m.** A week's worksheet is due the **following Tuesday**.
->
-> **Programs (P01–P03):** bring a **printed copy of your program's README** to class on the due date. It must contain a detailed discussion of your solution and instructions for building and running it. Upload the code and README to your repo by 11:59 p.m. that day.
->
-> **Quizzes** (when given) take the **last 10–15 minutes of class on Thursdays**, in weeks without an exam.
->
-> This schedule is tentative. Class questions may change the pace; exam dates are firm once confirmed in class, and each exam has a study guide.
-
+**Algorithm strategies** are covered as they come up: 
+- *brute force* (wk 2), 
+- *recursion / divide & conquer* (wks 4–5), 
+- *greedy* (wks 12 and 14), 
+- *dynamic programming* and *backtracking* (wks 14–15).
 
 ---
 
@@ -88,3 +80,12 @@ The review days in weeks 6, 10 and 13 absorb most slippage. After that, these to
 - **Added:** amortized cost (with array resizing), heap sort, BST delete, topological sort, union-find (Kruskal's needs it), dynamic programming and backtracking lectures.
 - **Scheduled the algorithm strategies** from the README's category list, which had no slot.
 - **Made "possibly" topics flex items:** Fibonacci heap, red-black trees, A*.
+
+>[!IMPORTANT]
+> - This schedule is **tentative**. Class questions and interests may change the order or pace (see *Teaching Approach* in the [README](./README.md)). Exam dates are firm unless announced in class. A study guide is posted before every exam.
+>
+> - **Due-date rule:** everything is due on a **class day**, uploaded to your course repo by **11:59 p.m.** A week's worksheet is due the **following Monday**.
+> 
+> - **Programs (P01–P03):** bring a **printed copy of your program's README** to class on the due date. It must contain a detailed discussion of your solution and instructions for building and running it. Upload the code and README to your repo by 11:59 p.m. that day.
+> 
+> - **Quizzes** (when given) take the **last 10–15 minutes of class on Wednesdays**, in weeks without an exam.
