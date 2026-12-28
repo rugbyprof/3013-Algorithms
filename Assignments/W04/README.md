@@ -24,17 +24,15 @@ Covers week 4 (Mon Feb 8 and Wed Feb 10). Due **Monday, February 15, by 3:30 p.m
 
 Review worksheet covering:
 
-- Recursion: tracing a function that counts 1 bits, counting the calls naive `fib` makes (25 for `fib(6)`), a base case that gets skipped over (stack overflow), and writing a recursive `maxOf`
-- Binary search: two traces on a 15-item array, worst-case probes (20 for a million items), a `hi = mid` bug that loops forever, why `mid = lo + (hi - lo) / 2`, and filling in the recursive version
+- Recursion: tracing a mystery function, counting the calls naive `fib` makes, a `sumTo` with a bug to find, and writing a recursive `maxOf`
+- Binary search: two traces on a 15-item array, worst-case probes, a bug to find, why `mid = lo + (hi - lo) / 2`, and filling in the recursive version
 - Simple recurrences: expanding five recurrences to T(8), giving each a Big-O, and matching each to an algorithm
 - The O(n²) sorts: bubble, selection, and insertion sort traced on the same array, inversions, comparisons and swaps on sorted and reversed input, stability, and picking a sort
 
 Merge sort and quick sort come next week; the recurrence for merge sort appears here only as a preview.
 
-Every trace and count was produced by running code (Apple clang 21, `-std=c++17`): the three sorts with counters, binary search checked against every present and absent key, and the recursive version checked against the loop. The `sumTo` bug was confirmed with AddressSanitizer (`stack-overflow`).
+Every trace and count was produced by running code (Apple clang 21, `-std=c++17`): the three sorts with counters, binary search checked against every present and absent key, and the recursive version checked against the loop.
 
 | File | What it is |
 | :-- | :-- |
 | [W04.pdf](./W04.pdf) | Blank worksheet (7 pages), built from [W04.html](./W04.html) |
-| [W04-Answers.md](./W04-Answers.md) | Markdown answer template. Students copy it into their repo as `Worksheets/W04/W04-Answers.md` |
-| [W04-Key.pdf](./W04-Key.pdf) | Answer key (3 pages), built from [W04-Key.html](./W04-Key.html). Publish after the due date. |
