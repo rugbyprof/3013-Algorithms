@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>Search Trees &amp; Balance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --paper: #f5f6f2;
+    --paper-line: #dfe3da;
+    --ink: #1c211d;
+    --ink-soft: #55605a;
+    --rule: #c7cec4;
+    --accent: #2f6f5e;
+    --accent-soft: #e4ede9;
+    --amber: #9c5a1f;
+    --amber-soft: #f3e6d6;
+    --code-bg: #eceee7;
+    --code-border: #d3d8cd;
+    --shadow: rgba(20, 30, 24, 0.18);
+    --wrap-bg: #e4e6de;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #14181a;
+      --paper-line: #23282a;
+      --ink: #e9ece6;
+      --ink-soft: #a9b3aa;
+      --rule: #3a413b;
+      --accent: #6fc2a8;
+      --accent-soft: #1c2f29;
+      --amber: #e0a25f;
+      --amber-soft: #332417;
+      --code-bg: #1c211f;
+      --code-border: #333b34;
+      --shadow: rgba(0, 0, 0, 0.5);
+      --wrap-bg: #0c0f0d;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #14181a;
+    --paper-line: #23282a;
+    --ink: #e9ece6;
+    --ink-soft: #a9b3aa;
+    --rule: #3a413b;
+    --accent: #6fc2a8;
+    --accent-soft: #1c2f29;
+    --amber: #e0a25f;
+    --amber-soft: #332417;
+    --code-bg: #1c211f;
+    --code-border: #333b34;
+    --shadow: rgba(0, 0, 0, 0.5);
+    --wrap-bg: #0c0f0d;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--wrap-bg);
+    color: var(--ink);
+    font-family: "Source Sans 3", system-ui, sans-serif;
+    margin: 0;
+    padding: 2.5rem 1rem 4rem;
+  }
+
+  .wrap {
+    max-width: 100%;
+    overflow-x: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.25rem;
+  }
+
+  .sheet {
+    width: 8.5in;
+    min-height: 11in;
+    flex: 0 0 auto;
+    background:
+      linear-gradient(var(--paper-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--paper-line) 1px, transparent 1px),
+      var(--paper);
+    background-size: 0.25in 0.25in, 0.25in 0.25in, auto;
+    background-position: -1px -1px;
+    box-shadow: 0 12px 32px var(--shadow);
+    padding: 0.42in 0.62in;
+    position: relative;
+  }
+
+  .band {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 0.1in;
+    margin-bottom: 0.08in;
+  }
+  .eyebrow {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h1 {
+    font-family: "Archivo", sans-serif;
+    font-weight: 800;
+    font-size: 1.55rem;
+    letter-spacing: -0.01em;
+    margin: 0.05em 0 0;
+    text-wrap: balance;
+  }
+  .tagline {
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    margin-top: 0.08in;
+  }
+
+  .idbar {
+    display: flex;
+    gap: 1.4em;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.74rem;
+    color: var(--ink-soft);
+    margin-bottom: 0.12in;
+    flex-wrap: wrap;
+  }
+  .idbar span { white-space: nowrap; }
+  .fill {
+    display: inline-block;
+    border-bottom: 1px solid var(--ink-soft);
+    min-width: 1.6in;
+    height: 1.05em;
+  }
+
+  .part-head {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    margin: 0.1in 0 0.06in;
+  }
+  .part-tag {
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 600;
+    font-size: 0.82rem;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+    padding: 0.04em 0.5em;
+  }
+  .part-title {
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.01em;
+  }
+  .part-note {
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+    margin-left: auto;
+  }
+
+  .copy {
+    font-size: 0.79rem;
+    line-height: 1.42;
+    margin: 0 0 0.08in;
+  }
+
+  ol.blanks {
+    margin: 0;
+    padding-left: 1.3em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.075in;
+  }
+  ol.blanks li {
+    font-size: 0.8rem;
+    line-height: 1.32;
+  }
+  .blank {
+    display: inline-block;
+    border-bottom: 1.3px solid var(--ink);
+    min-width: 1.15in;
+    height: 1em;
+    vertical-align: -0.15em;
+  }
+  code.k {
+    font-family: "JetBrains Mono", monospace;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 3px;
+    padding: 0.02em 0.32em;
+    font-size: 0.85em;
+  }
+
+  .wordbank {
+    margin-top: 0.08in;
+    border: 1px dashed var(--rule);
+    border-radius: 4px;
+    padding: 0.06in 0.14in;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.7rem;
+    color: var(--ink-soft);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.08in 0.3in;
+  }
+  .wordbank strong {
+    color: var(--ink);
+    font-family: "Source Sans 3", sans-serif;
+    font-weight: 600;
+    margin-right: 0.1in;
+  }
+
+  .snippet {
+    border-left: 3px solid var(--amber);
+    background: var(--amber-soft);
+    border-radius: 0 5px 5px 0;
+    padding: 0.06in 0.11in;
+    margin-bottom: 0.045in;
+  }
+  .snippet-head {
+    display: flex;
+    justify-content: space-between;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    color: var(--amber);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 0.04in;
+  }
+  pre {
+    margin: 0 0 0.06in;
+    overflow-x: auto;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 4px;
+    padding: 0.06in 0.1in;
+  }
+  pre, pre code {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.6rem;
+    line-height: 1.2;
+    color: var(--ink);
+    white-space: pre;
+  }
+  .prompt {
+    font-size: 0.73rem;
+    line-height: 1.26;
+  }
+  .answer-rule {
+    display: block;
+    border-bottom: 1px solid var(--ink-soft);
+    height: 0.17in;
+    margin-top: 0.03in;
+  }
+
+  .twocol {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.1in;
+  }
+  .twocol .span2 { grid-column: 1 / -1; }
+
+  ol.saq {
+    margin: 0;
+    padding-left: 1.25em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.05in;
+  }
+  ol.saq li {
+    font-size: 0.75rem;
+    line-height: 1.22;
+  }
+  ol.saq .answer-rule { margin-top: 0.02in; height: 0.11in; }
+  ol.saq .answer-rule + .answer-rule { margin-top: 0.03in; }
+
+  .diagram {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.62rem;
+    line-height: 1.3;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 4px;
+    padding: 0.08in 0.14in;
+    margin: 0 0 0.08in;
+    white-space: pre;
+  }
+
+  .matchlist {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.05in;
+  }
+  .matchlist li {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.3in;
+    font-size: 0.78rem;
+  }
+  .matchlist code.k { font-size: 0.82em; }
+  .verdict-blank {
+    display: inline-block;
+    border-bottom: 1.3px solid var(--ink);
+    min-width: 1.3in;
+    height: 1em;
+    flex: 0 0 auto;
+  }
+
+  .taskbox {
+    border: 1px dashed var(--rule);
+    border-radius: 5px;
+    background: var(--code-bg);
+    min-height: 1.9in;
+    padding: 0.08in 0.12in;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.62rem;
+    color: var(--ink-soft);
+    margin: 0 0 0.08in;
+  }
+  .taskbox .hint { font-style: italic; }
+
+  table.trace, table.cheat {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.74rem;
+    margin: 0 0 0.08in;
+  }
+  table.trace th, table.trace td,
+  table.cheat th, table.cheat td {
+    border: 1px solid var(--rule);
+    padding: 0.06in 0.09in;
+    text-align: left;
+    vertical-align: top;
+  }
+  table.trace th, table.cheat th {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .predictgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.1in;
+    font-size: 0.75rem;
+  }
+  .predictgrid .obj { font-family: "JetBrains Mono", monospace; color: var(--accent); margin-bottom: 0.02in; }
+  .predictgrid dl { margin: 0; }
+  .predictgrid dt { display: inline-block; min-width: 0.6in; color: var(--ink-soft); }
+
+  .footer-rule {
+    position: absolute;
+    bottom: 0.3in;
+    left: 0.62in;
+    right: 0.62in;
+    display: flex;
+    justify-content: space-between;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    color: var(--ink-soft);
+    border-top: 1px solid var(--rule);
+    padding-top: 0.06in;
+  }
+
+  @page { size: letter; margin: 0; }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .wrap { gap: 0; align-items: stretch; }
+    .sheet {
+      box-shadow: none;
+      width: 8.5in;
+      min-height: 11in;
+      page-break-after: always;
+    }
+  }
+  @media (max-width: 9in) {
+    .sheet { width: 100%; min-width: 8.5in; }
+  }
+  pre, code, .diagram { font-variant-ligatures: none; }   /* show >= and != as typed */
+  .twocol { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }   /* long code lines must not squeeze the other column */
+  .compact table.cheat { font-size: 0.71rem; }   /* cheat-sheet page: tighter tables */
+  .compact table.cheat th, .compact table.cheat td { padding: 0.04in 0.08in; }
+</style>
+
+
+<div class="wrap">
+
+  <!-- PAGE -->
+  <section class="sheet">
+    <div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>Search Trees &mdash; Find, Insert, Delete, Balance</h1><div class="tagline">Review worksheet &mdash; the search tree rule, find and insert, the three cases of delete, how insertion order decides the height, balance factors, and rotations</div></div></div>
+    <div class="idbar"><span>Name <span class="fill"></span></span><span>Date <span class="fill" style="min-width:1in;"></span></span><span>GitHub user <span class="fill" style="min-width:1.3in;"></span></span></div><p class="copy">Answer on this sheet <strong>or</strong> in the Markdown template <code class="k">W07-Answers.md</code>. Either way, the template goes into your course repo by <strong>11:59 p.m. Monday, March 22</strong>. This sheet covers week 8 (Monday, March 8 and Wednesday, March 10), and <strong>Quiz 7 (Wednesday, March 24)</strong> is drawn from it. It's also good practice for P02. When a question asks &ldquo;why&rdquo;, give a reason.</p><div class="part-head"><span class="part-tag">part 1</span><span class="part-title">Find and Insert</span><span class="part-note">smaller goes left, larger goes right</span></div><p class="copy">In a <strong>binary search tree</strong>, everything in a node's left <em>subtree</em> is smaller than the node, and everything in its right <em>subtree</em> is larger. That's true at every node. There are no duplicates. As before, height counts levels.</p><div class="snippet"><div class="snippet-head"><span>Question 1</span><span>is it a search tree?</span></div><div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0.1in;text-align:center;font-size:0.78rem;"><div><strong>Tree A</strong><svg viewBox="0 0 170 126" style="display:block;margin:0 auto;width:1.77in;height:auto;"><line x1="85.0" y1="13.5" x2="127.5" y2="46.5" stroke="#555" stroke-width="1.3"/><line x1="127.5" y1="46.5" x2="106.2" y2="79.5" stroke="#555" stroke-width="1.3"/><line x1="127.5" y1="46.5" x2="148.8" y2="79.5" stroke="#555" stroke-width="1.3"/><line x1="106.2" y1="79.5" x2="95.6" y2="112.5" stroke="#555" stroke-width="1.3"/><circle cx="85.0" cy="13.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="85.0" y="17.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">30</text><circle cx="127.5" cy="46.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="127.5" y="50.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">50</text><circle cx="106.2" cy="79.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="106.2" y="83.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">40</text><circle cx="148.8" cy="79.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="148.8" y="83.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">60</text><circle cx="95.6" cy="112.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="95.6" y="116.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">35</text></svg></div><div><strong>Tree B</strong><svg viewBox="0 0 170 93" style="display:block;margin:0 auto;width:1.77in;height:auto;"><line x1="85.0" y1="13.5" x2="42.5" y2="46.5" stroke="#555" stroke-width="1.3"/><line x1="85.0" y1="13.5" x2="127.5" y2="46.5" stroke="#555" stroke-width="1.3"/><line x1="42.5" y1="46.5" x2="21.2" y2="79.5" stroke="#555" stroke-width="1.3"/><line x1="42.5" y1="46.5" x2="63.8" y2="79.5" stroke="#555" stroke-width="1.3"/><line x1="127.5" y1="46.5" x2="106.2" y2="79.5" stroke="#555" stroke-width="1.3"/><line x1="127.5" y1="46.5" x2="148.8" y2="79.5" stroke="#555" stroke-width="1.3"/><circle cx="85.0" cy="13.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="85.0" y="17.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">40</text><circle cx="42.5" cy="46.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="42.5" y="50.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">20</text><circle cx="127.5" cy="46.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="127.5" y="50.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">60</text><circle cx="21.2" cy="79.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="21.2" y="83.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">10</text><circle cx="63.8" cy="79.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="63.8" y="83.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">45</text><circle cx="106.2" cy="79.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="106.2" y="83.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">50</text><circle cx="148.8" cy="79.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="148.8" y="83.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">70</text></svg></div><div><strong>Tree C</strong><svg viewBox="0 0 170 93" style="display:block;margin:0 auto;width:1.77in;height:auto;"><line x1="85.0" y1="13.5" x2="42.5" y2="46.5" stroke="#555" stroke-width="1.3"/><line x1="85.0" y1="13.5" x2="127.5" y2="46.5" stroke="#555" stroke-width="1.3"/><line x1="127.5" y1="46.5" x2="106.2" y2="79.5" stroke="#555" stroke-width="1.3"/><line x1="127.5" y1="46.5" x2="148.8" y2="79.5" stroke="#555" stroke-width="1.3"/><circle cx="85.0" cy="13.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="85.0" y="17.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">40</text><circle cx="42.5" cy="46.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="42.5" y="50.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">25</text><circle cx="127.5" cy="46.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="127.5" y="50.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">55</text><circle cx="106.2" cy="79.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="106.2" y="83.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">35</text><circle cx="148.8" cy="79.5" r="10.5" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="148.8" y="83.9" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">70</text></svg></div></div><ol class="saq" style="gap:0.1in;"><li>Write y or n. A: <span class="blank" style="min-width:0.5in;"></span> B: <span class="blank" style="min-width:0.5in;"></span> C: <span class="blank" style="min-width:0.5in;"></span> &nbsp; For each &ldquo;no&rdquo;, which value is in the wrong place, and which node's rule does it break? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li><li>A classmate's test checks that every left child is smaller than its parent, and every right child is larger. Which of the trees above does it get wrong? <span class="blank" style="min-width:0.8in;"></span> What does it miss? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div style="margin:0.12in 0 0.04in;"><p class="copy" style="margin-bottom:0.04in;"><strong>This is the <em>big tree</em>. Questions 2, 3, 5, 6, and 8 use it.</strong></p><svg viewBox="0 0 430 152" style="display:block;margin:0 auto;width:4.48in;height:auto;"><line x1="215.0" y1="16.0" x2="107.5" y2="56.0" stroke="#555" stroke-width="1.3"/><line x1="215.0" y1="16.0" x2="322.5" y2="56.0" stroke="#555" stroke-width="1.3"/><line x1="107.5" y1="56.0" x2="53.8" y2="96.0" stroke="#555" stroke-width="1.3"/><line x1="107.5" y1="56.0" x2="161.2" y2="96.0" stroke="#555" stroke-width="1.3"/><line x1="322.5" y1="56.0" x2="268.8" y2="96.0" stroke="#555" stroke-width="1.3"/><line x1="322.5" y1="56.0" x2="376.2" y2="96.0" stroke="#555" stroke-width="1.3"/><line x1="161.2" y1="96.0" x2="134.4" y2="136.0" stroke="#555" stroke-width="1.3"/><line x1="161.2" y1="96.0" x2="188.1" y2="136.0" stroke="#555" stroke-width="1.3"/><line x1="268.8" y1="96.0" x2="295.6" y2="136.0" stroke="#555" stroke-width="1.3"/><circle cx="215.0" cy="16.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="215.0" y="20.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">50</text><circle cx="107.5" cy="56.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="107.5" y="60.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">25</text><circle cx="322.5" cy="56.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="322.5" y="60.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">75</text><circle cx="53.8" cy="96.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="53.8" y="100.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">10</text><circle cx="161.2" cy="96.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="161.2" y="100.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">35</text><circle cx="268.8" cy="96.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="268.8" y="100.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">60</text><circle cx="376.2" cy="96.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="376.2" y="100.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">90</text><circle cx="134.4" cy="136.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="134.4" y="140.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">30</text><circle cx="188.1" cy="136.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="188.1" y="140.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">40</text><circle cx="295.6" cy="136.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="295.6" y="140.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">65</text></svg></div><div class="snippet"><div class="snippet-head"><span>Question 2</span><span>find</span></div><div class="prompt" style="margin-bottom:0.04in;">Write the nodes that each search visits, in order.</div><table class="trace"><tr><th style="width:1in">Search for</th><th>Nodes visited</th><th style="width:1.2in">Found? (y / n)</th></tr><tr><td>40</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>55</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>28</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr></table></div>
+    <div class="footer-rule"><span>3013 &middot; Week 8 &middot; due Mon Mar 22</span><span>page 1 of 7</span></div>
+  </section>
+
+  <!-- PAGE -->
+  <section class="sheet">
+    <div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>Search Trees &mdash; Find, Insert, Delete, Balance</h1><div class="tagline">Review worksheet &mdash; the search tree rule, find and insert, the three cases of delete, how insertion order decides the height, balance factors, and rotations</div></div></div>
+    <div class="snippet"><div class="snippet-head"><span>Question 3</span><span>insert</span></div><ol class="saq" style="gap:0.1in;"><li>Insert 33 into the big tree. Its parent is <span class="blank" style="min-width:0.5in;"></span>, and it's the <span class="blank" style="min-width:0.7in;"></span> child. Insert 62 into the original tree. Its parent is <span class="blank" style="min-width:0.5in;"></span>, and it's the <span class="blank" style="min-width:0.7in;"></span> child. </li><li>Which of those inserts makes the tree taller? <span class="blank" style="min-width:1in;"></span> How tall is it then? <span class="blank" style="min-width:0.5in;"></span> </li><li>A new value always becomes a leaf. Why does nothing else have to move? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 4</span><span>one missing character</span></div><div class="twocol"><pre style="margin:0;"><code>bool Insert(Node&lt;T&gt; *node, const T &amp;value) {
+    if (!node) {
+        node = new Node&lt;T&gt;(value);
+        size++;
+        return true;
+    }
+    if (value &lt; node-&gt;data)
+        return Insert(node-&gt;left, value);
+    if (node-&gt;data &lt; value)
+        return Insert(node-&gt;right, value);
+    return false;
+}</code></pre><div><div class="prompt">This compiles. We ran it on an empty tree: <code class="k">Insert(root, 5)</code> returned <code class="k">true</code>, twice, and <code class="k">root</code> was still null. What's missing from the first line? What is <code class="k">node</code> with it, and what is <code class="k">node</code> without it?</div><span class="answer-rule"></span><span class="answer-rule"></span><span class="answer-rule"></span><span class="answer-rule"></span></div></div><ol class="saq" style="gap:0.1in;"><li>Why did the second insert of 5 return <code class="k">true</code>, and not <code class="k">false</code>? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="part-head" style="margin-top:0.12in;"><span class="part-tag">part 2</span><span class="part-title">Delete</span><span class="part-note">count the children first</span></div><p class="copy">Our <code class="k">Delete</code> uses the <strong>inorder successor</strong> when the node has two children: the smallest value in its right subtree.</p><div class="snippet"><div class="snippet-head"><span>Question 5</span><span>three cases</span></div><div class="prompt" style="margin-bottom:0.04in;">Start from the original big tree <strong>each time</strong>. For the last column, name the node whose left or right link changes, and what it links to now.</div><table class="trace"><tr><th style="width:0.8in">Delete</th><th style="width:0.9in">Children</th><th style="width:1.5in">Successor (or &ndash;)</th><th>Which link changes?</th></tr><tr><td>10</td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr><tr><td>60</td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr><tr><td>25</td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr><tr><td>75</td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr></table></div>
+    <div class="footer-rule"><span>3013 &middot; Week 8 &middot; due Mon Mar 22</span><span>page 2 of 7</span></div>
+  </section>
+
+  <!-- PAGE -->
+  <section class="sheet">
+    <div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>Search Trees &mdash; Find, Insert, Delete, Balance</h1><div class="tagline">Review worksheet &mdash; the search tree rule, find and insert, the three cases of delete, how insertion order decides the height, balance factors, and rotations</div></div></div>
+    <div class="snippet"><div class="snippet-head"><span>Question 6</span><span>three in a row</span></div><div class="prompt" style="margin-bottom:0.04in;">Now start from the original big tree and delete <strong>50</strong>, then <strong>60</strong>, then <strong>35</strong>, keeping each change. Write the root after each one, and then draw the final tree.</div><div class="twocol" style="grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);"><div><table class="trace"><tr><th style="width:1.4in">After deleting</th><th>Root</th></tr><tr><td>50</td><td style="height:0.32in;"></td></tr><tr><td>60</td><td style="height:0.32in;"></td></tr><tr><td>35</td><td style="height:0.32in;"></td></tr></table><div style="margin-top:0.08in;"><div class="prompt">Preorder of the final tree:</div><span class="answer-rule"></span></div></div><div class="taskbox" style="min-height:2.1in;"><span class="hint">final tree</span></div></div><ol class="saq" style="gap:0.1in;"><li>Without drawing anything: what's the inorder of the final tree? How do you know? <span class="answer-rule" style="height:0.19in;"></span></li><li>The successor never has two children. Why not? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 7</span><span>find the bug</span></div><div class="twocol"><pre style="margin:0;"><code>// Delete: two children
+Node&lt;T&gt; *successor = node-&gt;right;
+while (successor-&gt;left)
+    successor = successor-&gt;left;
+T value = successor-&gt;data;
+node-&gt;data = value;
+Delete(node, value);</code></pre><div><div class="prompt">Compare this with the version from class. We used it to delete 50 from a tree with 50, 25, and 75, and got a <code class="k">stack-overflow</code>. What does the last line find first? Why does it never end? Fix it.</div><span class="answer-rule"></span><span class="answer-rule"></span><span class="answer-rule"></span><span class="answer-rule"></span></div></div></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 8 &mdash; Write It</span><span>using the rule</span></div><div class="prompt" style="margin-bottom:0.04in;">Write <code class="k">int countBetween(Node&lt;int&gt; *node, int lo, int hi)</code>, which returns how many values in the tree are from <code class="k">lo</code> to <code class="k">hi</code>, including both ends. Use the rule: don't go into a subtree that can't have any.</div><div class="taskbox" style="min-height:2.35in;"></div><ol class="saq" style="gap:0.1in;"><li>On the big tree, <code class="k">countBetween(root, 30, 60)</code> returns <span class="blank" style="min-width:0.5in;"></span> and <code class="k">countBetween(root, 70, 95)</code> returns <span class="blank" style="min-width:0.5in;"></span>. For 70 to 95, name a subtree that your code never looks inside: <span class="blank" style="min-width:1.2in;"></span> </li></ol></div>
+    <div class="footer-rule"><span>3013 &middot; Week 8 &middot; due Mon Mar 22</span><span>page 3 of 7</span></div>
+  </section>
+
+  <!-- PAGE -->
+  <section class="sheet">
+    <div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>Search Trees &mdash; Find, Insert, Delete, Balance</h1><div class="tagline">Review worksheet &mdash; the search tree rule, find and insert, the three cases of delete, how insertion order decides the height, balance factors, and rotations</div></div></div>
+    <div class="part-head"><span class="part-tag">part 3</span><span class="part-title">Shape and Speed</span><span class="part-note">everything depends on the height</span></div><p class="copy">Find, insert, and delete follow one path down, so each takes O(height). The same values can make many different trees. The <strong>insertion order</strong> decides which one you get.</p><div class="snippet"><div class="snippet-head"><span>Question 9</span><span>short and tall</span></div><table class="trace"><tr><th style="width:1.8in">Values in the tree</th><th>Smallest possible height</th><th>Largest possible height</th></tr><tr><td>15</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>500</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>1,000,000</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>A word list has 1,000,000 words. About how many nodes could a search visit in the best tree, and in the worst one? What insertion order gives the worst one? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 10</span><span>same values, different orders</span></div><div class="prompt" style="margin-bottom:0.04in;">Each row inserts 1 to 7 into an empty tree. Sketch the trees on scratch paper.</div><table class="trace"><tr><th style="width:2in">Insertion order</th><th style="width:0.9in">Height</th><th>Root's left child</th><th>Root's right child</th></tr><tr><td>4 6 2 7 5 3 1</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>1 7 2 6 3 5 4</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>2 1 4 3 6 5 7</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>Does 4 2 1 3 6 5 7 make the same tree as the first row? <span class="blank" style="min-width:0.5in;"></span> What has to be true about the order for that to happen? <span class="answer-rule" style="height:0.19in;"></span></li><li>The second row isn't sorted, but look at its height. What's going on at each step? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 11</span><span>sorted data</span></div><ol class="saq" style="gap:0.1in;"><li>Insert 1, 2, 3, &hellip;, 1,000 in order. Insert number k visits the k &minus; 1 nodes that are already there. How many visits is that in all? <span class="blank" style="min-width:0.9in;"></span> For 2,000 values, about how many times as many? <span class="blank" style="min-width:0.5in;"></span> So building the tree is O(<span class="blank" style="min-width:0.5in;"></span>). </li><li>You save a well-balanced tree to a file, and later read the file and insert each value. What tree do you get back if you saved it in <strong>inorder</strong>? In <strong>preorder</strong>? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li><li>Your data is already sorted in a vector. Which value should you insert first, and then what? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+    <div class="footer-rule"><span>3013 &middot; Week 8 &middot; due Mon Mar 22</span><span>page 4 of 7</span></div>
+  </section>
+
+  <!-- PAGE -->
+  <section class="sheet">
+    <div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>Search Trees &mdash; Find, Insert, Delete, Balance</h1><div class="tagline">Review worksheet &mdash; the search tree rule, find and insert, the three cases of delete, how insertion order decides the height, balance factors, and rotations</div></div></div>
+    <div class="snippet"><div class="snippet-head"><span>Question 12</span><span>side by side</span></div><div class="prompt" style="margin-bottom:0.04in;">Fill in the Big-O for n values. (For the unsorted array, insert adds to the end, with no check for duplicates.)</div><table class="trace"><tr><th style="width:2.2in">Stored as</th><th>Find</th><th>Insert</th><th style="width:1.8in">Print in sorted order</th></tr><tr><td>Unsorted array</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Sorted array</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Search tree, balanced</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Search tree, one long chain</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>For the sorted array, finding the spot takes O(log n). Why is the insert still slow? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="part-head" style="margin-top:0.12in;"><span class="part-tag">part 4</span><span class="part-title">Balance</span><span class="part-note">every node, not just the root</span></div><p class="copy">A node's <strong>balance factor</strong> is BF = height(right) &minus; height(left), and an empty subtree has height 0. In an <strong>AVL tree</strong>, every node's BF is &minus;1, 0, or +1.</p><div class="snippet"><div class="snippet-head"><span>Question 13</span><span>balance factors</span></div><div class="prompt" style="margin-bottom:0.04in;">Write the balance factor next to every node.</div><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0.1in;text-align:center;font-size:0.78rem;"><div><strong>Tree 1</strong><svg viewBox="0 0 270 176" style="display:block;margin:0 auto;width:2.81in;height:auto;"><line x1="135.0" y1="16.0" x2="67.5" y2="64.0" stroke="#555" stroke-width="1.3"/><line x1="135.0" y1="16.0" x2="202.5" y2="64.0" stroke="#555" stroke-width="1.3"/><line x1="67.5" y1="64.0" x2="33.8" y2="112.0" stroke="#555" stroke-width="1.3"/><line x1="67.5" y1="64.0" x2="101.2" y2="112.0" stroke="#555" stroke-width="1.3"/><line x1="202.5" y1="64.0" x2="236.2" y2="112.0" stroke="#555" stroke-width="1.3"/><line x1="33.8" y1="112.0" x2="16.9" y2="160.0" stroke="#555" stroke-width="1.3"/><circle cx="135.0" cy="16.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="135.0" y="20.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">40</text><circle cx="67.5" cy="64.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="67.5" y="68.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">20</text><circle cx="202.5" cy="64.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="202.5" y="68.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">60</text><circle cx="33.8" cy="112.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="33.8" y="116.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">10</text><circle cx="101.2" cy="112.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="101.2" y="116.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">30</text><circle cx="236.2" cy="112.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="236.2" y="116.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">70</text><circle cx="16.9" cy="160.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="16.9" y="164.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">5</text></svg></div><div><strong>Tree 2</strong><svg viewBox="0 0 270 176" style="display:block;margin:0 auto;width:2.81in;height:auto;"><line x1="135.0" y1="16.0" x2="67.5" y2="64.0" stroke="#555" stroke-width="1.3"/><line x1="135.0" y1="16.0" x2="202.5" y2="64.0" stroke="#555" stroke-width="1.3"/><line x1="67.5" y1="64.0" x2="33.8" y2="112.0" stroke="#555" stroke-width="1.3"/><line x1="202.5" y1="64.0" x2="168.8" y2="112.0" stroke="#555" stroke-width="1.3"/><line x1="202.5" y1="64.0" x2="236.2" y2="112.0" stroke="#555" stroke-width="1.3"/><line x1="33.8" y1="112.0" x2="16.9" y2="160.0" stroke="#555" stroke-width="1.3"/><circle cx="135.0" cy="16.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="135.0" y="20.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">40</text><circle cx="67.5" cy="64.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="67.5" y="68.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">20</text><circle cx="202.5" cy="64.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="202.5" y="68.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">60</text><circle cx="33.8" cy="112.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="33.8" y="116.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">10</text><circle cx="168.8" cy="112.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="168.8" y="116.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">50</text><circle cx="236.2" cy="112.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="236.2" y="116.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">70</text><circle cx="16.9" cy="160.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="16.9" y="164.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">5</text></svg></div></div><ol class="saq" style="gap:0.1in;"><li>Which tree is an AVL tree? <span class="blank" style="min-width:0.5in;"></span> In the other one, which node breaks the rule? <span class="blank" style="min-width:0.5in;"></span> </li><li>A classmate checks only the root. What does that miss here? <span class="answer-rule" style="height:0.19in;"></span></li><li>Add one value to Tree 1 so that it's no longer an AVL tree. Value: <span class="blank" style="min-width:0.5in;"></span> The lowest node that breaks the rule: <span class="blank" style="min-width:0.5in;"></span> </li></ol></div>
+    <div class="footer-rule"><span>3013 &middot; Week 8 &middot; due Mon Mar 22</span><span>page 5 of 7</span></div>
+  </section>
+
+  <!-- PAGE -->
+  <section class="sheet">
+    <div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>Search Trees &mdash; Find, Insert, Delete, Balance</h1><div class="tagline">Review worksheet &mdash; the search tree rule, find and insert, the three cases of delete, how insertion order decides the height, balance factors, and rotations</div></div></div>
+    <p class="copy">A <strong>rotation</strong> changes a few links to make a subtree shorter. It doesn't change the inorder, so it's still a search tree. This is the right rotation from class. <code class="k">SubRoot</code> is a reference to the link that points at the unbalanced node.</p><div class="twocol" style="align-items:center;"><pre style="margin:0;"><code>void rotateRight(node *&amp;SubRoot) {
+    node *Temp = SubRoot-&gt;left;
+    SubRoot-&gt;left = Temp-&gt;right;
+    Temp-&gt;right = SubRoot;
+    SubRoot = Temp;
+}</code></pre><div><svg viewBox="0 0 260 156" style="display:block;margin:0 auto;width:2.71in;height:auto;"><line x1="130.0" y1="15.0" x2="65.0" y2="57.0" stroke="#555" stroke-width="1.3"/><line x1="130.0" y1="15.0" x2="195.0" y2="57.0" stroke="#555" stroke-width="1.3"/><line x1="65.0" y1="57.0" x2="32.5" y2="99.0" stroke="#555" stroke-width="1.3"/><line x1="65.0" y1="57.0" x2="97.5" y2="99.0" stroke="#555" stroke-width="1.3"/><line x1="32.5" y1="99.0" x2="16.2" y2="141.0" stroke="#555" stroke-width="1.3"/><circle cx="130.0" cy="15.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="130.0" y="19.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">30</text><circle cx="65.0" cy="57.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="65.0" y="61.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">20</text><circle cx="195.0" cy="57.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="195.0" y="61.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">40</text><circle cx="32.5" cy="99.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="32.5" y="103.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">10</text><circle cx="97.5" cy="99.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="97.5" y="103.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">25</text><circle cx="16.2" cy="141.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="16.2" y="145.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">5</text></svg></div></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 14</span><span>one right rotation</span></div><div class="twocol"><div><ol class="saq" style="gap:0.1in;"><li>Before: BF(30) = <span class="blank" style="min-width:0.5in;"></span>, BF(20) = <span class="blank" style="min-width:0.5in;"></span> </li><li>Which node is <code class="k">Temp</code>? <span class="blank" style="min-width:0.5in;"></span> </li><li>Which node, besides 20 and 30, gets a new parent? <span class="blank" style="min-width:0.5in;"></span> </li><li>BF(20) after: <span class="blank" style="min-width:0.5in;"></span> &nbsp; BF(30) after: <span class="blank" style="min-width:0.5in;"></span> </li><li>Inorder, before and after: <span class="blank" style="min-width:1.2in;"></span> </li></ol></div><div class="taskbox" style="min-height:1.6in;"><span class="hint">the tree after rotateRight at 30</span></div></div><ol class="saq" start="6" style="gap:0.1in;"><li>25 was in 20's <em>right</em> subtree. Why is it allowed to be in 30's <em>left</em> subtree? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li><li>A rotation changes <span class="blank" style="min-width:0.5in;"></span> links. So in a tree with a million nodes, it's O(<span class="blank" style="min-width:0.5in;"></span>). </li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 15</span><span>which case?</span></div><div class="prompt" style="margin-bottom:0.04in;">Let z be the lowest node with BF &minus;2 or +2, and y be its taller child. If the path goes straight (LL or RR), one rotation fixes it. If it bends (LR or RL), y rotates first, then z. Sketch each tree, and fill in the row.</div><table class="trace"><tr><th style="width:1.45in">Insert in this order</th><th style="width:0.45in">z</th><th style="width:0.6in">BF(z)</th><th style="width:0.45in">y</th><th style="width:0.6in">BF(y)</th><th style="width:0.55in">Case</th><th>Rotations, in order</th><th style="width:0.75in">New root</th></tr><tr><td>50 30 60 20 40 10</td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td></tr><tr><td>20 10 40 30 50 60</td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td></tr><tr><td>20 10 50 40 60 45</td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>BF(z) is &minus;2 in two different cases. Which two, and what tells you which one you have? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+    <div class="footer-rule"><span>3013 &middot; Week 8 &middot; due Mon Mar 22</span><span>page 6 of 7</span></div>
+  </section>
+
+  <!-- PAGE -->
+  <section class="sheet">
+    <div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>Search Trees &mdash; Find, Insert, Delete, Balance</h1><div class="tagline">Review worksheet &mdash; the search tree rule, find and insert, the three cases of delete, how insertion order decides the height, balance factors, and rotations</div></div></div>
+    <div class="snippet"><div class="snippet-head"><span>Question 16</span><span>fix a bend</span></div><div class="prompt" style="margin-bottom:0.04in;">This tree had 50, 20, 70, 10, and 30. Then 35 was inserted. Repair it with two rotations, and draw the tree after each one.</div><div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0.1in;"><div><svg viewBox="0 0 190 162" style="display:block;margin:0 auto;width:1.98in;height:auto;"><line x1="95.0" y1="15.0" x2="47.5" y2="59.0" stroke="#555" stroke-width="1.3"/><line x1="95.0" y1="15.0" x2="142.5" y2="59.0" stroke="#555" stroke-width="1.3"/><line x1="47.5" y1="59.0" x2="23.8" y2="103.0" stroke="#555" stroke-width="1.3"/><line x1="47.5" y1="59.0" x2="71.2" y2="103.0" stroke="#555" stroke-width="1.3"/><line x1="71.2" y1="103.0" x2="83.1" y2="147.0" stroke="#555" stroke-width="1.3"/><circle cx="95.0" cy="15.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="95.0" y="19.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">50</text><circle cx="47.5" cy="59.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="47.5" y="63.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">20</text><circle cx="142.5" cy="59.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="142.5" y="63.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">70</text><circle cx="23.8" cy="103.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="23.8" y="107.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">10</text><circle cx="71.2" cy="103.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="71.2" y="107.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">30</text><circle cx="83.1" cy="147.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="83.1" y="151.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">35</text></svg></div><div class="taskbox" style="min-height:1.9in;"><span class="hint">after rotating left at 20</span></div><div class="taskbox" style="min-height:1.9in;"><span class="hint">after rotating right at 50</span></div></div><ol class="saq" style="gap:0.1in;"><li>A classmate does only the right rotation at 50. Which node is the root then, and what's its BF? <span class="blank" style="min-width:0.5in;"></span> , <span class="blank" style="min-width:0.5in;"></span> Is the tree fixed? <span class="answer-rule" style="height:0.19in;"></span></li><li>Where did 35 end up, and why there? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 17</span><span>how tall can an AVL tree get?</span></div><div class="prompt" style="margin-bottom:0.04in;">Let N(h) be the <strong>fewest</strong> nodes that an AVL tree with height h can have. One subtree must have height h &minus; 1, and the other can be one shorter: N(h) = 1 + N(h &minus; 1) + N(h &minus; 2).</div><table class="trace"><tr><th style="width:0.8in">h</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th></tr><tr><td>N(h)</td><td>0</td><td>1</td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr></table><div class="twocol" style="margin-top:0.08in;"><div class="taskbox" style="min-height:1.7in;"><span class="hint">an AVL tree with height 4 and as few nodes as possible</span></div><div><ol class="saq" style="gap:0.1in;"><li>An AVL tree has 50 nodes. What's the tallest it could be? <span class="blank" style="min-width:0.5in;"></span> </li><li>What about a plain search tree with 50 nodes? <span class="blank" style="min-width:0.5in;"></span> </li><li>With 1,000,000 nodes, an AVL tree has at most 28 levels. The shortest tree possible has 20. Why don't AVL trees go for 20? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li></ol></div></div></div>
+    <div class="footer-rule"><span>3013 &middot; Week 8 &middot; due Mon Mar 22</span><span>page 7 of 7</span></div>
+  </section>
+
+</div>
