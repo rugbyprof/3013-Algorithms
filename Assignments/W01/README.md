@@ -37,3 +37,4 @@ Every snippet was compiled and run (Apple clang 21, `-std=c++17`).
 | File | What it is |
 | :-- | :-- |
 | [W01.pdf](./W01.pdf) | Blank worksheet (6 pages), built from [W01.html](./W01.html) |
+| [W01-Answers.md](./W01-Answers.md) | Markdown answer template. Copy it into your course repo as `Worksheets/W01/W01-Answers.md` and fill it in there |

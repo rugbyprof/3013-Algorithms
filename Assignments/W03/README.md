@@ -36,3 +36,4 @@ Every trace and count was produced by running code (Apple clang 21, `-std=c++17`
 | File | What it is |
 | :-- | :-- |
 | [W03.pdf](./W03.pdf) | Blank worksheet (6 pages), built from [W03.html](./W03.html) |
+| [W03-Answers.md](./W03-Answers.md) | Markdown answer template. Copy it into your course repo as `Worksheets/W03/W03-Answers.md` and fill it in there |
