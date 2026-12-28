@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 220" width="1168" height="220" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Fill in the table from the left</title><desc id="d">fib(0) to fib(5) are 0, 1, 1, 2, 3, 5. fib(6) is 3 + 5 = 8.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="220" fill="#fff"/>
+<text x="40" y="45" font-size="22" fill="#455968" text-anchor="start" font-weight="700">n</text>
+<text x="40" y="128" font-size="22" fill="#182637" text-anchor="start" font-weight="700">fib(n)</text>
+<text x="213" y="45" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">0</text>
+<rect x="160" y="84" width="106" height="66" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="213" y="126" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">0</text>
+<text x="319" y="45" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">1</text>
+<rect x="266" y="84" width="106" height="66" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="319" y="126" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<text x="425" y="45" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">2</text>
+<rect x="372" y="84" width="106" height="66" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="425" y="126" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<text x="531" y="45" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">3</text>
+<rect x="478" y="84" width="106" height="66" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="531" y="126" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<text x="637" y="45" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">4</text>
+<rect x="584" y="84" width="106" height="66" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<text x="637" y="126" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<text x="743" y="45" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">5</text>
+<rect x="690" y="84" width="106" height="66" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<text x="743" y="126" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<text x="849" y="45" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">6</text>
+<rect x="796" y="84" width="106" height="66" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="849" y="126" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<text x="955" y="45" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">7</text>
+<rect x="902" y="84" width="106" height="66" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="1061" y="45" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">8</text>
+<rect x="1008" y="84" width="106" height="66" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<path d="M637 154C637 215 837 215 837 156" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M743 154C743 186 817 186 817 156" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="869" y="200" font-size="23" fill="#79032b" text-anchor="start" font-weight="700">3 + 5 = 8</text>
+</svg>

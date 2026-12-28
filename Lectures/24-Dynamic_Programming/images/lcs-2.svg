@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 364" width="1168" height="364" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A and R do not match</title><desc id="d">Rows BREAD, columns BEARD. B: 1 1 1 1 1. R: 1 1 1 2 2. E: 1 2 2 2 2. A: 1 2 3 3.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="364" fill="#fff"/>
+<text x="142" y="34" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<text x="226" y="34" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<text x="310" y="34" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">A</text>
+<text x="394" y="34" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">R</text>
+<text x="478" y="34" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<text x="66" y="85" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">B</text>
+<rect x="100" y="46" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="142" y="86" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="184" y="46" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="226" y="86" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="268" y="46" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="310" y="86" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="352" y="46" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="394" y="86" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="436" y="46" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="478" y="86" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<text x="66" y="147" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">R</text>
+<rect x="100" y="108" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="142" y="148" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="184" y="108" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="226" y="148" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="268" y="108" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="310" y="148" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="352" y="108" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="394" y="148" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="436" y="108" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="478" y="148" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<text x="66" y="209" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">E</text>
+<rect x="100" y="170" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="142" y="210" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="184" y="170" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="226" y="210" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="268" y="170" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="310" y="210" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="352" y="170" width="84" height="62" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<text x="394" y="210" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="436" y="170" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="478" y="210" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<text x="66" y="271" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">A</text>
+<rect x="100" y="232" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="142" y="272" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<rect x="184" y="232" width="84" height="62" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="226" y="272" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<rect x="268" y="232" width="84" height="62" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<text x="310" y="272" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="352" y="232" width="84" height="62" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="394" y="272" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<rect x="436" y="232" width="84" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="66" y="333" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">D</text>
+<rect x="100" y="294" width="84" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="184" y="294" width="84" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="268" y="294" width="84" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="352" y="294" width="84" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="436" y="294" width="84" height="62" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<path d="M414 211V253" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M326 278H380" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<text x="600" y="110" font-size="26" fill="#79032b" text-anchor="start" font-weight="700">A and R don’t match.</text>
+<text x="600" y="162" font-size="26" fill="#182637" text-anchor="start" font-weight="700">Above: 2. To the left: 3.</text>
+<text x="600" y="214" font-size="26" fill="#182637" text-anchor="start" font-weight="700">Copy the larger one: 3.</text>
+</svg>

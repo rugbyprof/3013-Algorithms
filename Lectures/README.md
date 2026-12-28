@@ -25,5 +25,6 @@
 | — | [L21-Graphs](./21-Graphs/) | Introduction to graphs | Graph vocabulary, types, paths, and connectivity, with step-by-step animated slides and real-world examples. | N/A | N/A |
 | — | [L22-Graph_Algorithms](./22-Graph_Algorithms/) | Graph algorithms | Searching a graph, putting tasks in order, connecting everything cheaply, and finding the shortest path. | N/A | N/A |
 | — | [L23-Compression_Algorithms](./23-Compression_Algorithms/) | Data compression | Run-length encoding, Huffman coding, and LZW, traced by hand and measured on real files. | N/A | N/A |
+| — | [L24-Dynamic_Programming](./24-Dynamic_Programming/) | Dynamic programming | Solving each small problem once, with Fibonacci numbers, coins, the knapsack problem, and the longest common subsequence. | N/A | N/A |
 
-<sup>Last Updated: 2026-12-27 (Sun @ 19:32)</sup>
+<sup>Last Updated: 2026-12-28 (Mon @ 17:45)</sup>
