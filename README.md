@@ -76,15 +76,15 @@ I approach each course with the mindset that every class has a different set of 
 
 I call this my "problem based approach" to teaching. Usually a question is dealing with a specific problem, so I tailor my lectures to incorporate topics necessary to solve the problem. It also means topics do not get delivered in the same order every semester. Of course, I guide the solution we use to keep in line with content commensurate with overall course objectives.
 
-This method of content delivery is not for everyone. But based on the vast majority of course evaluations most students do enjoy my lecture style and content delivery. Having said this, I know my methods are not perfect and not every student responds positively. To alleviate distress for those students I create study guides for each exam. This way no matter what order content is delivered, they have a concrete list of topics whereby the exam is a subset of those topics. In fact, I give the students more than just a list of topics to study, I also provide example exam questions to that can be answered as part of the study process.
+This method of content delivery is not for everyone. But based on the vast majority of course evaluations most students do enjoy my lecture style and content delivery. Having said this, I know my methods are not perfect and not every student responds positively. To alleviate distress for those students I create study guides for each exam. This way no matter what order content is delivered, they have a concrete list of topics whereby the exam is a subset of those topics. In fact, I give the students more than just a list of topics to study, I also provide example exam questions that can be answered as part of the study process.
 
 ### How to Succeed
 
-I encourage every student to firstly just **go to class**! Beyond that, attempt to participate in class discussions and also ask questions in class. Believe me, classes that have many student questions with a subsequent discussion, seem do much better in understand a topic as a class.
+I encourage every student to firstly just **go to class**! Beyond that, attempt to participate in class discussions and also ask questions in class. Believe me, classes that have many student questions with a subsequent discussion, seem to do much better in understanding a topic as a class.
 
 More importantly you should interact with your fellow students outside of class as well. Start a study group, post links on Discord, ask questions on Discord! Stay involved with your classmates. Also, if you see posts on Discord, respond to these posts either with a text response or an emoticon reaction to the post. No one likes to post something, and then feel as no one has read it.
 
-If you need help in understanding a topic, you need to message me immediately so I can either text you a response, or zoom with you to get things cleared up. And yes I will zoom late into the evening if that is necessary. I'm not saying I'm at your beckon call, but I try to make myself very available.
+If you need help in understanding a topic, you need to message me immediately so I can either text you a response, or zoom with you to get things cleared up. And yes I will zoom late into the evening if that is necessary. I'm not saying I'm at your beck and call, but I try to make myself very available.
 
 Lastly, this isn't totally about your own success, but it helps me succeed. Asking me questions with direct message or on the course channel is a huge help! I can turn that question into (what the military calls) an "overhead correction", meaning I can clarify something to the entire class. It does not mean I will use your name (unless you publicly post it, then that is on you :) ), but it does give me the opportunity to clarify things to the entire class, since most questions tend to be what the majority of students in the class are thinking.
 
@@ -376,7 +376,7 @@ Tutoring is offered in Bolin 123 and at the Moffett Library Computer Lab.
 
 ### Students Requiring Accommodations
 
-I will always accommodate students in a way that benefits them. This doesn't always include the Disability Support Center. However, if that is the solution best for you, it is located in Clark Student Center Room 168, and their number is (940) 397-4140.
+I will always accommodate students in a way that benefits them. This doesn't always include the Disability Support Center. However, if that is the solution best for you, it is located in the Student Wellness Center, and their number is (940) 397-4140.
 
 <!-- CHECK: the department's Fall 2026 CMPS 1044 syllabus says "Disability Support Services, located in the Student Wellness Center, (940) 397-4140". Confirm the office's current name and location before publishing. -->
 
