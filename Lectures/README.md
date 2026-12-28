@@ -26,4 +26,4 @@
 | — | [L22-Graph_Algorithms](./22-Graph_Algorithms/) | Graph algorithms | Searching a graph, putting tasks in order, connecting everything cheaply, and finding the shortest path. | N/A | N/A |
 | — | [L23-Compression_Algorithms](./23-Compression_Algorithms/) | Data compression | Run-length encoding, Huffman coding, and LZW, traced by hand and measured on real files. | N/A | N/A |
 
-<sup>Last Updated: 2026-12-27 (Sun @ 10:33)</sup>
+<sup>Last Updated: 2026-12-27 (Sun @ 19:32)</sup>

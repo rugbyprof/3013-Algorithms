@@ -6,7 +6,8 @@ is_due: true
 id: P02
 name: P02
 title: Search Trees, Plain and Balanced
-description: BST insert, find, and remove, AVL rotations, and what balancing buys you
+description: BST insert, find, and remove, AVL rotations, and what balancing buys
+  you
 category: Assignments
 date_due:
   month: 3
