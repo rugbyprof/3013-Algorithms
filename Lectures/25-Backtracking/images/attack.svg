@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 384" width="450" height="384" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">What a queen attacks</title><desc id="d">A queen attacks everything in its row, its column, and both diagonals.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="450" height="384" fill="#fff"/>
+<rect x="40" y="6" width="74" height="74" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="114" y="6" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="188" y="6" width="74" height="74" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="262" y="6" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="336" y="6" width="74" height="74" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="40" y="80" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="114" y="80" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="188" y="80" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="262" y="80" width="74" height="74" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="336" y="80" width="74" height="74" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="40" y="154" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="114" y="154" width="74" height="74" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<rect x="188" y="154" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="262" y="154" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="336" y="154" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="40" y="228" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="114" y="228" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="188" y="228" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="262" y="228" width="74" height="74" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="336" y="228" width="74" height="74" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="40" y="302" width="74" height="74" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="114" y="302" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="188" y="302" width="74" height="74" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="262" y="302" width="74" height="74" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<rect x="336" y="302" width="74" height="74" rx="4" fill="#fff" stroke="#182637" stroke-width="2"/>
+<path d="M181 191L373 191" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M121 191L77 191" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M151 221L151 339" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M151 161L151 43" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M181 221L299 339" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M121 161L77 117" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M121 221L77 265" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M181 161L299 43" fill="none" stroke="#79032b" stroke-width="3" marker-end="url(#w)"/>
+<path d="M126.8 182L136.7 201.8L138.9 174.3L146.6 199.6L151 169.9L155.4 199.6L163.1 174.3L165.3 201.8L175.2 182L168.6 215L133.4 215z" fill="#182637"/>
+<circle cx="126.8" cy="178.7" r="3.9600000000000004" fill="#182637"/>
+<circle cx="138.9" cy="171" r="3.9600000000000004" fill="#182637"/>
+<circle cx="151" cy="166.6" r="3.9600000000000004" fill="#182637"/>
+<circle cx="163.1" cy="171" r="3.9600000000000004" fill="#182637"/>
+<circle cx="175.2" cy="178.7" r="3.9600000000000004" fill="#182637"/>
+</svg>

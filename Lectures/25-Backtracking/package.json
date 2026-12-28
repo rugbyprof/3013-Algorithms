@@ -1,0 +1,15 @@
+{
+  "name": "msu-marp-backtracking",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "figures": "node tools/figures.mjs",
+    "preview": "marp --theme-set themes/msu.css --allow-local-files --server decks",
+    "html": "marp decks/*.md --theme-set themes/msu.css && node tools/embed.mjs",
+    "pdf": "marp decks/*.md --theme-set themes/msu.css --allow-local-files --pdf",
+    "build": "npm run html && npm run pdf"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "4.5.1"
+  }
+}

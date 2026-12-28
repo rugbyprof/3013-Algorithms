@@ -26,5 +26,6 @@
 | — | [L22-Graph_Algorithms](./22-Graph_Algorithms/) | Graph algorithms | Searching a graph, putting tasks in order, connecting everything cheaply, and finding the shortest path. | N/A | N/A |
 | — | [L23-Compression_Algorithms](./23-Compression_Algorithms/) | Data compression | Run-length encoding, Huffman coding, and LZW, traced by hand and measured on real files. | N/A | N/A |
 | — | [L24-Dynamic_Programming](./24-Dynamic_Programming/) | Dynamic programming | Solving each small problem once, with Fibonacci numbers, coins, the knapsack problem, and the longest common subsequence. | N/A | N/A |
+| — | [L25-Backtracking](./25-Backtracking/) | Backtracking and choosing a strategy | Choose, explore, and undo, with subsets and N queens. Then five strategies, compared on the same problem. | N/A | N/A |
 
-<sup>Last Updated: 2026-12-28 (Mon @ 17:45)</sup>
+<sup>Last Updated: 2026-12-28 (Mon @ 17:51)</sup>

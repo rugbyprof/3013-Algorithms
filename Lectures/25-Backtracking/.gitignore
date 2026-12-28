@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+npm-debug.log*
+*.dSYM/
+examples/subsets
+examples/sum
+examples/queens
+examples/strategies

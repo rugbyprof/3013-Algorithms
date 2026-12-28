@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 410" width="1168" height="410" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Stop early</title><desc id="d">Take 6, and 2 are left. Taking 5 or 3 goes below 0, so those stop. Taking 2 leaves 0.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="410" fill="#fff"/>
+<path d="M90 228L90 244" stroke="#455968" stroke-width="3" stroke-dasharray="6 6" fill="none"/>
+<text x="90" y="264" font-size="18" fill="#455968" text-anchor="middle" font-weight="700">6 calls we skip</text>
+<rect x="38" y="182" width="104" height="46" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<text x="90" y="213" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">−3 left</text>
+<path d="M240 316L240 332" stroke="#455968" stroke-width="3" stroke-dasharray="6 6" fill="none"/>
+<text x="240" y="352" font-size="18" fill="#455968" text-anchor="middle" font-weight="700">2 calls we skip</text>
+<rect x="188" y="270" width="104" height="46" rx="4" fill="#f2dbe2" stroke="#182637" stroke-width="2"/>
+<text x="240" y="301" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">−1 left</text>
+<rect x="378" y="358" width="104" height="46" rx="4" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="430" y="389" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">0 left</text>
+<path d="M540 316L430 358" stroke="#455968" stroke-width="3" fill="none"/>
+<text x="451" y="341" font-size="18" fill="#79032b" text-anchor="end" font-weight="700">take 2</text>
+<rect x="488" y="270" width="104" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="540" y="301" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">2 left</text>
+<path d="M390 228L240 270" stroke="#455968" stroke-width="3" fill="none"/>
+<text x="281" y="253" font-size="18" fill="#79032b" text-anchor="end" font-weight="700">take 3</text>
+<path d="M390 228L540 270" stroke="#455968" stroke-width="3" fill="none"/>
+<text x="503" y="253" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">skip</text>
+<rect x="338" y="182" width="104" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="390" y="213" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">2 left</text>
+<path d="M240 140L90 182" stroke="#455968" stroke-width="3" fill="none"/>
+<text x="131" y="165" font-size="18" fill="#79032b" text-anchor="end" font-weight="700">take 5</text>
+<path d="M240 140L390 182" stroke="#455968" stroke-width="3" fill="none"/>
+<text x="353" y="165" font-size="18" fill="#79032b" text-anchor="start" font-weight="700">skip</text>
+<rect x="188" y="94" width="104" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="240" y="125" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">2 left</text>
+<path d="M420 52L240 94" stroke="#455968" stroke-width="3" fill="none"/>
+<text x="296" y="77" font-size="18" fill="#79032b" text-anchor="end" font-weight="700">take 6</text>
+<rect x="368" y="6" width="104" height="46" rx="4" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="420" y="37" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">8 left</text>
+<text x="720" y="60" font-size="24" fill="#79032b" text-anchor="start" font-weight="700">Which numbers add up to 8?</text>
+<text x="720" y="100" font-size="26" fill="#182637" text-anchor="start" font-weight="700">6, 5, 3, 2</text>
+<text x="720" y="170" font-size="22" fill="#182637" text-anchor="start" font-weight="700">Pink: below 0. Go back.</text>
+<text x="720" y="210" font-size="22" fill="#182637" text-anchor="start" font-weight="700">Gold: 0 left. Done!</text>
+<text x="720" y="280" font-size="28" fill="#79032b" text-anchor="start" font-weight="700">6 + 2 = 8</text>
+<text x="720" y="330" font-size="24" fill="#182637" text-anchor="start" font-weight="700">7 calls in place of 15</text>
+</svg>
