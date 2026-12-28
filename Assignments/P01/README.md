@@ -23,8 +23,8 @@ date_due:
 
 #### Due: Mon Feb 8, 2027
 
-- **Printed README:** in class, at 3:30 p.m.
-- **Code and README uploaded to your course repo:** by 11:59 p.m.
+- **Printout of your README:** turn it in at the **beginning of class** (3:30 p.m.).
+- **Code and README:** commit and push them to your course repo by **11:59 p.m.**
 
 ## Overview
 
@@ -150,7 +150,7 @@ Add a function to `main.cpp` that pushes 1,000,000 ints into a `std::vector<int>
 
 ## Deliverables
 
-- Create a folder called **P01** in the Assignments folder of your course GitHub repository.
+- Create a folder called **P01** in the **Programs** folder of your course GitHub repository: `your_repository/Programs/P01`
 - Put **all** files for this program in that folder:
   - `ArrayStack.hpp`
   - `main.cpp`
@@ -158,7 +158,8 @@ Add a function to `main.cpp` that pushes 1,000,000 ints into a `std::vector<int>
   - `growth.csv` and `thrash.csv` (from your own run)
   - `README.md` (your tables and answers)
 - Both `.cpp` files and `ArrayStack.hpp` need a program header comment like the one below.
-- Bring a **printed copy of your README** to class on the due date.
+- Commit and push your code by **11:59 p.m.** on the due date.
+- Turn in a **printout of your README** at the **beginning of class** on the due date.
 - Do not upload compiled programs (`main`, `test_stack`, `a.out`, `.exe`).
 
 ```cpp

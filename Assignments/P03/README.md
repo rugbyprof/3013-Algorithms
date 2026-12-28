@@ -24,8 +24,8 @@ date_due:
 
 #### Due: Wed May 5, 2027
 
-- **Printed README:** in class, at 3:30 p.m.
-- **Code and README uploaded to your course repo:** by 11:59 p.m.
+- **Printout of your README:** turn it in at the **beginning of class** (3:30 p.m.).
+- **Code and README:** commit and push them to your course repo by **11:59 p.m.**
 
 **This is an individual program.**
 
@@ -174,7 +174,8 @@ Write `aStar`. It is Dijkstra's algorithm with one change: the heap is sorted by
   - `routes.csv` and your four `.geojson` files (from your own run)
   - your screenshots
   - `README.md` (how to build and run it, your table, your maps, and your answers)
-- Bring a **printed copy of your README** to class on the due date.
+- Commit and push your code by **11:59 p.m.** on the due date.
+- Turn in a **printout of your README** at the **beginning of class** on the due date.
 - `StreetMap.hpp` and `main.cpp` need a program header comment like the one below.
 - Do not upload compiled programs (`main`, `test_map`, `a.out`, `.exe`).
 
