@@ -10,7 +10,7 @@ description: Register with GitHub and create a course repository
 category: Assignments
 date_due:
   month: 1
-  day: 21
+  day: 25
   year: 2027
   hour: 2359
 ```
@@ -23,7 +23,7 @@ date_due:
 
 |              |                                                                      |
 | :----------- | :------------------------------------------------------------------- |
-| **Due**      | Thursday, January 21, by 11:59 p.m.                                  |
+| **Due**      | Monday, January 25, by 11:59 p.m.                                    |
 | **Points**   | 100                                                                  |
 | **Submit**   | Your repository URL, wherever your instructor tells you to submit it |
 | **Time**     | About 30 to 45 minutes                                               |

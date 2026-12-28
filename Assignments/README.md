@@ -2,7 +2,7 @@
 
 | Is Due | Folder | Title | Description | Date Due | Days Left |
 | :-----: | :-----: | :---- | :---------- | :------- | :-------: |
-| Yes | [A01](./A01/) | GitHub Assignment | Register with GitHub and create a course repository | Jan 21st @ 11:59 PM | 24 |
+| Yes | [A01](./A01/) | GitHub Assignment | Register with GitHub and create a course repository | Jan 25th @ 11:59 PM | 28 |
 | Yes | [W01](./W01/) | Arrays vs Linked Lists | Memory layout, operation costs, and a prerequisite check | Jan 25th @ 3:30 PM | 28 |
 | Yes | [Q01](./Q01/) | Arrays vs Linked Lists | Memory layout, operation costs, and a prerequisite check | Jan 27th @ 4:30 PM | 30 |
 | Yes | [W02](./W02/) | Array-Based Lists & Big-O | ArrayStack, ArrayDeque, Big-O/Omega/Theta, counting loops, brute force | Feb 1st @ 3:30 PM | 35 |
@@ -15,4 +15,4 @@
 | Yes | [P02](./P02/) | Search Trees, Plain and Balanced | BST insert, find, and remove, AVL rotations, and what balancing buys you | Mar 29th @ 3:30 PM | 91 |
 | Yes | [P03](./P03/) | Find the Way | Routes on the real streets of Wichita Falls with BFS and Dijkstra, drawn with GeoJSON | May 5th @ 3:30 PM | 128 |
 
-<sup>Last Updated: 2026-12-28 (Mon @ 08:59)</sup>
+<sup>Last Updated: 2026-12-28 (Mon @ 09:01)</sup>
