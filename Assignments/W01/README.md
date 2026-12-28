@@ -12,14 +12,14 @@ date_due:
   month: 1
   day: 25
   year: 2027
-  hour: 1530
+  hour: 2359
 ```
 
 </details>
 
 ## Worksheet 01 — Arrays vs Linked Lists
 
-Covers week 1 (Wed Jan 20). Due **Monday, January 25, by 3:30 p.m.** in your course repo.
+Covers week 1 (Wed Jan 20). Due **Monday, January 25, by 11:59 p.m.** in your course repo.
 
 Review worksheet covering:
 

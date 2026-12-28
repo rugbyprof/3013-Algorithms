@@ -12,14 +12,14 @@ date_due:
   month: 2
   day: 1
   year: 2027
-  hour: 1530
+  hour: 2359
 ```
 
 </details>
 
 ## Worksheet 02 — Array-Based Lists & Big-O
 
-Covers week 2 (Mon Jan 25 and Wed Jan 27). Due **Monday, February 1, by 3:30 p.m.** in your course repo.
+Covers week 2 (Mon Jan 25 and Wed Jan 27). Due **Monday, February 1, by 11:59 p.m.** in your course repo.
 
 Review worksheet covering:
 

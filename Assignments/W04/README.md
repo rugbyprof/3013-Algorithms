@@ -13,14 +13,14 @@ date_due:
   month: 2
   day: 15
   year: 2027
-  hour: 1530
+  hour: 2359
 ```
 
 </details>
 
 ## Worksheet 04 — Recursion, Binary Search & O(n²) Sorts
 
-Covers week 4 (Mon Feb 8 and Wed Feb 10). Due **Monday, February 15, by 3:30 p.m.** in your course repo.
+Covers week 4 (Mon Feb 8 and Wed Feb 10). Due **Monday, February 15, by 11:59 p.m.** in your course repo.
 
 Review worksheet covering:
 

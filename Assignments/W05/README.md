@@ -13,14 +13,14 @@ date_due:
   month: 2
   day: 22
   year: 2027
-  hour: 1530
+  hour: 2359
 ```
 
 </details>
 
 ## Worksheet 05 — Merge Sort, Quicksort & Linear Sorts
 
-Covers week 5 (Mon Feb 15 and Wed Feb 17). Due **Monday, February 22, by 3:30 p.m.** in your course repo. It's the last worksheet before Exam 1 (Wed Feb 24).
+Covers week 5 (Mon Feb 15 and Wed Feb 17). Due **Monday, February 22, by 11:59 p.m.** in your course repo. It's the last worksheet before Exam 1 (Wed Feb 24).
 
 Review worksheet covering:
 

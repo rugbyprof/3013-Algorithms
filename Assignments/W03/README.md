@@ -13,14 +13,14 @@ date_due:
   month: 2
   day: 8
   year: 2027
-  hour: 1530
+  hour: 2359
 ```
 
 </details>
 
 ## Worksheet 03 — Linked Lists, Stacks & Queues
 
-Covers week 3 (Mon Feb 1 and Wed Feb 3). Due **Monday, February 8, by 3:30 p.m.** in your course repo.
+Covers week 3 (Mon Feb 1 and Wed Feb 3). Due **Monday, February 8, by 11:59 p.m.** in your course repo.
 
 Review worksheet covering:
 

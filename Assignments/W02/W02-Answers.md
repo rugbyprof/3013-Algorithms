@@ -11,7 +11,7 @@
 1. Copy this file into your course repo as `Worksheets/W02/W02-Answers.md`.
 2. Replace every `...` with your answer. Leave the questions and headings alone so your answers are easy to find.
 3. Put code answers inside the ` ```cpp ` blocks.
-4. Run `git add`, `git commit`, and `git push` by **3:30 p.m. Monday, February 1**. Work that isn't pushed isn't turned in.
+4. Run `git add`, `git commit`, and `git push` by **11:59 p.m. Monday, February 1**. Work that isn't pushed isn't turned in.
 
 ---
 
