@@ -74,13 +74,6 @@ The review days in weeks 6, 10 and 13 absorb most slippage. After that, these to
 - Red-black trees (week 9)
 - A* search (week 14)
 
-### Changes From the README Topic List
-
-- **Moved sorting earlier** (weeks 4–5), so it goes with complexity and recursion and gives Exam 1 more content.
-- **Added:** amortized cost (with array resizing), heap sort, BST delete, topological sort, union-find (Kruskal's needs it), dynamic programming and backtracking lectures.
-- **Scheduled the algorithm strategies** from the README's category list, which had no slot.
-- **Made "possibly" topics flex items:** Fibonacci heap, red-black trees, A*.
-
 >[!IMPORTANT]
 > - This schedule is **tentative**. Class questions and interests may change the order or pace (see *Teaching Approach* in the [README](./README.md)). Exam dates are firm unless announced in class. A study guide is posted before every exam.
 >
