@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>AVL Trees &amp; Tries</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --paper: #f5f6f2;
+    --paper-line: #dfe3da;
+    --ink: #1c211d;
+    --ink-soft: #55605a;
+    --rule: #c7cec4;
+    --accent: #2f6f5e;
+    --accent-soft: #e4ede9;
+    --amber: #9c5a1f;
+    --amber-soft: #f3e6d6;
+    --code-bg: #eceee7;
+    --code-border: #d3d8cd;
+    --shadow: rgba(20, 30, 24, 0.18);
+    --wrap-bg: #e4e6de;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #14181a;
+      --paper-line: #23282a;
+      --ink: #e9ece6;
+      --ink-soft: #a9b3aa;
+      --rule: #3a413b;
+      --accent: #6fc2a8;
+      --accent-soft: #1c2f29;
+      --amber: #e0a25f;
+      --amber-soft: #332417;
+      --code-bg: #1c211f;
+      --code-border: #333b34;
+      --shadow: rgba(0, 0, 0, 0.5);
+      --wrap-bg: #0c0f0d;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #14181a;
+    --paper-line: #23282a;
+    --ink: #e9ece6;
+    --ink-soft: #a9b3aa;
+    --rule: #3a413b;
+    --accent: #6fc2a8;
+    --accent-soft: #1c2f29;
+    --amber: #e0a25f;
+    --amber-soft: #332417;
+    --code-bg: #1c211f;
+    --code-border: #333b34;
+    --shadow: rgba(0, 0, 0, 0.5);
+    --wrap-bg: #0c0f0d;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--wrap-bg);
+    color: var(--ink);
+    font-family: "Source Sans 3", system-ui, sans-serif;
+    margin: 0;
+    padding: 2.5rem 1rem 4rem;
+  }
+
+  .wrap {
+    max-width: 100%;
+    overflow-x: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.25rem;
+  }
+
+  .sheet {
+    width: 8.5in;
+    min-height: 11in;
+    flex: 0 0 auto;
+    background:
+      linear-gradient(var(--paper-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--paper-line) 1px, transparent 1px),
+      var(--paper);
+    background-size: 0.25in 0.25in, 0.25in 0.25in, auto;
+    background-position: -1px -1px;
+    box-shadow: 0 12px 32px var(--shadow);
+    padding: 0.42in 0.62in;
+    position: relative;
+  }
+
+  .band {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 0.1in;
+    margin-bottom: 0.08in;
+  }
+  .eyebrow {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h1 {
+    font-family: "Archivo", sans-serif;
+    font-weight: 800;
+    font-size: 1.55rem;
+    letter-spacing: -0.01em;
+    margin: 0.05em 0 0;
+    text-wrap: balance;
+  }
+  .tagline {
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    margin-top: 0.08in;
+  }
+
+  .idbar {
+    display: flex;
+    gap: 1.4em;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.74rem;
+    color: var(--ink-soft);
+    margin-bottom: 0.12in;
+    flex-wrap: wrap;
+  }
+  .idbar span { white-space: nowrap; }
+  .fill {
+    display: inline-block;
+    border-bottom: 1px solid var(--ink-soft);
+    min-width: 1.6in;
+    height: 1.05em;
+  }
+
+  .part-head {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    margin: 0.1in 0 0.06in;
+  }
+  .part-tag {
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 600;
+    font-size: 0.82rem;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+    padding: 0.04em 0.5em;
+  }
+  .part-title {
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.01em;
+  }
+  .part-note {
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+    margin-left: auto;
+  }
+
+  .copy {
+    font-size: 0.79rem;
+    line-height: 1.42;
+    margin: 0 0 0.08in;
+  }
+
+  ol.blanks {
+    margin: 0;
+    padding-left: 1.3em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.075in;
+  }
+  ol.blanks li {
+    font-size: 0.8rem;
+    line-height: 1.32;
+  }
+  .blank {
+    display: inline-block;
+    border-bottom: 1.3px solid var(--ink);
+    min-width: 1.15in;
+    height: 1em;
+    vertical-align: -0.15em;
+  }
+  code.k {
+    font-family: "JetBrains Mono", monospace;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 3px;
+    padding: 0.02em 0.32em;
+    font-size: 0.85em;
+  }
+
+  .wordbank {
+    margin-top: 0.08in;
+    border: 1px dashed var(--rule);
+    border-radius: 4px;
+    padding: 0.06in 0.14in;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.7rem;
+    color: var(--ink-soft);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.08in 0.3in;
+  }
+  .wordbank strong {
+    color: var(--ink);
+    font-family: "Source Sans 3", sans-serif;
+    font-weight: 600;
+    margin-right: 0.1in;
+  }
+
+  .snippet {
+    border-left: 3px solid var(--amber);
+    background: var(--amber-soft);
+    border-radius: 0 5px 5px 0;
+    padding: 0.06in 0.11in;
+    margin-bottom: 0.045in;
+  }
+  .snippet-head {
+    display: flex;
+    justify-content: space-between;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    color: var(--amber);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 0.04in;
+  }
+  pre {
+    margin: 0 0 0.06in;
+    overflow-x: auto;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 4px;
+    padding: 0.06in 0.1in;
+  }
+  pre, pre code {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.6rem;
+    line-height: 1.2;
+    color: var(--ink);
+    white-space: pre;
+  }
+  .prompt {
+    font-size: 0.73rem;
+    line-height: 1.26;
+  }
+  .answer-rule {
+    display: block;
+    border-bottom: 1px solid var(--ink-soft);
+    height: 0.17in;
+    margin-top: 0.03in;
+  }
+
+  .twocol {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.1in;
+  }
+  .twocol .span2 { grid-column: 1 / -1; }
+
+  ol.saq {
+    margin: 0;
+    padding-left: 1.25em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.05in;
+  }
+  ol.saq li {
+    font-size: 0.75rem;
+    line-height: 1.22;
+  }
+  ol.saq .answer-rule { margin-top: 0.02in; height: 0.11in; }
+  ol.saq .answer-rule + .answer-rule { margin-top: 0.03in; }
+
+  .diagram {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.62rem;
+    line-height: 1.3;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 4px;
+    padding: 0.08in 0.14in;
+    margin: 0 0 0.08in;
+    white-space: pre;
+  }
+
+  .matchlist {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.05in;
+  }
+  .matchlist li {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.3in;
+    font-size: 0.78rem;
+  }
+  .matchlist code.k { font-size: 0.82em; }
+  .verdict-blank {
+    display: inline-block;
+    border-bottom: 1.3px solid var(--ink);
+    min-width: 1.3in;
+    height: 1em;
+    flex: 0 0 auto;
+  }
+
+  .taskbox {
+    border: 1px dashed var(--rule);
+    border-radius: 5px;
+    background: var(--code-bg);
+    min-height: 1.9in;
+    padding: 0.08in 0.12in;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.62rem;
+    color: var(--ink-soft);
+    margin: 0 0 0.08in;
+  }
+  .taskbox .hint { font-style: italic; }
+
+  table.trace, table.cheat {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.74rem;
+    margin: 0 0 0.08in;
+  }
+  table.trace th, table.trace td,
+  table.cheat th, table.cheat td {
+    border: 1px solid var(--rule);
+    padding: 0.06in 0.09in;
+    text-align: left;
+    vertical-align: top;
+  }
+  table.trace th, table.cheat th {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .predictgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.1in;
+    font-size: 0.75rem;
+  }
+  .predictgrid .obj { font-family: "JetBrains Mono", monospace; color: var(--accent); margin-bottom: 0.02in; }
+  .predictgrid dl { margin: 0; }
+  .predictgrid dt { display: inline-block; min-width: 0.6in; color: var(--ink-soft); }
+
+  .footer-rule {
+    position: absolute;
+    bottom: 0.3in;
+    left: 0.62in;
+    right: 0.62in;
+    display: flex;
+    justify-content: space-between;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    color: var(--ink-soft);
+    border-top: 1px solid var(--rule);
+    padding-top: 0.06in;
+  }
+
+  @page { size: letter; margin: 0; }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .wrap { gap: 0; align-items: stretch; }
+    .sheet {
+      box-shadow: none;
+      width: 8.5in;
+      min-height: 11in;
+      page-break-after: always;
+    }
+  }
+  @media (max-width: 9in) {
+    .sheet { width: 100%; min-width: 8.5in; }
+  }
+  pre, code, .diagram { font-variant-ligatures: none; }   /* show >= and != as typed */
+  .twocol { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }   /* long code lines must not squeeze the other column */
+  .compact table.cheat { font-size: 0.71rem; }   /* cheat-sheet page: tighter tables */
+  .compact table.cheat th, .compact table.cheat td { padding: 0.04in 0.08in; }
+</style>
+
+
+<div class="wrap">
+
+  <!-- PAGE -->
+  <section class="sheet">
+    <div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>AVL Trees &amp; Tries</h1><div class="tagline">Review worksheet &mdash; AVL insert and delete, building, searching, and pruning a trie, what a trie costs, and a short look at red-black trees</div></div></div>
+    <div class="idbar"><span>Name <span class="fill"></span></span><span>Date <span class="fill" style="min-width:1in;"></span></span><span>GitHub user <span class="fill" style="min-width:1.3in;"></span></span></div><p class="copy">Answer on this sheet <strong>or</strong> in the Markdown template <code class="k">W08-Answers.md</code>. Either way, the template goes into your course repo by <strong>11:59 p.m. Monday, March 29</strong>. This sheet covers week 9 (Monday, March 22 and Wednesday, March 24). It's the last one before <strong>Exam 2 (Wednesday, March 31)</strong>, and <strong>Quiz 8 (Wednesday, April 7)</strong> is drawn from it.</p><div class="part-head"><span class="part-tag">part 1</span><span class="part-title">AVL Insert and Delete</span><span class="part-note">repair on the way back up</span></div><p class="copy">As in W07, height counts levels, and BF = height(right) &minus; height(left). After an insert or a delete, go back up toward the root. At the first node <strong>z</strong> with BF &minus;2 or +2, look at its taller child <strong>y</strong>:</p><table class="trace"><tr><th style="width:0.9in">BF(z)</th><th style="width:1.1in">BF(y)</th><th style="width:0.8in">Case</th><th>Repair</th></tr><tr><td>&minus;2</td><td>&minus;1 or 0</td><td>LL</td><td>right at z</td></tr><tr><td>&minus;2</td><td>+1</td><td>LR</td><td>left at y, then right at z</td></tr><tr><td>+2</td><td>+1 or 0</td><td>RR</td><td>left at z</td></tr><tr><td>+2</td><td>&minus;1</td><td>RL</td><td>right at y, then left at z</td></tr></table><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 1</span><span>eight inserts</span></div><div class="prompt" style="margin-bottom:0.04in;">Insert <code class="k">30 40 50 10 20 60 55 45</code> into an empty AVL tree, in that order. Three of the inserts need a repair. Fill in a row for each one.</div><table class="trace"><tr><th style="width:0.65in">Insert</th><th style="width:0.5in">z</th><th style="width:0.65in">BF(z)</th><th style="width:0.5in">y</th><th style="width:0.65in">BF(y)</th><th style="width:0.65in">Case</th><th>Rotations, in order</th><th style="width:0.9in">Root now</th></tr><tr><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr><tr><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr><tr><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr></table><div style="height:0.08in;"></div><div class="taskbox" style="min-height:1.75in;"><span class="hint">the tree after all eight inserts</span></div><ol class="saq" style="gap:0.1in;"><li>In a plain search tree, how tall would the same eight inserts make it? <span class="blank" style="min-width:0.5in;"></span> And the AVL tree? <span class="blank" style="min-width:0.5in;"></span> </li><li>Insert the same eight values in the opposite order. Do you get the same AVL tree? Check the root. <span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+    <div class="footer-rule"><span>3013 &middot; Week 9 &middot; due Mon Mar 29</span><span>page 1 of 6</span></div>
+  </section>
+
+  <!-- PAGE -->
+  <section class="sheet">
+    <div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>AVL Trees &amp; Tries</h1><div class="tagline">Review worksheet &mdash; AVL insert and delete, building, searching, and pruning a trie, what a trie costs, and a short look at red-black trees</div></div></div>
+    <div class="snippet"><div class="snippet-head"><span>Question 2</span><span>delete, then repair</span></div><div class="twocol" style="align-items:center;"><div><div class="prompt" style="margin-bottom:0.04in;">Delete as in W07: with two children, the <strong>smallest value in the right subtree</strong> takes the node's place, and then its old node is removed. Then check the balance factors, going up from the node that was really removed.</div><div class="prompt">Start from this AVL tree <strong>each time</strong>. If no repair is needed, write &ldquo;none&rdquo; under Rotations.</div></div><div><svg viewBox="0 0 270 150" style="display:block;margin:0 auto;width:2.81in;height:auto;"><line x1="135.0" y1="15.0" x2="67.5" y2="55.0" stroke="#555" stroke-width="1.3"/><line x1="135.0" y1="15.0" x2="202.5" y2="55.0" stroke="#555" stroke-width="1.3"/><line x1="67.5" y1="55.0" x2="33.8" y2="95.0" stroke="#555" stroke-width="1.3"/><line x1="67.5" y1="55.0" x2="101.2" y2="95.0" stroke="#555" stroke-width="1.3"/><line x1="202.5" y1="55.0" x2="236.2" y2="95.0" stroke="#555" stroke-width="1.3"/><line x1="101.2" y1="95.0" x2="84.4" y2="135.0" stroke="#555" stroke-width="1.3"/><line x1="101.2" y1="95.0" x2="118.1" y2="135.0" stroke="#555" stroke-width="1.3"/><circle cx="135.0" cy="15.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="135.0" y="19.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">40</text><circle cx="67.5" cy="55.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="67.5" y="59.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">20</text><circle cx="202.5" cy="55.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="202.5" y="59.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">60</text><circle cx="33.8" cy="95.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="33.8" y="99.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">10</text><circle cx="101.2" cy="95.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="101.2" y="99.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">30</text><circle cx="236.2" cy="95.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="236.2" y="99.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">70</text><circle cx="84.4" cy="135.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="84.4" y="139.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">25</text><circle cx="118.1" cy="135.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="118.1" y="139.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">35</text></svg></div></div><div style="height:0.06in;"></div><table class="trace"><tr><th style="width:0.7in">Delete</th><th style="width:0.45in">z</th><th style="width:0.65in">BF(z)</th><th style="width:0.45in">y</th><th style="width:0.65in">BF(y)</th><th>Rotations, in order</th><th style="width:0.85in">Root now</th><th style="width:0.95in">Height now</th></tr><tr><td>35</td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr><tr><td>10</td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr><tr><td>70</td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr><tr><td>40</td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr></table><div style="height:0.08in;"></div><div class="twocol"><div class="taskbox" style="min-height:1.75in;"><span class="hint">after deleting 10</span></div><div class="taskbox" style="min-height:1.75in;"><span class="hint">after deleting 70</span></div></div><ol class="saq" style="gap:0.1in;"><li>When you deleted 10, BF(y) was 0. After the repair, what are BF(20) and BF(30)? <span class="blank" style="min-width:0.5in;"></span> , <span class="blank" style="min-width:0.5in;"></span> How is that different from a single rotation after an insert, as in your first repair in Question 1? <span class="answer-rule" style="height:0.19in;"></span></li><li>For an insert, you can pick the case by looking at which way the new value went. Why can't you do that for a delete? What do you look at instead? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 3</span><span>is it worth it?</span></div><ol class="saq" style="gap:0.1in;"><li>What is the Big-O of find, insert, and delete in an AVL tree? <span class="blank" style="min-width:0.9in;"></span> And in the worst plain search tree? <span class="blank" style="min-width:0.9in;"></span> </li><li>An AVL tree stores each node's height. If it had to count the levels again each time it needed one, what would one insert cost? Why? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+    <div class="footer-rule"><span>3013 &middot; Week 9 &middot; due Mon Mar 29</span><span>page 2 of 6</span></div>
+  </section>
+
+  <!-- PAGE -->
+  <section class="sheet">
+    <div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>AVL Trees &amp; Tries</h1><div class="tagline">Review worksheet &mdash; AVL insert and delete, building, searching, and pruning a trie, what a trie costs, and a short look at red-black trees</div></div></div>
+    <div class="part-head"><span class="part-tag">part 2</span><span class="part-title">Tries</span><span class="part-note">the path spells the word</span></div><div class="twocol" style="grid-template-columns:minmax(0,2.4fr) minmax(0,1fr);align-items:center;"><div><p class="copy" style="margin:0 0 0.05in;">In a <strong>trie</strong>, no node stores a word. The path from the root spells it, and a mark says that a word ends there. This is the trie for AT, ATE, and AS. A double ring is a mark.</p><pre style="margin:0;"><code>struct Node {
+    Node *child[26] = {};   // one link per letter
+    bool isWord = false;    // does a word end here?
+};
+Node *root = new Node;      // the empty string</code></pre></div><div><svg viewBox="0 0 80 138" style="display:block;margin:0 auto;width:0.83in;height:auto;"><line x1="60.0" y1="87.0" x2="60.0" y2="123.0" stroke="#555" stroke-width="1.3"/><line x1="40.0" y1="51.0" x2="20.0" y2="87.0" stroke="#555" stroke-width="1.3"/><line x1="40.0" y1="51.0" x2="60.0" y2="87.0" stroke="#555" stroke-width="1.3"/><line x1="40.0" y1="15.0" x2="40.0" y2="51.0" stroke="#555" stroke-width="1.3"/><circle cx="20.0" cy="87.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.3"/><circle cx="20.0" cy="87.0" r="9" fill="none" stroke="#1f1f1f" stroke-width="1.3"/><text x="20.0" y="90.8" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1f1f1f">S</text><circle cx="60.0" cy="123.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.3"/><circle cx="60.0" cy="123.0" r="9" fill="none" stroke="#1f1f1f" stroke-width="1.3"/><text x="60.0" y="126.8" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1f1f1f">E</text><circle cx="60.0" cy="87.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.3"/><circle cx="60.0" cy="87.0" r="9" fill="none" stroke="#1f1f1f" stroke-width="1.3"/><text x="60.0" y="90.8" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1f1f1f">T</text><circle cx="40.0" cy="51.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.3"/><text x="40.0" y="54.8" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1f1f1f">A</text><circle cx="40.0" cy="15.0" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.3"/><text x="40.0" y="18.8" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1f1f1f"></text></svg></div></div><div class="snippet" style="margin-top:0.1in;"><div class="snippet-head"><span>Question 4</span><span>build one</span></div><div class="prompt" style="margin-bottom:0.04in;">Insert these words into an empty trie, in this order. How many new nodes does each one make?</div><table class="trace"><tr><th style="width:0.95in">Word</th><th>BE</th><th>BEE</th><th>BET</th><th>SON</th><th>SO</th><th>BEEP</th><th>SOB</th><th>BAT</th></tr><tr><td>New nodes</td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr></table><div style="height:0.08in;"></div><div class="taskbox" style="min-height:2.7in;"><span class="hint">the finished trie: circle the marked nodes twice</span></div><ol class="saq" style="gap:0.1in;"><li>How many nodes are there, counting the root? <span class="blank" style="min-width:0.5in;"></span> Which word made no new nodes? <span class="blank" style="min-width:0.5in;"></span> What did inserting it change? <span class="answer-rule" style="height:0.19in;"></span></li><li>Insert the words in a different order. Is the trie the same? How is that different from Question 1? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><p class="copy" style="margin:0.1in 0 0;">Questions 5 to 9 use the trie you just built.</p>
+    <div class="footer-rule"><span>3013 &middot; Week 9 &middot; due Mon Mar 29</span><span>page 3 of 6</span></div>
+  </section>
+
+  <!-- PAGE -->
+  <section class="sheet">
+    <div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>AVL Trees &amp; Tries</h1><div class="tagline">Review worksheet &mdash; AVL insert and delete, building, searching, and pruning a trie, what a trie costs, and a short look at red-black trees</div></div></div>
+    <div class="snippet"><div class="snippet-head"><span>Question 5</span><span>search</span></div><div class="prompt" style="margin-bottom:0.04in;">How many links can you follow before the path runs out, or the word ends? Is the word in the trie? If not, is it because there's <strong>no link</strong>, or <strong>no mark</strong>?</div><table class="trace"><tr><th style="width:1.2in">Search for</th><th style="width:1.3in">Links followed</th><th style="width:1.3in">Found? (y / n)</th><th>If not, why not?</th></tr><tr><td>BEEP</td><td style="height:0.28in;"></td><td style="height:0.28in;"></td><td style="height:0.28in;"></td></tr><tr><td>BA</td><td style="height:0.28in;"></td><td style="height:0.28in;"></td><td style="height:0.28in;"></td></tr><tr><td>BEET</td><td style="height:0.28in;"></td><td style="height:0.28in;"></td><td style="height:0.28in;"></td></tr><tr><td>SONG</td><td style="height:0.28in;"></td><td style="height:0.28in;"></td><td style="height:0.28in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>Finding BEEP takes 4 steps here. How many would it take if the trie held a million more words? <span class="blank" style="min-width:0.5in;"></span> Why? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 6</span><span>find the bugs</span></div><div class="twocol"><pre style="margin:0;"><code>bool contains(const string &amp;word) {
+    Node *n = root;
+    for (char c : word)
+        n = n-&gt;child[c - 'A'];
+    return n != nullptr;
+}</code></pre><div><div class="prompt">Here <code class="k">contains("BEE")</code> returns <code class="k">true</code>, as it should. Give a word that gets the wrong answer, and one that crashes. Fix both.</div><span class="answer-rule"></span><span class="answer-rule"></span><span class="answer-rule"></span><span class="answer-rule"></span></div></div><ol class="saq" style="gap:0.1in;"><li>What does <code class="k">contains("be")</code> do, and why? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 7 &mdash; Write It</span><span>the longest match</span></div><div class="prompt" style="margin-bottom:0.04in;">Write <code class="k">string longestWord(Node *root, const string &amp;s)</code>. It returns the longest word in the trie that <code class="k">s</code> starts with, or <code class="k">""</code> if there isn't one. For BEEPER it returns BEEP, and for BED it returns BE. Go down the trie only once.</div><div class="taskbox" style="min-height:2.5in;"></div><ol class="saq" style="gap:0.1in;"><li>For SONG: <span class="blank" style="min-width:0.8in;"></span> For BATH: <span class="blank" style="min-width:0.8in;"></span> For BOOK: <span class="blank" style="min-width:0.8in;"></span> </li></ol></div>
+    <div class="footer-rule"><span>3013 &middot; Week 9 &middot; due Mon Mar 29</span><span>page 4 of 6</span></div>
+  </section>
+
+  <!-- PAGE -->
+  <section class="sheet">
+    <div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>AVL Trees &amp; Tries</h1><div class="tagline">Review worksheet &mdash; AVL insert and delete, building, searching, and pruning a trie, what a trie costs, and a short look at red-black trees</div></div></div>
+    <div class="snippet"><div class="snippet-head"><span>Question 8</span><span>autocomplete</span></div><ol class="blanks"><li>A user types BE. List the words in the order that <code class="k">collect</code> from class finds them: <span class="blank" style="min-width:2.6in;"></span> </li><li>How many nodes does <code class="k">collect</code> visit, counting the node for BE? <span class="blank" style="min-width:0.5in;"></span> Nobody sorted the words. Why do they come out in alphabetical order? <span class="answer-rule"></span><span class="answer-rule"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 9</span><span>remove</span></div><div class="prompt" style="margin-bottom:0.04in;">To remove a word, take off its mark. Then go back up, and delete nodes until you get to one that's marked or has a child. Start from the whole trie <strong>each time</strong>. How many nodes are deleted?</div><table class="trace"><tr><th style="width:1.3in">Remove</th><th>BE</th><th>BET</th><th>BEEP</th><th>BAT</th><th>SO</th></tr><tr><td>Nodes deleted</td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td><td style="height:0.29in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>Now remove SON, then SOB, then SO, keeping each change. Nodes deleted: <span class="blank" style="min-width:0.4in;"></span> , <span class="blank" style="min-width:0.4in;"></span> , <span class="blank" style="min-width:0.4in;"></span> Nodes left, counting the root: <span class="blank" style="min-width:0.4in;"></span> </li><li>A classmate's <code class="k">remove("BEE")</code> deletes the second E. What goes wrong? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 10</span><span>what does it cost?</span></div><ol class="blanks"><li>A node with 26 links and a <code class="k">bool</code> takes 216 bytes: 26 &times; 8 = 208 for the links, and the <code class="k">bool</code> rounds it up to the next multiple of 8. How big is a node for phone numbers, with only the digits 0 to 9? <span class="blank" style="min-width:0.8in;"></span> </li><li>A trie has at most one node per letter, plus the root. For 1,000 words with 8 letters each, that's at most <span class="blank" style="min-width:0.8in;"></span> nodes. Why will a real trie have fewer? <span class="answer-rule"></span></li><li>In class, the dictionary's trie took 72 MB, but a sorted array of the same words took 3 MB. Where does all that space go? <span class="answer-rule"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 11</span><span>side by side</span></div><div class="prompt" style="margin-bottom:0.04in;">There are n words, and each one has at most L letters. Comparing two words takes up to L steps. Fill in the Big-O.</div><table class="trace"><tr><th style="width:2.2in">Stored as</th><th>Find a word</th><th>Add a word</th></tr><tr><td>Sorted array</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>AVL tree of words</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Trie</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr></table><div style="height:0.06in;"></div><div class="prompt" style="margin-bottom:0.04in;">Which of the three would you use? Give a reason.</div><ol class="saq" style="gap:0.1in;"><li>A phone suggests names from the letters typed so far, and new contacts are added often. <span class="answer-rule" style="height:0.19in;"></span></li><li>A small device has a fixed word list, looks up whole words, and has very little memory. <span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+    <div class="footer-rule"><span>3013 &middot; Week 9 &middot; due Mon Mar 29</span><span>page 5 of 6</span></div>
+  </section>
+
+  <!-- PAGE -->
+  <section class="sheet">
+    <div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>AVL Trees &amp; Tries</h1><div class="tagline">Review worksheet &mdash; AVL insert and delete, building, searching, and pruning a trie, what a trie costs, and a short look at red-black trees</div></div></div>
+    <div class="part-head"><span class="part-tag">part 3</span><span class="part-title">A Short Look at Red-Black Trees</span><span class="part-note">only if we got to it in class</span></div><p class="copy">If we didn't cover red-black trees in class, skip this part. A red-black tree is a search tree with colored nodes, and these rules: (1) every node is red or black; (2) the root is black; (3) an empty link counts as black; (4) a red node has no red child; (5) from any node, every path down to an empty link has the same number of black nodes.</p><div class="snippet"><div class="snippet-head"><span>Question 12</span><span>which rule is broken?</span></div><div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0.1in;text-align:center;font-size:0.78rem;"><div><strong>Tree A</strong><svg viewBox="0 0 200 100" style="display:block;margin:0 auto;width:2.08in;height:auto;"><line x1="100.0" y1="14.0" x2="50.0" y2="50.0" stroke="#555" stroke-width="1.3"/><line x1="100.0" y1="14.0" x2="150.0" y2="50.0" stroke="#555" stroke-width="1.3"/><line x1="50.0" y1="50.0" x2="25.0" y2="86.0" stroke="#555" stroke-width="1.3"/><line x1="50.0" y1="50.0" x2="75.0" y2="86.0" stroke="#555" stroke-width="1.3"/><circle cx="100.0" cy="14.0" r="11" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="1.4"/><text x="100.0" y="18.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#fff">20</text><circle cx="50.0" cy="50.0" r="11" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="1.4"/><text x="50.0" y="54.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#fff">10</text><circle cx="150.0" cy="50.0" r="11" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="1.4"/><text x="150.0" y="54.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#fff">30</text><circle cx="25.0" cy="86.0" r="11" fill="#fbdad4" stroke="#b3261e" stroke-width="2.6"/><text x="25.0" y="90.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">5</text><circle cx="75.0" cy="86.0" r="11" fill="#fbdad4" stroke="#b3261e" stroke-width="2.6"/><text x="75.0" y="90.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">15</text></svg></div><div><strong>Tree B</strong><svg viewBox="0 0 200 136" style="display:block;margin:0 auto;width:2.08in;height:auto;"><line x1="100.0" y1="14.0" x2="50.0" y2="50.0" stroke="#555" stroke-width="1.3"/><line x1="100.0" y1="14.0" x2="150.0" y2="50.0" stroke="#555" stroke-width="1.3"/><line x1="50.0" y1="50.0" x2="25.0" y2="86.0" stroke="#555" stroke-width="1.3"/><line x1="25.0" y1="86.0" x2="12.5" y2="122.0" stroke="#555" stroke-width="1.3"/><circle cx="100.0" cy="14.0" r="11" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="1.4"/><text x="100.0" y="18.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#fff">20</text><circle cx="50.0" cy="50.0" r="11" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="1.4"/><text x="50.0" y="54.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#fff">10</text><circle cx="150.0" cy="50.0" r="11" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="1.4"/><text x="150.0" y="54.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#fff">30</text><circle cx="25.0" cy="86.0" r="11" fill="#fbdad4" stroke="#b3261e" stroke-width="2.6"/><text x="25.0" y="90.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">5</text><circle cx="12.5" cy="122.0" r="11" fill="#fbdad4" stroke="#b3261e" stroke-width="2.6"/><text x="12.5" y="126.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">3</text></svg></div><div><strong>Tree C</strong><svg viewBox="0 0 200 100" style="display:block;margin:0 auto;width:2.08in;height:auto;"><line x1="100.0" y1="14.0" x2="50.0" y2="50.0" stroke="#555" stroke-width="1.3"/><line x1="100.0" y1="14.0" x2="150.0" y2="50.0" stroke="#555" stroke-width="1.3"/><line x1="150.0" y1="50.0" x2="125.0" y2="86.0" stroke="#555" stroke-width="1.3"/><circle cx="100.0" cy="14.0" r="11" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="1.4"/><text x="100.0" y="18.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#fff">20</text><circle cx="50.0" cy="50.0" r="11" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="1.4"/><text x="50.0" y="54.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#fff">10</text><circle cx="150.0" cy="50.0" r="11" fill="#fbdad4" stroke="#b3261e" stroke-width="2.6"/><text x="150.0" y="54.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">30</text><circle cx="125.0" cy="86.0" r="11" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="1.4"/><text x="125.0" y="90.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#fff">25</text></svg></div></div><p style="font-size:0.74rem;margin:0.04in 0 0;">Black nodes are filled in. Red nodes are light, with a thick edge.</p><ol class="saq" style="gap:0.1in;"><li>One tree follows all of the rules. Which one? <span class="blank" style="min-width:0.5in;"></span> For the others, which rule is broken, and where? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 13</span><span>two inserts</span></div><div class="twocol" style="grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center;"><div><svg viewBox="0 0 170 70" style="display:block;margin:0 auto;width:1.77in;height:auto;"><line x1="85.0" y1="15.0" x2="42.5" y2="55.0" stroke="#555" stroke-width="1.3"/><line x1="85.0" y1="15.0" x2="127.5" y2="55.0" stroke="#555" stroke-width="1.3"/><circle cx="85.0" cy="15.0" r="12" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="1.4"/><text x="85.0" y="19.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#fff">20</text><circle cx="42.5" cy="55.0" r="12" fill="#fbdad4" stroke="#b3261e" stroke-width="2.6"/><text x="42.5" y="59.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">10</text><circle cx="127.5" cy="55.0" r="12" fill="#fbdad4" stroke="#b3261e" stroke-width="2.6"/><text x="127.5" y="59.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">30</text></svg></div><div><div class="prompt">A new node starts out <strong>red</strong>. If its parent is red too, look at its uncle:</div><ul style="font-size:0.8rem;margin:0.04in 0 0;padding-left:0.2in;"><li>Red uncle: paint the parent and uncle black, and the grandparent red. Then check the grandparent. (If it's the root, paint it black.)</li><li>Black or empty uncle: rotate, as in LL, RR, LR, and RL. The new top is black, and its two children are red.</li></ul></div></div><div style="height:0.08in;"></div><div class="twocol"><div class="taskbox" style="min-height:1.75in;"><span class="hint">insert 5</span></div><div class="taskbox" style="min-height:1.75in;"><span class="hint">then insert 7</span></div></div><ol class="saq" style="gap:0.1in;"><li>Why does a new node start out red, and not black? Which rule would a black one break? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 14</span><span>red-black or AVL?</span></div><ol class="saq" style="gap:0.1in;"><li>With a million values, an AVL tree has at most 28 levels. A red-black tree can have up to 39. Why would anyone choose the taller one? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+    <div class="footer-rule"><span>3013 &middot; Week 9 &middot; due Mon Mar 29</span><span>page 6 of 6</span></div>
+  </section>
+
+</div>

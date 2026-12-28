@@ -19,6 +19,8 @@
 | Yes | [W07](./W07/) | Search Trees & Balance | Search tree find, insert, and delete, how insertion order decides the height, balance factors, and rotations | Mar 22nd @ 11:59 PM | 84 |
 | Yes | [Q07](./Q07/) | Search Trees & Balance | Search tree find, insert, and delete, how insertion order decides the height, balance factors, and rotations | Mar 24th @ 4:30 PM | 86 |
 | Yes | [P02](./P02/) | Search Trees, Plain and Balanced | BST insert, find, and remove, AVL rotations, and what balancing buys you | Mar 29th @ 11:59 PM | 91 |
+| Yes | [W08](./W08/) | AVL Trees & Tries | AVL insert and delete, building, searching, and pruning a trie, what a trie costs, and a short look at red-black trees | Mar 29th @ 11:59 PM | 91 |
+| Yes | [Q08](./Q08/) | AVL Trees & Tries | AVL insert and delete, building, searching, and pruning a trie, what a trie costs, and a short look at red-black trees | Apr 7th @ 4:30 PM | 100 |
 | Yes | [P03](./P03/) | Find the Way | Routes on the real streets of Wichita Falls with BFS and Dijkstra, drawn with GeoJSON | May 5th @ 11:59 PM | 128 |
 
-<sup>Last Updated: 2026-12-28 (Mon @ 14:35)</sup>
+<sup>Last Updated: 2026-12-28 (Mon @ 14:50)</sup>
