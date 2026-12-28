@@ -25,6 +25,8 @@
 | Yes | [Q09](./Q09/) | Hash Tables & Graphs | Hash functions, chaining, open addressing, and load factor, then graph terms, adjacency matrices and lists, paths, and connected components | Apr 14th @ 4:30 PM | 107 |
 | Yes | [W10](./W10/) | Searching Graphs & Spanning Trees | Breadth-first and depth-first search, topological sort, minimum spanning trees, Kruskal and Prim, and union-find | Apr 19th @ 11:59 PM | 112 |
 | Yes | [Q10](./Q10/) | Searching Graphs & Spanning Trees | Breadth-first and depth-first search, topological sort, minimum spanning trees, Kruskal and Prim, and union-find | Apr 28th @ 4:30 PM | 121 |
+| Yes | [W11](./W11/) | Shortest Paths & Dynamic Programming | Dijkstra's algorithm, memoization and tabulation, making change, the knapsack problem, and choosing a strategy | May 3rd @ 11:59 PM | 126 |
 | Yes | [P03](./P03/) | Find the Way | Routes on the real streets of Wichita Falls with BFS and Dijkstra, drawn with GeoJSON | May 5th @ 11:59 PM | 128 |
+| Yes | [Q11](./Q11/) | Shortest Paths & Dynamic Programming | Dijkstra's algorithm, memoization and tabulation, making change, the knapsack problem, and choosing a strategy | May 5th @ 4:30 PM | 128 |
 
-<sup>Last Updated: 2026-12-28 (Mon @ 15:27)</sup>
+<sup>Last Updated: 2026-12-28 (Mon @ 17:39)</sup>
