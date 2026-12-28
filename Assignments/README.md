@@ -14,7 +14,9 @@
 | Yes | [Q04](./Q04/) | Recursion, Binary Search & O(n²) Sorts | Recursion and call counts, binary search, simple recurrences, bubble/selection/insertion sort | Feb 17th @ 4:30 PM | 51 |
 | Yes | [W05](./W05/) | Merge Sort, Quicksort & Linear Sorts | Merging, partitioning, counting sort, radix sort, and why comparison sorts can't beat n log n | Feb 22nd @ 11:59 PM | 56 |
 | Yes | [Q05](./Q05/) | Merge Sort, Quicksort & Linear Sorts | Merging, partitioning, counting sort, radix sort, and why comparison sorts can't beat n log n | Mar 3rd @ 4:30 PM | 65 |
+| Yes | [W06](./W06/) | Trees, Heaps & Heap Sort | Tree terms, traversals, trees stored in arrays, binary heaps, heap sort, and priority queues | Mar 8th @ 11:59 PM | 70 |
+| Yes | [Q06](./Q06/) | Trees, Heaps & Heap Sort | Tree terms, traversals, trees stored in arrays, binary heaps, heap sort, and priority queues | Mar 10th @ 4:30 PM | 72 |
 | Yes | [P02](./P02/) | Search Trees, Plain and Balanced | BST insert, find, and remove, AVL rotations, and what balancing buys you | Mar 29th @ 11:59 PM | 91 |
 | Yes | [P03](./P03/) | Find the Way | Routes on the real streets of Wichita Falls with BFS and Dijkstra, drawn with GeoJSON | May 5th @ 11:59 PM | 128 |
 
-<sup>Last Updated: 2026-12-28 (Mon @ 14:04)</sup>
+<sup>Last Updated: 2026-12-28 (Mon @ 14:18)</sup>
