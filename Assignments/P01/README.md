@@ -12,7 +12,7 @@ date_due:
   month: 2
   day: 8
   year: 2027
-  hour: 1530
+  hour: 2359
 ```
 
 </details>
@@ -21,7 +21,10 @@ date_due:
 
 #### Assigned: Wed Jan 27, 2027
 
-#### Due: Mon Feb 8, 2027 by 3:30 p.m. (start of class)
+#### Due: Mon Feb 8, 2027
+
+- **Printed README:** in class, at 3:30 p.m.
+- **Code and README uploaded to your course repo:** by 11:59 p.m.
 
 ## Overview
 
@@ -155,6 +158,7 @@ Add a function to `main.cpp` that pushes 1,000,000 ints into a `std::vector<int>
   - `growth.csv` and `thrash.csv` (from your own run)
   - `README.md` (your tables and answers)
 - Both `.cpp` files and `ArrayStack.hpp` need a program header comment like the one below.
+- Bring a **printed copy of your README** to class on the due date.
 - Do not upload compiled programs (`main`, `test_stack`, `a.out`, `.exe`).
 
 ```cpp

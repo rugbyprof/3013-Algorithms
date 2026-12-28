@@ -13,7 +13,7 @@ date_due:
   month: 3
   day: 29
   year: 2027
-  hour: 1530
+  hour: 2359
 ```
 
 </details>
@@ -22,7 +22,10 @@ date_due:
 
 #### Assigned: Mon Mar 8, 2027
 
-#### Due: Mon Mar 29, 2027 by 3:30 p.m. (start of class)
+#### Due: Mon Mar 29, 2027
+
+- **Printed README:** in class, at 3:30 p.m.
+- **Code and README uploaded to your course repo:** by 11:59 p.m.
 
 **This is an individual program.**
 
