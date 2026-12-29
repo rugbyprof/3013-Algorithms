@@ -3,8 +3,8 @@
 
 ```yaml
 is_due: true
-id: T04-Final
-name: T04-Final
+id: T04
+name: T04
 title: Final Exam Study Guide
 description: What to know from weeks 1 to 15, code to write from scratch, and 29 practice
   questions

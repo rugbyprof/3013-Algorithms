@@ -3,8 +3,8 @@
 
 ```yaml
 is_due: true
-id: T03-Exam_3
-name: T03-Exam_3
+id: T03
+name: T03
 title: Exam 3 Study Guide
 description: What to know from weeks 11 and 12, code to write from scratch, and 21
   practice questions
