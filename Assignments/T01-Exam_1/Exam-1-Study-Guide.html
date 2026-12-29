@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>CMPS 3013: Exam 1 Study Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --paper: #f5f6f2;
+    --paper-line: #dfe3da;
+    --ink: #1c211d;
+    --ink-soft: #55605a;
+    --rule: #c7cec4;
+    --accent: #2f6f5e;
+    --accent-soft: #e4ede9;
+    --amber: #9c5a1f;
+    --amber-soft: #f3e6d6;
+    --code-bg: #eceee7;
+    --code-border: #d3d8cd;
+    --shadow: rgba(20, 30, 24, 0.18);
+    --wrap-bg: #e4e6de;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #14181a;
+      --paper-line: #23282a;
+      --ink: #e9ece6;
+      --ink-soft: #a9b3aa;
+      --rule: #3a413b;
+      --accent: #6fc2a8;
+      --accent-soft: #1c2f29;
+      --amber: #e0a25f;
+      --amber-soft: #332417;
+      --code-bg: #1c211f;
+      --code-border: #333b34;
+      --shadow: rgba(0, 0, 0, 0.5);
+      --wrap-bg: #0c0f0d;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #14181a;
+    --paper-line: #23282a;
+    --ink: #e9ece6;
+    --ink-soft: #a9b3aa;
+    --rule: #3a413b;
+    --accent: #6fc2a8;
+    --accent-soft: #1c2f29;
+    --amber: #e0a25f;
+    --amber-soft: #332417;
+    --code-bg: #1c211f;
+    --code-border: #333b34;
+    --shadow: rgba(0, 0, 0, 0.5);
+    --wrap-bg: #0c0f0d;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--wrap-bg);
+    color: var(--ink);
+    font-family: "Source Sans 3", system-ui, sans-serif;
+    margin: 0;
+    padding: 2.5rem 1rem 4rem;
+  }
+
+  .wrap {
+    max-width: 100%;
+    overflow-x: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.25rem;
+  }
+
+  .sheet {
+    width: 8.5in;
+    min-height: 11in;
+    flex: 0 0 auto;
+    background:
+      linear-gradient(var(--paper-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--paper-line) 1px, transparent 1px),
+      var(--paper);
+    background-size: 0.25in 0.25in, 0.25in 0.25in, auto;
+    background-position: -1px -1px;
+    box-shadow: 0 12px 32px var(--shadow);
+    padding: 0.42in 0.62in;
+    position: relative;
+  }
+
+  .band {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 0.1in;
+    margin-bottom: 0.08in;
+  }
+  .eyebrow {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h1 {
+    font-family: "Archivo", sans-serif;
+    font-weight: 800;
+    font-size: 1.55rem;
+    letter-spacing: -0.01em;
+    margin: 0.05em 0 0;
+    text-wrap: balance;
+  }
+  .tagline {
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    margin-top: 0.08in;
+  }
+
+  .idbar {
+    display: flex;
+    gap: 1.4em;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.74rem;
+    color: var(--ink-soft);
+    margin-bottom: 0.12in;
+    flex-wrap: wrap;
+  }
+  .idbar span { white-space: nowrap; }
+  .fill {
+    display: inline-block;
+    border-bottom: 1px solid var(--ink-soft);
+    min-width: 1.6in;
+    height: 1.05em;
+  }
+
+  .part-head {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    margin: 0.1in 0 0.06in;
+  }
+  .part-tag {
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 600;
+    font-size: 0.82rem;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+    padding: 0.04em 0.5em;
+  }
+  .part-title {
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.01em;
+  }
+  .part-note {
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+    margin-left: auto;
+  }
+
+  .copy {
+    font-size: 0.79rem;
+    line-height: 1.42;
+    margin: 0 0 0.08in;
+  }
+
+  ol.blanks {
+    margin: 0;
+    padding-left: 1.3em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.075in;
+  }
+  ol.blanks li {
+    font-size: 0.8rem;
+    line-height: 1.32;
+  }
+  .blank {
+    display: inline-block;
+    border-bottom: 1.3px solid var(--ink);
+    min-width: 1.15in;
+    height: 1em;
+    vertical-align: -0.15em;
+  }
+  code.k {
+    font-family: "JetBrains Mono", monospace;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 3px;
+    padding: 0.02em 0.32em;
+    font-size: 0.85em;
+  }
+
+  .wordbank {
+    margin-top: 0.08in;
+    border: 1px dashed var(--rule);
+    border-radius: 4px;
+    padding: 0.06in 0.14in;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.7rem;
+    color: var(--ink-soft);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.08in 0.3in;
+  }
+  .wordbank strong {
+    color: var(--ink);
+    font-family: "Source Sans 3", sans-serif;
+    font-weight: 600;
+    margin-right: 0.1in;
+  }
+
+  .snippet {
+    border-left: 3px solid var(--amber);
+    background: var(--amber-soft);
+    border-radius: 0 5px 5px 0;
+    padding: 0.06in 0.11in;
+    margin-bottom: 0.045in;
+  }
+  .snippet-head {
+    display: flex;
+    justify-content: space-between;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    color: var(--amber);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 0.04in;
+  }
+  pre {
+    margin: 0 0 0.06in;
+    overflow-x: auto;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 4px;
+    padding: 0.06in 0.1in;
+  }
+  pre, pre code {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.6rem;
+    line-height: 1.2;
+    color: var(--ink);
+    white-space: pre;
+  }
+  .prompt {
+    font-size: 0.73rem;
+    line-height: 1.26;
+  }
+  .answer-rule {
+    display: block;
+    border-bottom: 1px solid var(--ink-soft);
+    height: 0.17in;
+    margin-top: 0.03in;
+  }
+
+  .twocol {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.1in;
+  }
+  .twocol .span2 { grid-column: 1 / -1; }
+
+  ol.saq {
+    margin: 0;
+    padding-left: 1.25em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.05in;
+  }
+  ol.saq li {
+    font-size: 0.75rem;
+    line-height: 1.22;
+  }
+  ol.saq .answer-rule { margin-top: 0.02in; height: 0.11in; }
+  ol.saq .answer-rule + .answer-rule { margin-top: 0.03in; }
+
+  .diagram {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.62rem;
+    line-height: 1.3;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 4px;
+    padding: 0.08in 0.14in;
+    margin: 0 0 0.08in;
+    white-space: pre;
+  }
+
+  .matchlist {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.05in;
+  }
+  .matchlist li {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.3in;
+    font-size: 0.78rem;
+  }
+  .matchlist code.k { font-size: 0.82em; }
+  .verdict-blank {
+    display: inline-block;
+    border-bottom: 1.3px solid var(--ink);
+    min-width: 1.3in;
+    height: 1em;
+    flex: 0 0 auto;
+  }
+
+  .taskbox {
+    border: 1px dashed var(--rule);
+    border-radius: 5px;
+    background: var(--code-bg);
+    min-height: 1.9in;
+    padding: 0.08in 0.12in;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.62rem;
+    color: var(--ink-soft);
+    margin: 0 0 0.08in;
+  }
+  .taskbox .hint { font-style: italic; }
+
+  table.trace, table.cheat {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.74rem;
+    margin: 0 0 0.08in;
+  }
+  table.trace th, table.trace td,
+  table.cheat th, table.cheat td {
+    border: 1px solid var(--rule);
+    padding: 0.06in 0.09in;
+    text-align: left;
+    vertical-align: top;
+  }
+  table.trace th, table.cheat th {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .predictgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.1in;
+    font-size: 0.75rem;
+  }
+  .predictgrid .obj { font-family: "JetBrains Mono", monospace; color: var(--accent); margin-bottom: 0.02in; }
+  .predictgrid dl { margin: 0; }
+  .predictgrid dt { display: inline-block; min-width: 0.6in; color: var(--ink-soft); }
+
+  .footer-rule {
+    position: absolute;
+    bottom: 0.3in;
+    left: 0.62in;
+    right: 0.62in;
+    display: flex;
+    justify-content: space-between;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    color: var(--ink-soft);
+    border-top: 1px solid var(--rule);
+    padding-top: 0.06in;
+  }
+
+  @page { size: letter; margin: 0; }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .wrap { gap: 0; align-items: stretch; }
+    .sheet {
+      box-shadow: none;
+      width: 8.5in;
+      min-height: 11in;
+      page-break-after: always;
+    }
+  }
+  @media (max-width: 9in) {
+    .sheet { width: 100%; min-width: 8.5in; }
+  }
+  pre, code, .diagram { font-variant-ligatures: none; }   /* show >= and != as typed */
+  .twocol { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }   /* long code lines must not squeeze the other column */
+  .compact table.cheat { font-size: 0.71rem; }   /* cheat-sheet page: tighter tables */
+  .compact table.cheat th, .compact table.cheat td { padding: 0.04in 0.08in; }
+</style>
+
+
+<div class="wrap">
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>Exam 1 Study Guide</h1><div class="tagline">Weeks 1 to 5: what to know, what to be able to write, and practice for each part</div></div></div>
+<div class="snippet"><div class="snippet-head"><span>The exam</span><span>Wednesday, February 24</span></div><table class="trace compact"><tr><th style="width:1.65in">When</th><th>What to bring</th><th>What's on it</th><th style="width:1.6in">What it's worth</th></tr><tr><td><strong>Wednesday, February 24, 3:30 p.m.</strong>, in class (BO 313)</td><td>A pencil. Only the exam and a pencil can be on your desk. <strong>No calculators.</strong></td><td>Weeks 1 to 5. The exam is a <strong>subset</strong> of the topics in this guide.</td><td>The three exams together are 40% of your grade.</td></tr></table></div><p class="copy" style="margin-top:0.08in;"><strong>How to use this guide.</strong> Go down the checklists with a pencil, and only check a box if you could do it <strong>right now, on paper, with no notes</strong>. Study what's left. Then do the practice questions without your notes, and compare with a classmate. For anything you can code, run it and see if you were right. There's nothing to turn in.</p><p class="copy"><strong>Where to start.</strong> Look at what you missed on Quizzes 1 to 4 and on W01 to W05. Sorting from week 5 hasn't been on a quiz yet, so give it extra time.</p><div class="part-head"><span class="part-tag">week 1</span><span class="part-title">Arrays and Linked Lists</span><span class="part-note">W01</span></div><div class="twocol" style="gap:0.28in;align-items:start;margin-bottom:0.05in;"><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Find the address of <code class="k">a[i]</code>, and say why it takes O(1)</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say what an array does better than a linked list, and what a linked list does better</li></ul><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Count how many items shift when you insert or remove at index i</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Insert, remove, and trace links in a singly linked list</li></ul></div><div class="part-head"><span class="part-tag">week 2</span><span class="part-title">Growing Arrays, and Big-O</span><span class="part-note">W02</span></div><div class="twocol" style="gap:0.28in;align-items:start;margin-bottom:0.05in;"><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Count the copies when an array doubles, and when it grows by a fixed amount</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say what O(1) <strong>amortized</strong> means</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace a circular array with <code class="k">%</code></li></ul><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say what O, &Omega;, and &Theta; mean, and prove a Big-O with a c and an n<sub>0</sub></li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Find the Big-O of loops: in a row, nested, and doubling or halving</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say why you'd write the brute-force version first</li></ul></div><div class="part-head"><span class="part-tag">week 3</span><span class="part-title">Linked Lists, Stacks, Queues</span><span class="part-note">W03</span></div><div class="twocol" style="gap:0.28in;align-items:start;margin-bottom:0.05in;"><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Add and remove at both ends of singly, doubly, and circular lists</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Handle an <strong>empty list</strong>, and a list with one item</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say what a tail pointer saves, and what it doesn't</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Explain what a dummy node saves you</li></ul><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say who leaves first: stack, queue, deque, priority queue</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say what each one costs on an array and on a linked list</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Use a stack for brackets and for postfix</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Pick the right one for a job, and say why</li></ul></div><div class="part-head"><span class="part-tag">week 4</span><span class="part-title">Recursion, Binary Search, Simple Sorts</span><span class="part-note">W04</span></div><div class="twocol" style="gap:0.28in;align-items:start;margin-bottom:0.05in;"><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Find the base case, and say what happens without it</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace a recursive function, and count its calls and its depth</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Turn a recurrence into a Big-O</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace binary search: lo, hi, and mid, found or not</li></ul><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say how many probes binary search needs for n items</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace bubble, selection, and insertion sort, one pass at a time</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Give the best and worst case of each, and the input that causes it</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say which are <strong>stable</strong>, and what that means</li></ul></div>
+<div class="footer-rule"><span>3013 &middot; Exam 1 study guide &middot; Wed February 24</span><span>page 1 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 1 Study Guide</div></div></div>
+<div class="part-head"><span class="part-tag">week 5</span><span class="part-title">Faster Sorts</span><span class="part-note">W05</span></div><div class="twocol" style="gap:0.28in;align-items:start;margin-bottom:0.05in;"><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Merge two sorted lists, and count the comparisons</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace merge sort level by level, and say why it's O(n log n)</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace a partition, with the first item as the pivot</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say what input makes quicksort O(n&sup2;), and how to avoid it</li></ul><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace counting sort: the counts and the starting slots</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace radix sort, and say why each pass must be stable</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say why comparison sorts can't beat n log n</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Pick a sort for a job, and say why</li></ul></div><div class="part-head"><span class="part-tag">words</span><span class="part-title">Words to Know</span><span class="part-note">say what each one means, in your own words</span></div><table class="trace compact"><tr><th style="width:0.95in">Topic</th><th>Words</th></tr><tr><td>Structures</td><td>node &middot; head, tail &middot; dummy node &middot; circular list &middot; interface &middot; implementation &middot; LIFO, FIFO &middot; stack, queue, deque, priority queue</td></tr><tr><td>Cost</td><td>Big-O, &Omega;, &Theta; &middot; best, average, and worst case &middot; amortized &middot; constant factor &middot; brute force &middot; extra space</td></tr><tr><td>Recursion</td><td>base case &middot; recursive case &middot; call stack &middot; stack frame &middot; stack overflow &middot; recurrence &middot; divide and conquer</td></tr><tr><td>Sorting</td><td>comparison sort &middot; stable &middot; in place &middot; inversion &middot; merge &middot; partition &middot; pivot &middot; counting sort &middot; radix sort</td></tr></table><div class="part-head"><span class="part-tag">code</span><span class="part-title">Write It from Scratch</span><span class="part-note">no notes, on paper</span></div><p class="copy" style="margin-bottom:0.04in;">For each one, write the code, and then trace it on the case in the second column. That's where most mistakes are.</p><table class="trace compact"><tr><th style="width:3.9in">Be able to write</th><th>Then try it on</th></tr><tr><td>A <strong>stack</strong> with an array, and with a linked list</td><td>Popping when it's empty; pushing when the array is full</td></tr><tr><td>A <strong>queue</strong> with a circular array, and with a linked list</td><td>Taking out the only item; going from the last slot back to slot 0</td></tr><tr><td>Growing an array: get a bigger one, copy, delete the old one</td><td>A push when it's full</td></tr><tr><td>Add at the front, add at the back, and remove a value from a linked list</td><td>An empty list; removing the first item, or the last one</td></tr><tr><td>Binary search, with a loop and with recursion</td><td>A key that isn't there; an array with 1 item</td></tr><tr><td>Insertion sort, and one other simple sort</td><td>An array that's already sorted</td></tr><tr><td>Merging two sorted arrays</td><td>One side runs out first</td></tr><tr><td>A recursive function that adds up an array, or finds its largest item</td><td>An array with 1 item</td></tr></table>
+<div class="footer-rule"><span>3013 &middot; Exam 1 study guide &middot; Wed February 24</span><span>page 2 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 1 Study Guide</div></div></div>
+<div class="part-head"><span class="part-tag">practice</span><span class="part-title">Cost</span><span class="part-note">fill these in from memory</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 1</span><span>four lists</span></div><div class="prompt" style="margin-bottom:0.04in;">Give the Big-O of each operation with n items. Write O(1)* if it's O(1) amortized. The SLList has a head and a tail, and the DLList has a dummy node.</div><table class="trace"><tr><th style="width:1.5in"></th><th>Read item i</th><th>Add at front</th><th>Remove at front</th><th>Add at back</th><th>Remove at back</th></tr><tr><td>ArrayStack</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>ArrayDeque (circular)</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>SLList</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>DLList</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>Which one would you use for a queue, and why? There's more than one good answer. <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 2</span><span>count the loops</span></div><div class="prompt" style="margin-bottom:0.04in;">How many times does <code class="k">x++</code> run when n = 32? Then give the Big-O for any n.</div><table class="trace"><tr><th style="width:0.3in"></th><th>Code</th><th style="width:0.8in">n = 32</th><th style="width:0.9in">Big-O</th></tr><tr><td>a</td><td><code class="k">for (int i = 0; i &lt; n; i += 2) x++;</code></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>b</td><td><code class="k">for (int i = 0; i &lt; n; i++) for (int j = 0; j &lt;= i; j++) x++;</code></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>c</td><td><code class="k">for (int i = 0; i &lt; n; i++) for (int j = n; j &gt; 1; j /= 2) x++;</code></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>d</td><td><code class="k">for (int i = 0; i &lt; n; i++) x++; for (int j = 1; j &lt; n; j *= 2) x++;</code></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>e</td><td><code class="k">for (int i = 0; i &lt; 10; i++) for (int j = 0; j &lt; 10; j++) x++;</code></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 3</span><span>Big-O</span></div><ol class="saq" style="gap:0.1in;"><li>Prove that 3n&sup2; + 8n + 5 is O(n&sup2;). Use c = 4. What's the smallest n<sub>0</sub> that works? <span class="blank" style="min-width:0.5in;"></span> <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li><li>Order these from slowest-growing to fastest: n&sup2;, &nbsp;5n, &nbsp;2<sup>n</sup>, &nbsp;n log n, &nbsp;log n, &nbsp;100, &nbsp;n&sup3; <span class="answer-rule" style="height:0.19in;"></span></li><li>One program takes 100n steps, and another takes n&sup2;. For which n is the n&sup2; one faster? <span class="blank" style="min-width:0.9in;"></span> So why do we still prefer the other one? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 1 study guide &middot; Wed February 24</span><span>page 3 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 1 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 4</span><span>growing an array</span></div><div class="prompt" style="margin-bottom:0.04in;">An array starts with 2 slots. When it's full and you push, you get a bigger one and copy every item. Push 20 items.</div><table class="trace"><tr><th style="width:1.6in">When it's full&hellip;</th><th>Items copied, in all</th><th>Slots at the end</th><th>Empty slots at the end</th></tr><tr><td>add 5 slots</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>double it</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>triple it</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>Which of these make a push O(1) amortized? <span class="blank" style="min-width:1.5in;"></span> What does tripling cost you? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="part-head"><span class="part-tag">practice</span><span class="part-title">Linked Lists, Stacks, Queues</span><span class="part-note">draw the pictures</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 5</span><span>trace the links</span></div><div class="prompt" style="margin-bottom:0.04in;">The list is <code class="k">5 -&gt; 2 -&gt; 7 -&gt; null</code>. The constructor is <code class="k">Node(int d, Node *n)</code>. Write the list, starting from <code class="k">head</code>, after each line.</div><table class="trace"><tr><th style="width:0.3in"></th><th style="width:2.9in">Line</th><th>The list from head</th></tr><tr><td>1</td><td><code class="k">Node *q = head-&gt;next;</code></td><td style="height:0.25in;"></td></tr><tr><td>2</td><td><code class="k">q-&gt;next = new Node(4, q-&gt;next);</code></td><td style="height:0.25in;"></td></tr><tr><td>3</td><td><code class="k">q = q-&gt;next;</code></td><td style="height:0.25in;"></td></tr><tr><td>4</td><td><code class="k">q-&gt;next-&gt;data = 9;</code></td><td style="height:0.25in;"></td></tr><tr><td>5</td><td><code class="k">head = new Node(1, head);</code></td><td style="height:0.25in;"></td></tr><tr><td>6</td><td><code class="k">q-&gt;next = nullptr;</code></td><td style="height:0.25in;"></td></tr><tr><td>7</td><td><code class="k">head-&gt;next = head-&gt;next-&gt;next;</code></td><td style="height:0.25in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>Lines 6 and 7 each lose a node. Which ones? <span class="blank" style="min-width:0.8in;"></span> What should the code have done? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 6</span><span>doubly linked</span></div><div class="twocol" style="align-items:center;"><div class="prompt">You're holding node p, and you want to put the new node u right <strong>after</strong> it. Number these lines in an order that works. The list has a dummy node, so p always has a next.</div><div style="font-size:0.8rem;line-height:1.9;"><span class="blank" style="min-width:0.35in;"></span> <code class="k">p-&gt;next = u;</code><br><span class="blank" style="min-width:0.35in;"></span> <code class="k">u-&gt;next = p-&gt;next;</code><br><span class="blank" style="min-width:0.35in;"></span> <code class="k">u-&gt;prev = p;</code><br><span class="blank" style="min-width:0.35in;"></span> <code class="k">p-&gt;next-&gt;prev = u;</code></div></div><ol class="saq" style="gap:0.1in;"><li><code class="k">p-&gt;next = u</code> has to wait for two other lines. Which two, and why? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 1 study guide &middot; Wed February 24</span><span>page 4 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 1 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 7 &mdash; Write It</span><span>remove a value</span></div><div class="prompt" style="margin-bottom:0.04in;">Write <code class="k">void removeValue(Node *&amp;head, int x)</code>. It removes the first node that holds x from a singly linked list, and does nothing if there isn't one. Then trace it on an empty list, and on removing the first item.</div><div class="taskbox" style="min-height:1.9in;"></div></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 8</span><span>a circular queue</span></div><div class="prompt" style="margin-bottom:0.04in;">The array has 5 slots, and starts empty with front = 0. Fill in every slot after each call (use _ for empty).</div><table class="trace"><tr><th style="width:1.6in">Call</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>Front</th><th>Count</th><th>Returns</th></tr><tr><td>add A, add B, add C</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>remove, remove</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>add D, add E, add F</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>remove</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>add G</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>Where does the next item go? Write it with front, count, and <code class="k">%</code>: <span class="blank" style="min-width:2in;"></span> </li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 9</span><span>stacks at work</span></div><ol class="saq" style="gap:0.1in;"><li>Work out <code class="k">7 3 - 2 5 * + 6 2 / -</code> with a stack. The answer: <span class="blank" style="min-width:0.5in;"></span> The most the stack ever holds: <span class="blank" style="min-width:0.5in;"></span> </li><li>Check <code class="k">{[()()](}</code> with a stack. Which bracket shows that it's wrong? <span class="blank" style="min-width:0.9in;"></span> What's on top of the stack right then? <span class="blank" style="min-width:0.5in;"></span> </li><li>You push 1, 2, 3, 4 in that order, and pop whenever you like. Can they come out as 2 4 3 1? <span class="blank" style="min-width:0.5in;"></span> As 3 1 4 2? <span class="blank" style="min-width:0.5in;"></span> Say why for the one that can't. <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="part-head"><span class="part-tag">practice</span><span class="part-title">Recursion and Binary Search</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 10</span><span>trace it</span></div><div class="twocol"><pre style="margin:0;"><code>void p(int n) {
+    if (n &lt;= 0) return;
+    p(n - 2);
+    cout &lt;&lt; n &lt;&lt; ' ';
+    p(n - 1);
+}</code></pre><ol class="saq" style="gap:0.1in;"><li>What does <code class="k">p(3)</code> print? <span class="blank" style="min-width:1.2in;"></span> </li><li>What does <code class="k">p(4)</code> print? <span class="blank" style="min-width:1.5in;"></span> </li><li>How many calls does <code class="k">p(4)</code> make, counting the first? <span class="blank" style="min-width:0.5in;"></span> </li><li>What's the most frames on the call stack at once for <code class="k">p(4)</code>? <span class="blank" style="min-width:0.5in;"></span> </li></ol></div></div>
+<div class="footer-rule"><span>3013 &middot; Exam 1 study guide &middot; Wed February 24</span><span>page 5 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 1 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 11 &mdash; Write It</span><span>is it sorted?</span></div><div class="prompt" style="margin-bottom:0.04in;">Write <code class="k">bool isSorted(const int a[], int n)</code>, which says if the first n items are in order from smallest to largest. Use recursion, and no loops.</div><div class="taskbox" style="min-height:1.25in;"></div><ol class="saq" style="gap:0.1in;"><li>What's your base case? <span class="blank" style="min-width:1.3in;"></span> What's the Big-O? <span class="blank" style="min-width:0.7in;"></span> How deep does it go for n items? <span class="blank" style="min-width:0.7in;"></span> </li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 12</span><span>binary search</span></div><table class="trace"><tr><th style="width:0.5in">i</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>a[i]</td><td>2</td><td>6</td><td>9</td><td>14</td><td>17</td><td>23</td><td>28</td><td>31</td><td>36</td><td>44</td><td>52</td><td>59</td><td>67</td></tr></table><div style="height:0.07in;"></div><div class="twocol"><div><div class="prompt" style="margin-bottom:0.04in;">Look for 36.</div><table class="trace"><tr><th>Probe</th><th>lo</th><th>hi</th><th>mid</th><th>a[mid]</th></tr><tr><td>1</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td>2</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td>3</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td>4</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr></table></div><div><div class="prompt" style="margin-bottom:0.04in;">Look for 15.</div><table class="trace"><tr><th>Probe</th><th>lo</th><th>hi</th><th>mid</th><th>a[mid]</th></tr><tr><td>1</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td>2</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td>3</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td>4</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr></table></div></div><ol class="saq" style="gap:0.1in;"><li>For 15, how does the loop know to stop? What are lo and hi then? <span class="answer-rule" style="height:0.19in;"></span></li><li>The most probes for 200 items: <span class="blank" style="min-width:0.5in;"></span> For 5,000: <span class="blank" style="min-width:0.5in;"></span> For a billion: <span class="blank" style="min-width:0.5in;"></span> </li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 13</span><span>recurrences</span></div><div class="prompt" style="margin-bottom:0.04in;">T(1) = 1. Find T(16) by expanding, and give the Big-O.</div><table class="trace"><tr><th style="width:2.4in">Recurrence</th><th>T(16)</th><th>Big-O</th></tr><tr><td>T(n) = T(n/2) + 1</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>T(n) = T(n/2) + n</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>T(n) = 2T(n/2) + 1</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>T(n) = T(n &minus; 1) + 2</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>T(n) = 2T(n/2) + n</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>Which one is binary search? Which one is merge sort? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 1 study guide &middot; Wed February 24</span><span>page 6 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 1 Study Guide</div></div></div>
+<div class="part-head"><span class="part-tag">practice</span><span class="part-title">Sorting</span><span class="part-note">use the versions from class</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 14</span><span>seven sorts</span></div><table class="trace"><tr><th style="width:1.9in"></th><th>Best</th><th>Worst</th><th>Extra memory</th><th style="width:1in">Stable? (y / n)</th><th style="width:1.6in">What input makes it slow?</th></tr><tr><td>Bubble, with a flag</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>Selection</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>Insertion</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>Merge</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>Quick, first item is the pivot</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>Counting, values 0 to k &minus; 1</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>Radix, d digits</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr></table></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 15</span><span>three simple sorts</span></div><div class="prompt" style="margin-bottom:0.04in;">Start each one from <code class="k">[6 4 8 3 7 2]</code>, and write the array after each of the first three passes.</div><table class="trace"><tr><th style="width:1in"></th><th>After pass 1</th><th>After pass 2</th><th>After pass 3</th></tr><tr><td>Bubble</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Selection</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Insertion</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>You see an array in the middle of a sort, and the two largest items are at the end, in order. Which of the three is it probably? <span class="blank" style="min-width:0.9in;"></span> </li><li>Count the inversions in the starting array: <span class="blank" style="min-width:0.5in;"></span> What does that number tell you about insertion sort? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 16</span><span>merge sort</span></div><div class="prompt" style="margin-bottom:0.04in;">Run it on <code class="k">[7 3 6 1 8 5 4 2]</code>. Write the array after the merges of each size.</div><table class="trace"><tr><th style="width:1.1in">After</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th style="width:1in">Comparisons</th></tr><tr><td>pairs</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>fours</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>the last merge</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr></table></div>
+<div class="footer-rule"><span>3013 &middot; Exam 1 study guide &middot; Wed February 24</span><span>page 7 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 1 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 17</span><span>partition</span></div><div class="prompt" style="margin-bottom:0.04in;">Run the partition from W05 on <code class="k">[4 6 1 7 3 5 2]</code>. The pivot is 4. Write the array after each swap.</div><table class="trace"><tr><th style="width:0.8in">Swap</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td>Array</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>Where does the pivot end up? <span class="blank" style="min-width:0.5in;"></span> Which two ranges get sorted next? <span class="blank" style="min-width:1.5in;"></span> </li><li>Why is an array that's already sorted the <strong>worst</strong> input for this version? Give one way to fix it. <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 18</span><span>no comparing</span></div><ol class="saq" style="gap:0.1in;"><li><strong>Counting sort</strong> on <code class="k">[4 1 0 4 2 1 1]</code>. Fill in the counts and the starting slots. </li></ol><table class="trace"><tr><th style="width:1.2in">Value</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td>How many?</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>Starting slot</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr></table><ol class="saq" start="2" style="gap:0.08in;margin-top:0.07in;"><li><strong>Radix sort</strong> on <code class="k">418 36 205 912 136 218 7</code>. Write the list after each pass.</li></ol><table class="trace"><tr><th style="width:0.8in">Pass</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th></tr><tr><td>ones</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>tens</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>hundreds</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr></table><ol class="saq" start="3" style="gap:0.08in;margin-top:0.07in;"><li>Neither one compares two items. So how can they beat n log n, and when is that no help?<span class="answer-rule"></span></li></ol></div><div class="part-head"><span class="part-tag">practice</span><span class="part-title">Putting It Together</span><span class="part-note">pick one, and say why</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 19</span><span>which structure?</span></div><table class="trace"><tr><th style="width:3.2in">You need to&hellip;</th><th style="width:1.3in">Structure</th><th>Why?</th></tr><tr><td>Keep the last 5 songs played, and drop the oldest one</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Reverse the letters of a word</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Hold cars waiting at a car wash</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Add and remove in the middle of a list, when you already have a pointer to the spot</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Look up a student by seat number</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Always take the job with the earliest deadline</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr></table></div>
+<div class="footer-rule"><span>3013 &middot; Exam 1 study guide &middot; Wed February 24</span><span>page 8 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 1 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 20</span><span>which sort?</span></div><table class="trace"><tr><th style="width:3.2in">You have&hellip;</th><th style="width:1.3in">Sort</th><th>Why?</th></tr><tr><td>30 items, almost in order already</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>A million exam scores, 0 to 100</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>A big linked list</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>A million random numbers, no room for a second array, and one slow run now and then is fine</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>A list of orders, sorted by date. Now sort it by customer, and keep each customer's orders by date</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr></table></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 21 &mdash; True or False</span><span>if it's false, fix it</span></div><table class="trace"><tr><th style="width:3.6in"></th><th style="width:0.55in">T / F</th><th>If it's false, what would make it true?</th></tr><tr><td>Reading <code class="k">a[i]</code> takes longer when i is bigger.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>A tail pointer makes removing the <strong>last</strong> node of a singly linked list O(1).</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>If f(n) is &Theta;(n), then it's also O(n&sup2;).</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>Two loops in a row, n steps each, take O(n&sup2;).</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>Every recursive function can be written with a loop, if you keep your own stack.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>Binary search works on any array.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>Selection sort is faster when the array is already sorted.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>Merge sort is O(n log n) in the worst case.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>O(1) amortized means that every single push is fast.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>No sort can ever be faster than n log n.</td><td>T / F</td><td style="height:0.25in;"></td></tr></table></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 22 &mdash; Write It</span><span>brute force, and better</span></div><div class="prompt" style="margin-bottom:0.04in;">The array is <strong>sorted</strong>. Write <code class="k">bool hasPair(const vector&lt;int&gt; &amp;a, int target)</code>, which says if two different items add up to target. First say how brute force does it, and what that costs. Then do it in O(n). (Hint: start with one finger at each end.)</div><div class="taskbox" style="min-height:1.32in;"></div></div>
+<div class="footer-rule"><span>3013 &middot; Exam 1 study guide &middot; Wed February 24</span><span>page 9 of 9</span></div>
+</section>
+
+</div>

@@ -13,6 +13,7 @@
 | Yes | [W04](./W04/) | Recursion, Binary Search & O(n²) Sorts | Recursion and call counts, binary search, simple recurrences, bubble/selection/insertion sort | Feb 15th @ 11:59 PM | 49 |
 | Yes | [Q04](./Q04/) | Recursion, Binary Search & O(n²) Sorts | Recursion and call counts, binary search, simple recurrences, bubble/selection/insertion sort | Feb 17th @ 4:30 PM | 51 |
 | Yes | [W05](./W05/) | Merge Sort, Quicksort & Linear Sorts | Merging, partitioning, counting sort, radix sort, and why comparison sorts can't beat n log n | Feb 22nd @ 11:59 PM | 56 |
+| Yes | [T01-Exam_1](./T01-Exam_1/) | Exam 1 Study Guide | What to know from weeks 1 to 5, code to write from scratch, and 22 practice questions | Feb 24th @ 3:30 PM | 58 |
 | Yes | [Q05](./Q05/) | Merge Sort, Quicksort & Linear Sorts | Merging, partitioning, counting sort, radix sort, and why comparison sorts can't beat n log n | Mar 3rd @ 4:30 PM | 65 |
 | Yes | [W06](./W06/) | Trees, Heaps & Heap Sort | Tree terms, traversals, trees stored in arrays, binary heaps, heap sort, and priority queues | Mar 8th @ 11:59 PM | 70 |
 | Yes | [Q06](./Q06/) | Trees, Heaps & Heap Sort | Tree terms, traversals, trees stored in arrays, binary heaps, heap sort, and priority queues | Mar 10th @ 4:30 PM | 72 |
@@ -30,4 +31,4 @@
 | Yes | [Q11](./Q11/) | Shortest Paths & Dynamic Programming | Dijkstra's algorithm, memoization and tabulation, making change, the knapsack problem, and choosing a strategy | May 5th @ 4:30 PM | 128 |
 | Yes | [T04-Final](./T04-Final/) | Final Exam Study Guide | What to know from weeks 1 to 15, code to write from scratch, and 29 practice questions | May 12th @ 5:45 PM | 135 |
 
-<sup>Last Updated: 2026-12-28 (Mon @ 18:11)</sup>
+<sup>Last Updated: 2026-12-28 (Mon @ 18:16)</sup>
