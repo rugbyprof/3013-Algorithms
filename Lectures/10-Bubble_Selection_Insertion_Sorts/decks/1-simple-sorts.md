@@ -333,7 +333,7 @@ Selection Sort pays Θ(n²) comparisons even on sorted data. Bubble and Insertio
 
 ## Comparisons and movement are separate costs
 
-![The three algorithms contrast comparisons with element movement.](../images/work-comparison.svg)
+![Bubble Sort compares adjacent pairs on each pass and makes many neighbor swaps. Selection Sort compares the entire remaining suffix but makes at most n − 1 swaps. Insertion Sort compares leftward until the key fits and shifts larger prefix values.](../images/work-comparison.svg)
 
 - **Selection Sort:** many comparisons, but at most n − 1 swaps
 - **Bubble Sort:** adjacent swaps can total Θ(n²)

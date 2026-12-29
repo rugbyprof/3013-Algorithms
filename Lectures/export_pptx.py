@@ -13,10 +13,16 @@ Each deck runs this from its own folder:
 Marp makes some text boxes a little too narrow, so footers, titles, and diagram
 labels can wrap onto a second line. This makes those boxes wide enough.
 
+Marp also leaves out the pictures' descriptions, which screen readers need. This
+copies them from the PDF beside the deck, so rebuild the PDF first. They come from
+the ![description](picture) lines in the .md. Backgrounds, boxes, and lines are
+marked as decoration.
+
 It replaces the .pptx beside the .md, including any changes made in PowerPoint.
-Needs marp, LibreOffice, and the Arial font. No Python packages.
+Needs marp, LibreOffice, and the Arial font, and: pip install pikepdf pdfplumber
 """
 import html
+import logging
 import os
 import re
 import struct
@@ -25,10 +31,16 @@ import sys
 import zipfile
 from pathlib import Path
 
+import pdfplumber
+import pikepdf
+
 FONT_FOLDERS = ["/System/Library/Fonts/Supplemental", "/Library/Fonts", "C:/Windows/Fonts",
                 "/usr/share/fonts/truetype/msttcorefonts"]
 FONT_FILES = {False: ["Arial.ttf", "arial.ttf"], True: ["Arial Bold.ttf", "arialbd.ttf", "Arial_Bold.ttf"]}
 EMU_PER_POINT = 12700
+SLIDE = re.compile(r"ppt/slides/slide\d+\.xml")
+DECORATION = ('<a:extLst><a:ext uri="{C183D7F6-B498-43B3-948B-1728B52AA6E4}"><adec:decorative '
+              'xmlns:adec="http://schemas.microsoft.com/office/drawing/2017/decorative" val="1"/></a:ext></a:extLst>')
 SKIP = {"node_modules", ".archive", ".profzone"}
 
 
@@ -113,19 +125,114 @@ def widen(path, fonts):
         changed += 1
         return shape[:box.start(2)] + str(needed) + shape[box.end(2):]
 
+    rewrite(path, lambda name, text: re.sub(r"<p:sp>.*?</p:sp>", fix, text, flags=re.S) if SLIDE.fullmatch(name) else text)
+    return changed
+
+
+def rewrite(path, edit):
+    """Run edit(name, text) on each slide and the file's properties, and save the .pptx."""
     path = Path(path)
     temporary = path.with_name(path.name + ".tmp")
     try:
         with zipfile.ZipFile(path) as old, zipfile.ZipFile(temporary, "w", zipfile.ZIP_DEFLATED) as new:
             for item in old.infolist():
                 data = old.read(item)
-                if re.fullmatch(r"ppt/slides/slide\d+\.xml", item.filename):
-                    data = re.sub(r"<p:sp>.*?</p:sp>", fix, data.decode(), flags=re.S).encode()
+                if SLIDE.fullmatch(item.filename) or item.filename == "docProps/core.xml":
+                    data = edit(item.filename, data.decode()).encode()
                 new.writestr(item, data)
         os.replace(temporary, path)
     finally:
         temporary.unlink(missing_ok=True)
-    return changed
+
+
+def figures(pdf_path):
+    """The PDF's title, and each page's pictures: (description, box), with the page as 1 by 1."""
+    logging.getLogger("pdfminer").setLevel(logging.ERROR)
+    pdf, found = pikepdf.open(pdf_path), []
+    pages = {page.obj.objgen: n for n, page in enumerate(pdf.pages)}
+
+    def walk(element, page):
+        page = element.get("/Pg", page)
+        kids = element.get("/K", [])
+        kids = list(kids) if isinstance(kids, pikepdf.Array) else [kids]
+        if element.get("/S") == "/Figure":
+            pieces = [(page, k) if isinstance(k, int) else (k.get("/Pg", page), int(k.MCID))
+                      for k in kids if isinstance(k, int) or "/MCID" in k]
+            if pieces:
+                found.append((str(element.get("/Alt", "")).strip(), pages[pieces[0][0].objgen], {i for _, i in pieces}))
+        for kid in kids:
+            if isinstance(kid, pikepdf.Dictionary) and "/S" in kid:
+                walk(kid, page)
+
+    walk(pdf.Root.StructTreeRoot, None)
+    out = [[] for _ in pdf.pages]
+    with pdfplumber.open(pdf_path) as document:
+        for description, n, pieces in found:
+            page = document.pages[n]
+            drawn = [d for d in page.chars + page.images + page.curves + page.rects + page.lines if d.get("mcid") in pieces]
+            if drawn:
+                w, h = float(page.width), float(page.height)
+                out[n].append((description, (min(d["x0"] for d in drawn) / w, min(d["top"] for d in drawn) / h,
+                                             max(d["x1"] for d in drawn) / w, max(d["bottom"] for d in drawn) / h)))
+    return str(pdf.docinfo.get("/Title", "")), out
+
+
+def describe(path):
+    """Give each picture its description, and mark other drawing as decoration. Returns a report."""
+    path, pdf = Path(path), Path(path).with_suffix(".pdf")
+    if not pdf.exists():
+        return "no PDF beside it, so no picture descriptions were added"
+    title, pictures = figures(pdf)
+    with zipfile.ZipFile(path) as z:
+        slides = sum(bool(SLIDE.fullmatch(name)) for name in z.namelist())
+        w, h = map(int, re.search(r'<p:sldSz cx="(\d+)" cy="(\d+)"', z.read("ppt/presentation.xml").decode()).groups())
+    if slides != len(pictures):
+        raise ValueError(f"the PDF has {len(pictures)} pages, but there are {slides} slides. Rebuild the PDF first")
+    added, problems = 0, []
+
+    def edit(name, text):
+        nonlocal added
+        if name == "docProps/core.xml":
+            return re.sub(r"<dc:title>\s*</dc:title>|<dc:title/>", lambda _: f"<dc:title>{html.escape(title, quote=False)}</dc:title>", text)
+        number = int(re.search(r"(\d+)\.xml", name)[1])
+        shapes = list(re.finditer(r"<p:(sp|pic|cxnSp)>.*?</p:\1>", text, re.S))
+        boxes = []
+        for shape in shapes:
+            m = re.search(r'<a:off x="(-?\d+)" y="(-?\d+)"/>\s*<a:ext cx="(\d+)" cy="(\d+)"/>', shape[0])
+            x, y, wide, high = map(int, m.groups()) if m else (0, 0, w, h)
+            boxes.append((x / w, y / h, (x + wide) / w, (y + high) / h))
+        words = [bool(re.search(r"<a:t>[^<]*\S[^<]*</a:t>", s[0])) for s in shapes]
+        given = {}
+        for description, box in pictures[number - 1]:
+            # The picture itself, or the biggest piece of a diagram that PowerPoint drew as shapes.
+            within = [i for i, b in enumerate(boxes) if i not in given and not words[i]
+                      and all(b[k] >= box[k] - .015 and b[k + 2] <= box[k + 2] + .015 for k in (0, 1))]
+            best = max(within, default=None, key=lambda i: (shapes[i][1] == "pic", (boxes[i][2] - boxes[i][0]) * (boxes[i][3] - boxes[i][1])))
+            if best is None or not description:
+                problems.append(f"slide {number}: {'nothing to describe for' if description else 'a picture has no description'} {description[:40]}")
+            else:
+                given[best] = description
+                added += 1
+        out, end = [], 0
+        for i, shape in enumerate(shapes):
+            out.append(text[end:shape.start()])
+            end = shape.end()
+            out.append(shape[0] if words[i] else label(shape[0], given.get(i)))
+        return "".join(out) + text[end:]
+
+    rewrite(path, edit)
+    return f"described {added} pictures" + "".join(f"\n  CHECK {p}" for p in problems)
+
+
+def label(shape, description):
+    """Put a description, or a decoration mark, on one shape."""
+    def fix(match):
+        look = re.sub(r'\s(descr|title)="[^"]*"', "", match[1])
+        inside = re.sub(r"<a:extLst>.*?</a:extLst>", "", match[2] or "", flags=re.S)
+        if description:
+            return f'<p:cNvPr{look} descr="{html.escape(description)}">{inside}</p:cNvPr>'
+        return f"<p:cNvPr{look}>{inside}{DECORATION}</p:cNvPr>"
+    return re.sub(r"<p:cNvPr((?:\s[\w:]+=\"[^\"]*\")*)\s*(?:/>|>(.*?)</p:cNvPr>)", fix, shape, count=1, flags=re.S)
 
 
 def is_deck(path):
@@ -164,7 +271,12 @@ def main():
                 print(f"FAILED {file}\n{result.stderr}")
                 failed += 1
                 continue
-        print(f"{pptx}: widened {widen(pptx, fonts)} text boxes")
+        print(f"{pptx}: widened {widen(pptx, fonts)} text boxes", end=", ")
+        try:
+            print(describe(pptx))
+        except ValueError as problem:
+            print(f"but FAILED to describe the pictures: {problem}")
+            failed += 1
     sys.exit(1 if failed else 0)
 
 
