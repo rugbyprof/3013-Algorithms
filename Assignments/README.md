@@ -26,10 +26,11 @@
 | Yes | [W09](./W09/) | Hash Tables & Graphs | Hash functions, chaining, open addressing, and load factor, then graph terms, adjacency matrices and lists, paths, and connected components | Apr 12th @ 11:59 PM | 105 |
 | Yes | [Q09](./Q09/) | Hash Tables & Graphs | Hash functions, chaining, open addressing, and load factor, then graph terms, adjacency matrices and lists, paths, and connected components | Apr 14th @ 4:30 PM | 107 |
 | Yes | [W10](./W10/) | Searching Graphs & Spanning Trees | Breadth-first and depth-first search, topological sort, minimum spanning trees, Kruskal and Prim, and union-find | Apr 19th @ 11:59 PM | 112 |
+| Yes | [T03-Exam_3](./T03-Exam_3/) | Exam 3 Study Guide | What to know from weeks 11 and 12, code to write from scratch, and 21 practice questions | Apr 21st @ 3:30 PM | 114 |
 | Yes | [Q10](./Q10/) | Searching Graphs & Spanning Trees | Breadth-first and depth-first search, topological sort, minimum spanning trees, Kruskal and Prim, and union-find | Apr 28th @ 4:30 PM | 121 |
 | Yes | [W11](./W11/) | Shortest Paths & Dynamic Programming | Dijkstra's algorithm, memoization and tabulation, making change, the knapsack problem, and choosing a strategy | May 3rd @ 11:59 PM | 126 |
 | Yes | [P03](./P03/) | Find the Way | Routes on the real streets of Wichita Falls with BFS and Dijkstra, drawn with GeoJSON | May 5th @ 11:59 PM | 128 |
 | Yes | [Q11](./Q11/) | Shortest Paths & Dynamic Programming | Dijkstra's algorithm, memoization and tabulation, making change, the knapsack problem, and choosing a strategy | May 5th @ 4:30 PM | 128 |
 | Yes | [T04-Final](./T04-Final/) | Final Exam Study Guide | What to know from weeks 1 to 15, code to write from scratch, and 29 practice questions | May 12th @ 5:45 PM | 135 |
 
-<sup>Last Updated: 2026-12-28 (Mon @ 18:24)</sup>
+<sup>Last Updated: 2026-12-28 (Mon @ 18:29)</sup>

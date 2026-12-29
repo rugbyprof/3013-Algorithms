@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>CMPS 3013: Exam 3 Study Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --paper: #f5f6f2;
+    --paper-line: #dfe3da;
+    --ink: #1c211d;
+    --ink-soft: #55605a;
+    --rule: #c7cec4;
+    --accent: #2f6f5e;
+    --accent-soft: #e4ede9;
+    --amber: #9c5a1f;
+    --amber-soft: #f3e6d6;
+    --code-bg: #eceee7;
+    --code-border: #d3d8cd;
+    --shadow: rgba(20, 30, 24, 0.18);
+    --wrap-bg: #e4e6de;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #14181a;
+      --paper-line: #23282a;
+      --ink: #e9ece6;
+      --ink-soft: #a9b3aa;
+      --rule: #3a413b;
+      --accent: #6fc2a8;
+      --accent-soft: #1c2f29;
+      --amber: #e0a25f;
+      --amber-soft: #332417;
+      --code-bg: #1c211f;
+      --code-border: #333b34;
+      --shadow: rgba(0, 0, 0, 0.5);
+      --wrap-bg: #0c0f0d;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #14181a;
+    --paper-line: #23282a;
+    --ink: #e9ece6;
+    --ink-soft: #a9b3aa;
+    --rule: #3a413b;
+    --accent: #6fc2a8;
+    --accent-soft: #1c2f29;
+    --amber: #e0a25f;
+    --amber-soft: #332417;
+    --code-bg: #1c211f;
+    --code-border: #333b34;
+    --shadow: rgba(0, 0, 0, 0.5);
+    --wrap-bg: #0c0f0d;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--wrap-bg);
+    color: var(--ink);
+    font-family: "Source Sans 3", system-ui, sans-serif;
+    margin: 0;
+    padding: 2.5rem 1rem 4rem;
+  }
+
+  .wrap {
+    max-width: 100%;
+    overflow-x: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.25rem;
+  }
+
+  .sheet {
+    width: 8.5in;
+    min-height: 11in;
+    flex: 0 0 auto;
+    background:
+      linear-gradient(var(--paper-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--paper-line) 1px, transparent 1px),
+      var(--paper);
+    background-size: 0.25in 0.25in, 0.25in 0.25in, auto;
+    background-position: -1px -1px;
+    box-shadow: 0 12px 32px var(--shadow);
+    padding: 0.42in 0.62in;
+    position: relative;
+  }
+
+  .band {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 0.1in;
+    margin-bottom: 0.08in;
+  }
+  .eyebrow {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h1 {
+    font-family: "Archivo", sans-serif;
+    font-weight: 800;
+    font-size: 1.55rem;
+    letter-spacing: -0.01em;
+    margin: 0.05em 0 0;
+    text-wrap: balance;
+  }
+  .tagline {
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    margin-top: 0.08in;
+  }
+
+  .idbar {
+    display: flex;
+    gap: 1.4em;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.74rem;
+    color: var(--ink-soft);
+    margin-bottom: 0.12in;
+    flex-wrap: wrap;
+  }
+  .idbar span { white-space: nowrap; }
+  .fill {
+    display: inline-block;
+    border-bottom: 1px solid var(--ink-soft);
+    min-width: 1.6in;
+    height: 1.05em;
+  }
+
+  .part-head {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    margin: 0.1in 0 0.06in;
+  }
+  .part-tag {
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 600;
+    font-size: 0.82rem;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+    padding: 0.04em 0.5em;
+  }
+  .part-title {
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.01em;
+  }
+  .part-note {
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+    margin-left: auto;
+  }
+
+  .copy {
+    font-size: 0.79rem;
+    line-height: 1.42;
+    margin: 0 0 0.08in;
+  }
+
+  ol.blanks {
+    margin: 0;
+    padding-left: 1.3em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.075in;
+  }
+  ol.blanks li {
+    font-size: 0.8rem;
+    line-height: 1.32;
+  }
+  .blank {
+    display: inline-block;
+    border-bottom: 1.3px solid var(--ink);
+    min-width: 1.15in;
+    height: 1em;
+    vertical-align: -0.15em;
+  }
+  code.k {
+    font-family: "JetBrains Mono", monospace;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 3px;
+    padding: 0.02em 0.32em;
+    font-size: 0.85em;
+  }
+
+  .wordbank {
+    margin-top: 0.08in;
+    border: 1px dashed var(--rule);
+    border-radius: 4px;
+    padding: 0.06in 0.14in;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.7rem;
+    color: var(--ink-soft);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.08in 0.3in;
+  }
+  .wordbank strong {
+    color: var(--ink);
+    font-family: "Source Sans 3", sans-serif;
+    font-weight: 600;
+    margin-right: 0.1in;
+  }
+
+  .snippet {
+    border-left: 3px solid var(--amber);
+    background: var(--amber-soft);
+    border-radius: 0 5px 5px 0;
+    padding: 0.06in 0.11in;
+    margin-bottom: 0.045in;
+  }
+  .snippet-head {
+    display: flex;
+    justify-content: space-between;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    color: var(--amber);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 0.04in;
+  }
+  pre {
+    margin: 0 0 0.06in;
+    overflow-x: auto;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 4px;
+    padding: 0.06in 0.1in;
+  }
+  pre, pre code {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.6rem;
+    line-height: 1.2;
+    color: var(--ink);
+    white-space: pre;
+  }
+  .prompt {
+    font-size: 0.73rem;
+    line-height: 1.26;
+  }
+  .answer-rule {
+    display: block;
+    border-bottom: 1px solid var(--ink-soft);
+    height: 0.17in;
+    margin-top: 0.03in;
+  }
+
+  .twocol {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.1in;
+  }
+  .twocol .span2 { grid-column: 1 / -1; }
+
+  ol.saq {
+    margin: 0;
+    padding-left: 1.25em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.05in;
+  }
+  ol.saq li {
+    font-size: 0.75rem;
+    line-height: 1.22;
+  }
+  ol.saq .answer-rule { margin-top: 0.02in; height: 0.11in; }
+  ol.saq .answer-rule + .answer-rule { margin-top: 0.03in; }
+
+  .diagram {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.62rem;
+    line-height: 1.3;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 4px;
+    padding: 0.08in 0.14in;
+    margin: 0 0 0.08in;
+    white-space: pre;
+  }
+
+  .matchlist {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.05in;
+  }
+  .matchlist li {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.3in;
+    font-size: 0.78rem;
+  }
+  .matchlist code.k { font-size: 0.82em; }
+  .verdict-blank {
+    display: inline-block;
+    border-bottom: 1.3px solid var(--ink);
+    min-width: 1.3in;
+    height: 1em;
+    flex: 0 0 auto;
+  }
+
+  .taskbox {
+    border: 1px dashed var(--rule);
+    border-radius: 5px;
+    background: var(--code-bg);
+    min-height: 1.9in;
+    padding: 0.08in 0.12in;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.62rem;
+    color: var(--ink-soft);
+    margin: 0 0 0.08in;
+  }
+  .taskbox .hint { font-style: italic; }
+
+  table.trace, table.cheat {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.74rem;
+    margin: 0 0 0.08in;
+  }
+  table.trace th, table.trace td,
+  table.cheat th, table.cheat td {
+    border: 1px solid var(--rule);
+    padding: 0.06in 0.09in;
+    text-align: left;
+    vertical-align: top;
+  }
+  table.trace th, table.cheat th {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .predictgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.1in;
+    font-size: 0.75rem;
+  }
+  .predictgrid .obj { font-family: "JetBrains Mono", monospace; color: var(--accent); margin-bottom: 0.02in; }
+  .predictgrid dl { margin: 0; }
+  .predictgrid dt { display: inline-block; min-width: 0.6in; color: var(--ink-soft); }
+
+  .footer-rule {
+    position: absolute;
+    bottom: 0.3in;
+    left: 0.62in;
+    right: 0.62in;
+    display: flex;
+    justify-content: space-between;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    color: var(--ink-soft);
+    border-top: 1px solid var(--rule);
+    padding-top: 0.06in;
+  }
+
+  @page { size: letter; margin: 0; }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .wrap { gap: 0; align-items: stretch; }
+    .sheet {
+      box-shadow: none;
+      width: 8.5in;
+      min-height: 11in;
+      page-break-after: always;
+    }
+  }
+  @media (max-width: 9in) {
+    .sheet { width: 100%; min-width: 8.5in; }
+  }
+  pre, code, .diagram { font-variant-ligatures: none; }   /* show >= and != as typed */
+  .twocol { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }   /* long code lines must not squeeze the other column */
+  .compact table.cheat { font-size: 0.71rem; }   /* cheat-sheet page: tighter tables */
+  .compact table.cheat th, .compact table.cheat td { padding: 0.04in 0.08in; }
+</style>
+
+
+<div class="wrap">
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>Exam 3 Study Guide</h1><div class="tagline">Weeks 11 and 12: what to know, what to be able to write, and practice for each part</div></div></div>
+<div class="snippet"><div class="snippet-head"><span>The exam</span><span>Wednesday, April 21</span></div><table class="trace compact"><tr><th style="width:1.65in">When</th><th>What to bring</th><th>What's on it</th><th style="width:1.6in">What it's worth</th></tr><tr><td><strong>Wednesday, April 21, 3:30 p.m.</strong>, in class (BO 313)</td><td>A pencil. Only the exam and a pencil can be on your desk. <strong>No calculators.</strong></td><td>Weeks 11 and 12: hashing and graphs. The exam is a <strong>subset</strong> of the topics in this guide.</td><td>The three exams together are 40% of your grade.</td></tr></table></div><p class="copy" style="margin-top:0.08in;"><strong>How to use this guide.</strong> Go down the checklists with a pencil, and only check a box if you could do it <strong>right now, on paper, with no notes</strong>. Study what's left. Then do the practice questions without your notes, and compare with a classmate. For anything you can code, run it and see if you were right. There's nothing to turn in.</p><p class="copy"><strong>Where to start.</strong> Look at what you missed on Quiz 9, W09, and W10. Week 12 (searching, topological sort, and spanning trees) hasn't been on a quiz yet, so give it extra time. You'll still need recursion, queues, stacks, and Big-O. In this guide, take neighbors <strong>in alphabetical order</strong>, and in linear probing, the slot after the last one is <strong>slot 0</strong>.</p><div class="part-head"><span class="part-tag">week 11</span><span class="part-title">Hash Tables</span><span class="part-note">W09</span></div><div class="twocol" style="gap:0.28in;align-items:start;margin-bottom:0.05in;"><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Turn a key into a slot, and say what a collision is</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Insert, find, and remove with chaining</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Do the same with linear probing, and count the slots you check</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say why a removed key needs a marker</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Follow quadratic probing and double hashing</li></ul><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Find the load factor, and say why the table has to grow</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Hash every key again when it does</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Tell a good hash function from a bad one</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say why a prime size helps</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say when a search tree or a trie is better</li></ul></div><div class="part-head"><span class="part-tag">week 11</span><span class="part-title">Graphs</span><span class="part-note">W09</span></div><div class="twocol" style="gap:0.28in;align-items:start;margin-bottom:0.05in;"><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Find the order, size, degrees, and components</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Tell a walk, trail, path, and cycle apart</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say if a graph is a tree, a DAG, bipartite, or complete</li></ul><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Turn a picture into a matrix or lists, and back again</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say what each one costs, and when to use it</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say why <code class="k">visit</code> has to mark each vertex</li></ul></div><div class="part-head"><span class="part-tag">week 12</span><span class="part-title">Searching and Spanning Trees</span><span class="part-note">W10</span></div><div class="twocol" style="gap:0.28in;align-items:start;margin-bottom:0.05in;"><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace BFS, with the queue, distances, and previous vertices</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace DFS, and say what's on the call stack</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say which search finds the fewest edges, and why</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Find a topological order, and spot a cycle</li></ul><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say what a minimum spanning tree is, and how many edges it has</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace Kruskal's algorithm, and say why it skips an edge</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace Prim's algorithm from any vertex</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace <code class="k">find</code> and <code class="k">join</code> in union-find</li></ul></div>
+<div class="footer-rule"><span>3013 &middot; Exam 3 study guide &middot; Wed April 21</span><span>page 1 of 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 3 Study Guide</div></div></div>
+<div class="part-head"><span class="part-tag">words</span><span class="part-title">Words to Know</span><span class="part-note">say what each one means, in your own words</span></div><table class="trace compact"><tr><th style="width:1.05in">Topic</th><th>Words</th></tr><tr><td>Hash tables</td><td>hash function &middot; home slot &middot; collision &middot; chaining &middot; open addressing &middot; probe &middot; cluster &middot; marker &middot; load factor</td></tr><tr><td>Graphs</td><td>vertex, edge &middot; order, size &middot; degree, in-degree, out-degree &middot; component &middot; directed, weighted &middot; sparse, dense</td></tr><tr><td>More graphs</td><td>walk, trail, path, cycle &middot; length, cost &middot; tree &middot; DAG &middot; bipartite &middot; complete &middot; strongly connected</td></tr><tr><td>Algorithms</td><td>breadth-first, depth-first &middot; topological order &middot; spanning tree &middot; cut &middot; greedy &middot; union-find</td></tr></table><div class="part-head"><span class="part-tag">code</span><span class="part-title">Write It from Scratch</span><span class="part-note">no notes, on paper</span></div><p class="copy" style="margin-bottom:0.04in;">For each one, write the code, and then trace it on the case in the second column. That's where most mistakes are.</p><table class="trace compact"><tr><th style="width:3.9in">Be able to write</th><th>Then try it on</th></tr><tr><td>Insert and find with chaining</td><td>A key that isn't there, in a slot that isn't empty</td></tr><tr><td>Insert and find with linear probing</td><td>Going from the last slot back to slot 0</td></tr><tr><td>Counting or finding repeats with an <code class="k">unordered_set</code> or <code class="k">unordered_map</code></td><td>An empty vector; every value the same</td></tr><tr><td>BFS, with a queue and distances</td><td>A vertex that you can't reach</td></tr><tr><td>Recursive DFS, and counting the components</td><td>A vertex with no edges; a cycle</td></tr><tr><td>Topological sort, with a queue</td><td>A graph with a cycle</td></tr><tr><td><code class="k">find</code> and <code class="k">join</code></td><td>Two vertices that are already in the same group</td></tr></table><div class="part-head"><span class="part-tag">practice</span><span class="part-title">Hash Tables</span><span class="part-note">compute where it goes, then look there</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 1</span><span>chaining</span></div><div class="prompt" style="margin-bottom:0.04in;">Insert <code class="k">22 40 17 31 8 49 26</code>, in that order, into a table with 9 slots. h(k) = k mod 9. New keys go at the end of a list.</div><div class="twocol" style="align-items:center;"><div class="taskbox" style="min-height:1.5in;"><span class="hint">slots 0 to 8, and the list in each one</span></div><ol class="saq" style="gap:0.1in;"><li>Load factor: <span class="blank" style="min-width:0.5in;"></span> </li><li>How many keys do you compare with to find 31? <span class="blank" style="min-width:0.5in;"></span> </li><li>To find out that 13 isn't there? <span class="blank" style="min-width:0.5in;"></span> That 30 isn't there? <span class="blank" style="min-width:0.5in;"></span> </li><li>The table grows to 19 slots. Where does 31 go? <span class="blank" style="min-width:0.5in;"></span> How many collisions are there now, with all seven keys? <span class="blank" style="min-width:0.5in;"></span> </li></ol></div></div>
+<div class="footer-rule"><span>3013 &middot; Exam 3 study guide &middot; Wed April 21</span><span>page 2 of 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 3 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 2</span><span>linear probing</span></div><div class="prompt" style="margin-bottom:0.04in;">Put the same keys, in the same order, into an empty table with 9 slots, using linear probing.</div><table class="trace"><tr><th style="width:0.7in">Slot</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr><tr><td>Key</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table><div style="height:0.07in;"></div><table class="trace"><tr><th style="width:1.1in">Insert</th><th>22</th><th>40</th><th>17</th><th>31</th><th>8</th><th>49</th><th>26</th><th>Total</th></tr><tr><td>Slots checked</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>How many slots do you check to find 31? <span class="blank" style="min-width:0.5in;"></span> To find out that 35 isn't there? <span class="blank" style="min-width:0.5in;"></span> That 13 isn't there? <span class="blank" style="min-width:0.5in;"></span> </li><li>A new key is equally likely to have any home slot. What's the chance that it ends up in slot 2? <span class="blank" style="min-width:0.5in;"></span> In slot 3? <span class="blank" style="min-width:0.5in;"></span> Why are they so different? <span class="answer-rule" style="height:0.19in;"></span></li><li>Remove 8, and leave a marker. How many slots do you check to find 26 now? <span class="blank" style="min-width:0.5in;"></span> Then insert 35. Where does it go? <span class="blank" style="min-width:0.5in;"></span> </li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 3</span><span>work backward</span></div><div class="prompt" style="margin-bottom:0.04in;">This table was filled with linear probing, and h(k) = k mod 7.</div><table class="trace"><tr><th style="width:0.7in">Slot</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr><tr><td>Key</td><td>&ndash;</td><td>15</td><td>22</td><td>9</td><td>10</td><td>&ndash;</td><td>6</td></tr></table><div style="height:0.07in;"></div><div class="twocol" style="align-items:center;"><table class="trace"><tr><th>Could they have gone in this order?</th><th style="width:0.6in">y / n</th></tr><tr><td><code class="k">6 15 22 9 10</code></td><td style="height:0.24in;"></td></tr><tr><td><code class="k">15 9 22 10 6</code></td><td style="height:0.24in;"></td></tr><tr><td><code class="k">15 22 9 6 10</code></td><td style="height:0.24in;"></td></tr><tr><td><code class="k">22 15 9 10 6</code></td><td style="height:0.24in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>Pick one that you said no to. Which key would be in the wrong slot? <span class="answer-rule" style="height:0.19in;"></span></li><li>How many slots do you check to find out that 8 isn't there? <span class="blank" style="min-width:0.5in;"></span> </li><li>Only one of these keys could go in at any time. Which one? <span class="blank" style="min-width:0.5in;"></span> </li></ol></div></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 4</span><span>other ways to probe</span></div><div class="prompt" style="margin-bottom:0.04in;">The table has 13 slots. Write the first five slots that key 44 would try. For double hashing, the step is 7 &minus; (k mod 7).</div><table class="trace"><tr><th style="width:1.5in"></th><th>1st</th><th>2nd</th><th>3rd</th><th>4th</th><th>5th</th></tr><tr><td>Linear</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>Quadratic</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>Double hashing</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>57 has the same home slot as 44. For which of the three does it try different slots? <span class="blank" style="min-width:1.2in;"></span> Why does that help? <span class="answer-rule" style="height:0.19in;"></span></li><li>With 10 slots, a key starts at slot 3, and its step is 4. How many different slots can it ever try? <span class="blank" style="min-width:0.5in;"></span> With 11 slots? <span class="blank" style="min-width:0.5in;"></span> </li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 3 study guide &middot; Wed April 21</span><span>page 3 of 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 3 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 5</span><span>hash functions</span></div><div class="prompt" style="margin-bottom:0.04in;">For a string, use <code class="k">h = h * 31 + c</code>, starting from 0. In ASCII, A is 65, B is 66, and a is 97.</div><ol class="saq" style="gap:0.1in;"><li>Work out <code class="k">Aa</code>: <span class="blank" style="min-width:0.8in;"></span> and <code class="k">BB</code>: <span class="blank" style="min-width:0.8in;"></span> What did you just find? <span class="answer-rule" style="height:0.19in;"></span></li><li>Is it a bad hash function because of that? Why or why not? <span class="answer-rule" style="height:0.19in;"></span></li><li>The keys are 5, 10, 15, and so on up to 100, and you use plain mod. How many different slots get used with 20 slots? <span class="blank" style="min-width:0.5in;"></span> With 23? <span class="blank" style="min-width:0.5in;"></span> With 25? <span class="blank" style="min-width:0.5in;"></span> </li><li>Someone hashes a student by adding their ID to the number of classes they're taking. What goes wrong? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 6 &mdash; Write It</span><span>two that add up</span></div><div class="prompt" style="margin-bottom:0.04in;">Write <code class="k">bool pairSum(const vector&lt;int&gt; &amp;v, int target)</code>. It returns true if two different items in v add up to target. For <code class="k">4 9 2 7</code>, it's true for 11 and false for 8. Use an <code class="k">unordered_set</code>, and go through v only once.</div><div class="taskbox" style="min-height:1.6in;"></div><ol class="saq" style="gap:0.1in;"><li>What's the average Big-O? <span class="blank" style="min-width:0.7in;"></span> You could also sort v first, and then search. What's the Big-O of that? <span class="blank" style="min-width:0.9in;"></span> </li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 7</span><span>time to grow</span></div><div class="prompt" style="margin-bottom:0.04in;">A table starts with 8 slots. When an insert would make it more than half full, it doubles first, and every key that's already there moves.</div><table class="trace"><tr><th style="width:1.9in">Grows on insert number&hellip;</th><th>5</th><th></th><th></th><th></th><th></th></tr><tr><td>New size</td><td>16</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>Keys that move</td><td>4</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>After 100 inserts, how many slots are there? <span class="blank" style="min-width:0.5in;"></span> How many moves were there, in all? <span class="blank" style="min-width:0.5in;"></span> So about how many for each insert? <span class="blank" style="min-width:0.5in;"></span> </li><li>What if it grew by only 8 slots each time? What would 100 inserts, or a million, be like? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 3 study guide &middot; Wed April 21</span><span>page 4 of 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 3 Study Guide</div></div></div>
+<div class="part-head"><span class="part-tag">practice</span><span class="part-title">Graphs</span><span class="part-note">vertices, and the edges that connect them</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 8</span><span>the right words</span></div><div class="twocol" style="align-items:center;"><div><svg viewBox="0 0 276 130" style="display:block;margin:0 auto;width:2.86in;height:auto;"><line x1="28.0" y1="53.4" x2="72.0" y2="24.6" stroke="#444" stroke-width="1.4"/><line x1="28.0" y1="66.6" x2="72.0" y2="95.4" stroke="#444" stroke-width="1.4"/><line x1="92.0" y1="24.6" x2="136.0" y2="53.4" stroke="#444" stroke-width="1.4"/><line x1="136.0" y1="66.6" x2="92.0" y2="95.4" stroke="#444" stroke-width="1.4"/><line x1="93.9" y1="103.5" x2="148.1" y2="110.5" stroke="#444" stroke-width="1.4"/><line x1="210.0" y1="30.0" x2="210.0" y2="72.0" stroke="#444" stroke-width="1.4"/><circle cx="18" cy="60" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="18" y="64.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">A</text><circle cx="82" cy="18" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="82" y="22.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">B</text><circle cx="146" cy="60" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="146" y="64.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">C</text><circle cx="82" cy="102" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="82" y="106.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">D</text><circle cx="160" cy="112" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="160" y="116.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">E</text><circle cx="210" cy="18" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="210" y="22.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">F</text><circle cx="210" cy="84" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="210" y="88.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">G</text><circle cx="258" cy="60" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="258" y="64.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">H</text></svg></div><div><table class="trace"><tr><th style="width:0.65in">Vertex</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th><th>H</th></tr><tr><td>Degree</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>Order: <span class="blank" style="min-width:0.35in;"></span> Size: <span class="blank" style="min-width:0.35in;"></span> Components: <span class="blank" style="min-width:0.35in;"></span> </li><li>Is it bipartite? <span class="blank" style="min-width:0.35in;"></span> If so, one group is: <span class="blank" style="min-width:0.8in;"></span> </li><li>What's the fewest edges you could add to connect it all? <span class="blank" style="min-width:0.35in;"></span> </li></ol></div></div><div style="height:0.07in;"></div><div class="prompt" style="margin-bottom:0.04in;">Walk, trail, path, or cycle? Give the strictest name. If it isn't even a walk, say so.</div><table class="trace"><tr><th style="width:1.4in">Vertices</th><th>Name</th><th style="width:1.4in">Vertices</th><th>Name</th></tr><tr><td>A, B, C, D, E</td><td style="height:0.25in;"></td><td>A, B, C, D, A</td><td style="height:0.25in;"></td></tr><tr><td>E, D, A, B, C, D</td><td style="height:0.25in;"></td><td>A, B, A</td><td style="height:0.25in;"></td></tr></table></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 9</span><span>from a matrix to a picture</span></div><div class="twocol" style="align-items:center;"><table class="trace"><tr><th style="width:0.4in"></th><th>V</th><th>W</th><th>X</th><th>Y</th><th>Z</th></tr><tr><td>V</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td>W</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr><tr><td>X</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Y</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td></tr><tr><td>Z</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table><div class="taskbox" style="min-height:1.45in;"><span class="hint">draw the graph: rows are &ldquo;from&rdquo;</span></div></div><ol class="saq" style="gap:0.1in;"><li>How do you know that it's a directed graph, just from the numbers? <span class="answer-rule" style="height:0.19in;"></span></li><li>Out-degree of Y: <span class="blank" style="min-width:0.5in;"></span> In-degree of X: <span class="blank" style="min-width:0.5in;"></span> Do you add up a row or a column for the in-degree? <span class="blank" style="min-width:0.8in;"></span> </li><li>The adjacency list for Y: <span class="blank" style="min-width:0.9in;"></span> For Z: <span class="blank" style="min-width:0.9in;"></span> </li><li>Is it a DAG? <span class="blank" style="min-width:0.5in;"></span> Which one arrow could you add to make it strongly connected? <span class="blank" style="min-width:0.7in;"></span> </li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 10</span><span>how many?</span></div><ol class="saq" style="gap:0.1in;"><li>A simple connected graph has 12 vertices. The fewest edges it can have is <span class="blank" style="min-width:0.5in;"></span> and the most is <span class="blank" style="min-width:0.5in;"></span> . </li><li>A graph has 20 vertices, no cycles, and 4 components. How many edges does it have? <span class="blank" style="min-width:0.5in;"></span> </li><li>Can a graph have the degrees 4, 3, 3, 2, 1? <span class="blank" style="min-width:0.5in;"></span> Why? <span class="answer-rule" style="height:0.19in;"></span></li><li>A graph has 2,000 vertices and 5,000 undirected edges. An adjacency matrix has <span class="blank" style="min-width:0.8in;"></span> entries. Lists have one for each vertex, and two for each edge: <span class="blank" style="min-width:0.8in;"></span> . </li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 3 study guide &middot; Wed April 21</span><span>page 5 of 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 3 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 11 &mdash; Write It</span><span>can you get there?</span></div><div class="prompt" style="margin-bottom:0.04in;">Write <code class="k">bool canReach(int from, int to)</code> for a directed graph. <code class="k">neighbors[v]</code> is a vector with the vertices that v points to, and <code class="k">visited</code> starts out all false. Use recursion. A vertex can always reach itself.</div><div class="taskbox" style="min-height:1.6in;"></div><ol class="saq" style="gap:0.1in;"><li>What could go wrong if you never set <code class="k">visited</code>? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="part-head"><span class="part-tag">practice</span><span class="part-title">Searching a Graph</span><span class="part-note">neighbors in alphabetical order</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 12</span><span>one graph, two searches</span></div><div class="twocol" style="align-items:center;"><div><svg viewBox="0 0 258 120" style="display:block;margin:0 auto;width:3.02in;height:auto;"><line x1="28.4" y1="54.0" x2="79.6" y2="24.0" stroke="#444" stroke-width="1.4"/><line x1="28.4" y1="66.0" x2="79.6" y2="96.0" stroke="#444" stroke-width="1.4"/><line x1="153.0" y1="18.0" x2="102.0" y2="18.0" stroke="#444" stroke-width="1.4"/><line x1="100.5" y1="23.9" x2="154.5" y2="54.1" stroke="#444" stroke-width="1.4"/><line x1="100.5" y1="96.1" x2="154.5" y2="65.9" stroke="#444" stroke-width="1.4"/><line x1="102.0" y1="102.0" x2="153.0" y2="102.0" stroke="#444" stroke-width="1.4"/><line x1="177.0" y1="18.0" x2="228.0" y2="18.0" stroke="#444" stroke-width="1.4"/><line x1="229.5" y1="23.9" x2="175.5" y2="54.1" stroke="#444" stroke-width="1.4"/><line x1="240.0" y1="30.0" x2="240.0" y2="90.0" stroke="#444" stroke-width="1.4"/><line x1="177.0" y1="102.0" x2="228.0" y2="102.0" stroke="#444" stroke-width="1.4"/><circle cx="18" cy="60" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="18" y="64.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">A</text><circle cx="90" cy="18" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="90" y="22.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">C</text><circle cx="90" cy="102" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="90" y="106.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">D</text><circle cx="165" cy="18" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="165" y="22.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">B</text><circle cx="165" cy="60" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="165" y="64.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">F</text><circle cx="165" cy="102" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="165" y="106.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">G</text><circle cx="240" cy="18" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="240" y="22.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">E</text><circle cx="240" cy="102" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="240" y="106.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">H</text></svg><div class="prompt" style="margin-top:0.08in;">Start at A. Fill in the table for BFS. Mark a vertex as seen when it goes <strong>into</strong> the queue.</div></div><table class="trace"><tr><th style="width:0.55in">Visit</th><th style="width:0.9in">Added</th><th>Queue afterward</th></tr><tr><td>A</td><td>C, D</td><td>C, D</td></tr><tr><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr></table></div><div style="height:0.07in;"></div><table class="trace"><tr><th style="width:0.8in">BFS</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th><th>H</th></tr><tr><td>Distance</td><td>0</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>Previous</td><td>&ndash;</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>BFS's path from A to H: <span class="blank" style="min-width:1.4in;"></span> How many edges? <span class="blank" style="min-width:0.5in;"></span> </li><li>DFS visits them in this order: <span class="blank" style="min-width:2.2in;"></span> </li><li>DFS's path from A to H has <span class="blank" style="min-width:0.5in;"></span> edges. How many calls are on the call stack when it gets to H? <span class="blank" style="min-width:0.5in;"></span> </li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 3 study guide &middot; Wed April 21</span><span>page 6 of 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 3 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 13</span><span>a maze</span></div><div class="twocol" style="align-items:center;"><table style="border-collapse:collapse;margin:0 auto;"><tr><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;">0</td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#555;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td></tr><tr><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#555;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#555;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#555;"></td></tr><tr><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#555;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td></tr><tr><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#555;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#555;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#555;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td></tr><tr><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#555;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td><td style="width:0.36in;height:0.34in;border:1px solid #777;text-align:center;font-size:0.8rem;background:#fff;"></td></tr></table><div><div class="prompt" style="margin-bottom:0.04in;">Start at the 0, and move up, down, left, or right. Dark squares are walls. Write the fewest moves to every open square, the way BFS would find them.</div><ol class="saq" style="gap:0.1in;"><li>What are the vertices? The edges? <span class="answer-rule" style="height:0.19in;"></span></li><li>How many moves to the bottom right? <span class="blank" style="min-width:0.5in;"></span> </li><li>Suppose you use DFS. Can you still tell if there's a way out? <span class="blank" style="min-width:0.5in;"></span> Will it be the shortest? <span class="blank" style="min-width:0.8in;"></span> </li></ol></div></div></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 14</span><span>what comes first?</span></div><div class="twocol" style="align-items:center;"><div><svg viewBox="0 0 284 140" style="display:block;margin:0 auto;width:3.12in;height:auto;"><path d="M93.4 20.9 L86.6 26.8 L84.6 19.0 Z" fill="#444"/><line x1="29.6" y1="37.1" x2="87.5" y2="22.4" stroke="#444" stroke-width="1.4"/><path d="M93.7 67.9 L84.8 68.9 L87.6 61.3 Z" fill="#444"/><line x1="29.3" y1="44.1" x2="88.1" y2="65.8" stroke="#444" stroke-width="1.4"/><path d="M94.1 77.0 L88.5 84.0 L85.2 76.7 Z" fill="#444"/><line x1="28.9" y1="107.0" x2="88.6" y2="79.5" stroke="#444" stroke-width="1.4"/><path d="M178.6 48.6 L172.1 54.9 L169.7 47.2 Z" fill="#444"/><line x1="116.4" y1="68.4" x2="172.8" y2="50.4" stroke="#444" stroke-width="1.4"/><path d="M178.6 41.4 L169.7 42.8 L172.1 35.1 Z" fill="#444"/><line x1="116.4" y1="21.6" x2="172.8" y2="39.6" stroke="#444" stroke-width="1.4"/><path d="M254.1 74.9 L245.2 75.2 L248.6 67.9 Z" fill="#444"/><line x1="200.9" y1="50.1" x2="248.7" y2="72.4" stroke="#444" stroke-width="1.4"/><path d="M138.0 121.1 L129.8 124.5 L130.4 116.5 Z" fill="#444"/><line x1="30.0" y1="112.9" x2="132.1" y2="120.6" stroke="#444" stroke-width="1.4"/><path d="M253.7 84.1 L247.6 90.6 L244.8 83.1 Z" fill="#444"/><line x1="161.3" y1="117.9" x2="248.1" y2="86.2" stroke="#444" stroke-width="1.4"/><circle cx="18" cy="40" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="18" y="44.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">B</text><circle cx="18" cy="112" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="18" y="116.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">E</text><circle cx="105" cy="18" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="105" y="22.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">A</text><circle cx="105" cy="72" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="105" y="76.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">D</text><circle cx="150" cy="122" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="150" y="126.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">G</text><circle cx="190" cy="45" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="190" y="49.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">C</text><circle cx="265" cy="80" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="265" y="84.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">F</text></svg></div><div><div class="prompt" style="margin-bottom:0.04in;">An arrow means &ldquo;has to be taken before.&rdquo; Put every course that's ready into a queue, in alphabetical order.</div><table class="trace"><tr><th style="width:0.8in">Course</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr><tr><td>Arrows in</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table><div class="prompt" style="margin-top:0.08in;">The order: <span class="blank" style="min-width:1.8in;"></span></div></div></div><ol class="saq" style="gap:0.1in;"><li>Which of these are also correct? E G B D A C F: <span class="blank" style="min-width:0.5in;"></span> &nbsp; B D E A G C F: <span class="blank" style="min-width:0.5in;"></span> &nbsp; B A E D C G F: <span class="blank" style="min-width:0.5in;"></span> </li><li>Each course takes a semester, and you can take as many as you like at once. What's the fewest semesters? <span class="blank" style="min-width:0.5in;"></span> Why? <span class="answer-rule" style="height:0.19in;"></span></li><li>Someone adds an arrow from F to E. Which courses still come out? <span class="blank" style="min-width:0.8in;"></span> Which are on the cycle? Name one cycle. <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="part-head"><span class="part-tag">practice</span><span class="part-title">Spanning Trees</span><span class="part-note">connect everything for the least</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 15</span><span>Kruskal and Prim</span></div><div class="twocol" style="align-items:center;grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);"><div><svg viewBox="0 0 333 142" style="display:block;margin:0 auto;width:2.73in;height:auto;"><line x1="28.1" y1="63.6" x2="89.9" y2="24.4" stroke="#444" stroke-width="1.4"/><rect x="52.0" y="37.0" width="14" height="14" fill="#fff"/><text x="59.0" y="48.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a0561a">8</text><line x1="28.1" y1="76.4" x2="89.9" y2="115.6" stroke="#444" stroke-width="1.4"/><rect x="52.0" y="89.0" width="14" height="14" fill="#fff"/><text x="59.0" y="100.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a0561a">5</text><line x1="109.4" y1="25.5" x2="155.6" y2="62.5" stroke="#444" stroke-width="1.4"/><rect x="125.5" y="37.0" width="14" height="14" fill="#fff"/><text x="132.5" y="48.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a0561a">3</text><line x1="109.4" y1="114.5" x2="155.6" y2="77.5" stroke="#444" stroke-width="1.4"/><rect x="125.5" y="89.0" width="14" height="14" fill="#fff"/><text x="132.5" y="100.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a0561a">6</text><line x1="174.9" y1="63.2" x2="230.1" y2="24.8" stroke="#444" stroke-width="1.4"/><rect x="195.5" y="37.0" width="14" height="14" fill="#fff"/><text x="202.5" y="48.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a0561a">9</text><line x1="174.9" y1="76.8" x2="230.1" y2="115.2" stroke="#444" stroke-width="1.4"/><rect x="195.5" y="89.0" width="14" height="14" fill="#fff"/><text x="202.5" y="100.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a0561a">2</text><line x1="112.0" y1="18.0" x2="228.0" y2="18.0" stroke="#444" stroke-width="1.4"/><rect x="163.0" y="11.0" width="14" height="14" fill="#fff"/><text x="170.0" y="22.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a0561a">7</text><line x1="112.0" y1="122.0" x2="228.0" y2="122.0" stroke="#444" stroke-width="1.4"/><rect x="163.0" y="115.0" width="14" height="14" fill="#fff"/><text x="170.0" y="126.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a0561a">4</text><line x1="249.9" y1="24.8" x2="305.1" y2="63.2" stroke="#444" stroke-width="1.4"/><rect x="270.5" y="37.0" width="14" height="14" fill="#fff"/><text x="277.5" y="48.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a0561a">1</text><line x1="249.9" y1="115.2" x2="305.1" y2="76.8" stroke="#444" stroke-width="1.4"/><rect x="270.5" y="89.0" width="14" height="14" fill="#fff"/><text x="277.5" y="100.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a0561a">10</text><circle cx="18" cy="70" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="18" y="74.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">A</text><circle cx="100" cy="18" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="100" y="22.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">B</text><circle cx="100" cy="122" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="100" y="126.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">C</text><circle cx="165" cy="70" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="165" y="74.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">D</text><circle cx="240" cy="18" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="240" y="22.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">E</text><circle cx="240" cy="122" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="240" y="126.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">F</text><circle cx="315" cy="70" r="12" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="315" y="74.4" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f1f1f">G</text></svg></div><table class="trace"><tr><th style="width:0.95in"></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th style="width:0.5in">Total</th></tr><tr><td>Kruskal</td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td></tr><tr><td>Prim, from A</td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td></tr><tr><td>Prim, from G</td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td><td style="height:0.3in;"></td></tr></table></div><ol class="saq" style="gap:0.1in;"><li>Which edge does Kruskal's algorithm skip? <span class="blank" style="min-width:0.5in;"></span> Which cycle would it make? <span class="blank" style="min-width:1in;"></span> Which edges does it never look at? <span class="blank" style="min-width:1in;"></span> </li><li>What are the groups after Kruskal has taken 4 edges? <span class="blank" style="min-width:2.2in;"></span> </li><li>The path from A to B in the tree costs <span class="blank" style="min-width:0.5in;"></span> . The cheapest path in the whole graph costs <span class="blank" style="min-width:0.5in;"></span> . </li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 3 study guide &middot; Wed April 21</span><span>page 7 of 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 3 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 16</span><span>what if?</span></div><div class="prompt" style="margin-bottom:0.04in;">Start from the original graph in the last question each time.</div><ol class="saq" style="gap:0.1in;"><li>CD drops from 6 to 1. Which edge leaves the tree? <span class="blank" style="min-width:0.5in;"></span> What's the new total? <span class="blank" style="min-width:0.5in;"></span> </li><li>How cheap would AB have to be to get into the tree? Less than <span class="blank" style="min-width:0.5in;"></span> Why? <span class="answer-rule" style="height:0.19in;"></span></li><li>Add 10 to every weight. Is it still the same tree? <span class="blank" style="min-width:0.5in;"></span> What's the new total? <span class="blank" style="min-width:0.5in;"></span> </li><li>Add 10 to every weight. Can that change the cheapest <strong>path</strong> between two vertices, in some graph? Why or why not? <span class="answer-rule" style="height:0.19in;"></span></li><li>You want the <strong>most</strong> expensive spanning tree. What would you change in Kruskal's algorithm? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 17</span><span>union-find</span></div><div class="prompt" style="margin-bottom:0.04in;">Vertices 1 to 8 start in their own groups. For <code class="k">join(a, b)</code>, the smaller group goes under the top of the larger one. If they're the same size, b's top goes under a's top.</div><table class="trace"><tr><th style="width:0.9in">join</th><th style="width:0.9in">find(a)</th><th style="width:0.9in">find(b)</th><th>Top of the new group</th><th style="width:0.9in">Its size</th></tr><tr><td>(1, 2)</td><td>1</td><td>2</td><td>1</td><td>2</td></tr><tr><td>(3, 4)</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td>(5, 6)</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td>(4, 6)</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td>(7, 8)</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td>(8, 2)</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td>(1, 5)</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr><tr><td>(6, 3)</td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td><td style="height:0.23in;"></td></tr></table><div style="height:0.07in;"></div><table class="trace"><tr><th style="width:1.4in">Vertex</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr><tr><td>Parent at the end</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>Which vertices does find(6) go through at the end? <span class="blank" style="min-width:1.3in;"></span> Why can't 8 vertices ever make a taller tree than that? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 3 study guide &middot; Wed April 21</span><span>page 8 of 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 3 Study Guide</div></div></div>
+<div class="part-head"><span class="part-tag">practice</span><span class="part-title">Putting It Together</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 18</span><span>what does it cost?</span></div><table class="trace"><tr><th style="width:3in">Job</th><th style="width:1.1in">Big-O</th><th>Why?</th></tr><tr><td>Find a key in a hash table, on average</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>Find a key in a hash table, in the worst case</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>The one insert that makes a table of n keys grow</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>Print the n keys of a hash table in order</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>Is there an edge from u to v? (matrix)</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>BFS, with adjacency lists</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>DFS, with an adjacency matrix</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>Kruskal's algorithm</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td><code class="k">find</code>, when the smaller group goes underneath</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 19</span><span>which one would you use?</span></div><div class="prompt" style="margin-bottom:0.04in;">Name a data structure or an algorithm from weeks 11 and 12, or say what else you'd use.</div><table class="trace"><tr><th style="width:3.1in">You need to&hellip;</th><th style="width:1.3in">Use</th><th>Why?</th></tr><tr><td>Tell if a username is already taken</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>Find the 10 names that come right after &ldquo;Garcia&rdquo;</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>Get a rumor's fewest steps from one person to another</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>Install programs that need each other</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>Connect 30 sprinklers with the least pipe</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>Tell if two computers are connected, while cables keep getting added</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr><tr><td>Store who follows whom, for a million people</td><td style="height:0.26in;"></td><td style="height:0.26in;"></td></tr></table></div>
+<div class="footer-rule"><span>3013 &middot; Exam 3 study guide &middot; Wed April 21</span><span>page 9 of 10</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 3 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 20 &mdash; True or False</span><span>if it's false, fix it</span></div><table class="trace"><tr><th style="width:3.6in"></th><th style="width:0.55in">T / F</th><th>If it's false, what would make it true?</th></tr><tr><td>With chaining, the load factor can be more than 1.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>If two keys have the same hash number, they're the same key.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>In linear probing, a search can stop at a marker.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>Twice as many slots means no collisions.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>A graph with no cycles is always a tree.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>In a directed graph, the in-degrees add up to the number of edges.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>DFS uses less time than BFS.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>A DAG has only one topological order.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>The lightest edge in a graph can always be in a minimum spanning tree.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>Prim's algorithm gives a different total if you start somewhere else.</td><td>T / F</td><td style="height:0.25in;"></td></tr></table></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 21</span><span>in your own words</span></div><ol class="saq" style="gap:0.1in;"><li>A hash table is O(1) on average, and a balanced search tree is O(log n). Give two reasons to use the tree anyway. <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li><li>BFS and DFS are almost the same code. What's the one difference, and what does it change? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li><li>Kruskal's algorithm is greedy: it never changes its mind. Why does that work here? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 3 study guide &middot; Wed April 21</span><span>page 10 of 10</span></div>
+</section>
+
+</div>
