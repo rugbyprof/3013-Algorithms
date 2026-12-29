@@ -28,5 +28,6 @@
 | Yes | [W11](./W11/) | Shortest Paths & Dynamic Programming | Dijkstra's algorithm, memoization and tabulation, making change, the knapsack problem, and choosing a strategy | May 3rd @ 11:59 PM | 126 |
 | Yes | [P03](./P03/) | Find the Way | Routes on the real streets of Wichita Falls with BFS and Dijkstra, drawn with GeoJSON | May 5th @ 11:59 PM | 128 |
 | Yes | [Q11](./Q11/) | Shortest Paths & Dynamic Programming | Dijkstra's algorithm, memoization and tabulation, making change, the knapsack problem, and choosing a strategy | May 5th @ 4:30 PM | 128 |
+| Yes | [T04-Final](./T04-Final/) | Final Exam Study Guide | What to know from weeks 1 to 15, code to write from scratch, and 29 practice questions | May 12th @ 5:45 PM | 135 |
 
-<sup>Last Updated: 2026-12-28 (Mon @ 17:39)</sup>
+<sup>Last Updated: 2026-12-28 (Mon @ 18:11)</sup>
