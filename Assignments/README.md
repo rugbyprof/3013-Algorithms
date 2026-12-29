@@ -21,6 +21,7 @@
 | Yes | [Q07](./Q07/) | Search Trees & Balance | Search tree find, insert, and delete, how insertion order decides the height, balance factors, and rotations | Mar 24th @ 4:30 PM | 86 |
 | Yes | [P02](./P02/) | Search Trees, Plain and Balanced | BST insert, find, and remove, AVL rotations, and what balancing buys you | Mar 29th @ 11:59 PM | 91 |
 | Yes | [W08](./W08/) | AVL Trees & Tries | AVL insert and delete, building, searching, and pruning a trie, what a trie costs, and a short look at red-black trees | Mar 29th @ 11:59 PM | 91 |
+| Yes | [T02-Exam_2](./T02-Exam_2/) | Exam 2 Study Guide | What to know from weeks 7 to 9, code to write from scratch, and 20 practice questions | Mar 31st @ 3:30 PM | 93 |
 | Yes | [Q08](./Q08/) | AVL Trees & Tries | AVL insert and delete, building, searching, and pruning a trie, what a trie costs, and a short look at red-black trees | Apr 7th @ 4:30 PM | 100 |
 | Yes | [W09](./W09/) | Hash Tables & Graphs | Hash functions, chaining, open addressing, and load factor, then graph terms, adjacency matrices and lists, paths, and connected components | Apr 12th @ 11:59 PM | 105 |
 | Yes | [Q09](./Q09/) | Hash Tables & Graphs | Hash functions, chaining, open addressing, and load factor, then graph terms, adjacency matrices and lists, paths, and connected components | Apr 14th @ 4:30 PM | 107 |
@@ -31,4 +32,4 @@
 | Yes | [Q11](./Q11/) | Shortest Paths & Dynamic Programming | Dijkstra's algorithm, memoization and tabulation, making change, the knapsack problem, and choosing a strategy | May 5th @ 4:30 PM | 128 |
 | Yes | [T04-Final](./T04-Final/) | Final Exam Study Guide | What to know from weeks 1 to 15, code to write from scratch, and 29 practice questions | May 12th @ 5:45 PM | 135 |
 
-<sup>Last Updated: 2026-12-28 (Mon @ 18:16)</sup>
+<sup>Last Updated: 2026-12-28 (Mon @ 18:24)</sup>

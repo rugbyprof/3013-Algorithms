@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>CMPS 3013: Exam 2 Study Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --paper: #f5f6f2;
+    --paper-line: #dfe3da;
+    --ink: #1c211d;
+    --ink-soft: #55605a;
+    --rule: #c7cec4;
+    --accent: #2f6f5e;
+    --accent-soft: #e4ede9;
+    --amber: #9c5a1f;
+    --amber-soft: #f3e6d6;
+    --code-bg: #eceee7;
+    --code-border: #d3d8cd;
+    --shadow: rgba(20, 30, 24, 0.18);
+    --wrap-bg: #e4e6de;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #14181a;
+      --paper-line: #23282a;
+      --ink: #e9ece6;
+      --ink-soft: #a9b3aa;
+      --rule: #3a413b;
+      --accent: #6fc2a8;
+      --accent-soft: #1c2f29;
+      --amber: #e0a25f;
+      --amber-soft: #332417;
+      --code-bg: #1c211f;
+      --code-border: #333b34;
+      --shadow: rgba(0, 0, 0, 0.5);
+      --wrap-bg: #0c0f0d;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #14181a;
+    --paper-line: #23282a;
+    --ink: #e9ece6;
+    --ink-soft: #a9b3aa;
+    --rule: #3a413b;
+    --accent: #6fc2a8;
+    --accent-soft: #1c2f29;
+    --amber: #e0a25f;
+    --amber-soft: #332417;
+    --code-bg: #1c211f;
+    --code-border: #333b34;
+    --shadow: rgba(0, 0, 0, 0.5);
+    --wrap-bg: #0c0f0d;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--wrap-bg);
+    color: var(--ink);
+    font-family: "Source Sans 3", system-ui, sans-serif;
+    margin: 0;
+    padding: 2.5rem 1rem 4rem;
+  }
+
+  .wrap {
+    max-width: 100%;
+    overflow-x: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.25rem;
+  }
+
+  .sheet {
+    width: 8.5in;
+    min-height: 11in;
+    flex: 0 0 auto;
+    background:
+      linear-gradient(var(--paper-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--paper-line) 1px, transparent 1px),
+      var(--paper);
+    background-size: 0.25in 0.25in, 0.25in 0.25in, auto;
+    background-position: -1px -1px;
+    box-shadow: 0 12px 32px var(--shadow);
+    padding: 0.42in 0.62in;
+    position: relative;
+  }
+
+  .band {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 0.1in;
+    margin-bottom: 0.08in;
+  }
+  .eyebrow {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h1 {
+    font-family: "Archivo", sans-serif;
+    font-weight: 800;
+    font-size: 1.55rem;
+    letter-spacing: -0.01em;
+    margin: 0.05em 0 0;
+    text-wrap: balance;
+  }
+  .tagline {
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    margin-top: 0.08in;
+  }
+
+  .idbar {
+    display: flex;
+    gap: 1.4em;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.74rem;
+    color: var(--ink-soft);
+    margin-bottom: 0.12in;
+    flex-wrap: wrap;
+  }
+  .idbar span { white-space: nowrap; }
+  .fill {
+    display: inline-block;
+    border-bottom: 1px solid var(--ink-soft);
+    min-width: 1.6in;
+    height: 1.05em;
+  }
+
+  .part-head {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    margin: 0.1in 0 0.06in;
+  }
+  .part-tag {
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 600;
+    font-size: 0.82rem;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+    padding: 0.04em 0.5em;
+  }
+  .part-title {
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.01em;
+  }
+  .part-note {
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+    margin-left: auto;
+  }
+
+  .copy {
+    font-size: 0.79rem;
+    line-height: 1.42;
+    margin: 0 0 0.08in;
+  }
+
+  ol.blanks {
+    margin: 0;
+    padding-left: 1.3em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.075in;
+  }
+  ol.blanks li {
+    font-size: 0.8rem;
+    line-height: 1.32;
+  }
+  .blank {
+    display: inline-block;
+    border-bottom: 1.3px solid var(--ink);
+    min-width: 1.15in;
+    height: 1em;
+    vertical-align: -0.15em;
+  }
+  code.k {
+    font-family: "JetBrains Mono", monospace;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 3px;
+    padding: 0.02em 0.32em;
+    font-size: 0.85em;
+  }
+
+  .wordbank {
+    margin-top: 0.08in;
+    border: 1px dashed var(--rule);
+    border-radius: 4px;
+    padding: 0.06in 0.14in;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.7rem;
+    color: var(--ink-soft);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.08in 0.3in;
+  }
+  .wordbank strong {
+    color: var(--ink);
+    font-family: "Source Sans 3", sans-serif;
+    font-weight: 600;
+    margin-right: 0.1in;
+  }
+
+  .snippet {
+    border-left: 3px solid var(--amber);
+    background: var(--amber-soft);
+    border-radius: 0 5px 5px 0;
+    padding: 0.06in 0.11in;
+    margin-bottom: 0.045in;
+  }
+  .snippet-head {
+    display: flex;
+    justify-content: space-between;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    color: var(--amber);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 0.04in;
+  }
+  pre {
+    margin: 0 0 0.06in;
+    overflow-x: auto;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 4px;
+    padding: 0.06in 0.1in;
+  }
+  pre, pre code {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.6rem;
+    line-height: 1.2;
+    color: var(--ink);
+    white-space: pre;
+  }
+  .prompt {
+    font-size: 0.73rem;
+    line-height: 1.26;
+  }
+  .answer-rule {
+    display: block;
+    border-bottom: 1px solid var(--ink-soft);
+    height: 0.17in;
+    margin-top: 0.03in;
+  }
+
+  .twocol {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.1in;
+  }
+  .twocol .span2 { grid-column: 1 / -1; }
+
+  ol.saq {
+    margin: 0;
+    padding-left: 1.25em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.05in;
+  }
+  ol.saq li {
+    font-size: 0.75rem;
+    line-height: 1.22;
+  }
+  ol.saq .answer-rule { margin-top: 0.02in; height: 0.11in; }
+  ol.saq .answer-rule + .answer-rule { margin-top: 0.03in; }
+
+  .diagram {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.62rem;
+    line-height: 1.3;
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 4px;
+    padding: 0.08in 0.14in;
+    margin: 0 0 0.08in;
+    white-space: pre;
+  }
+
+  .matchlist {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.05in;
+  }
+  .matchlist li {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.3in;
+    font-size: 0.78rem;
+  }
+  .matchlist code.k { font-size: 0.82em; }
+  .verdict-blank {
+    display: inline-block;
+    border-bottom: 1.3px solid var(--ink);
+    min-width: 1.3in;
+    height: 1em;
+    flex: 0 0 auto;
+  }
+
+  .taskbox {
+    border: 1px dashed var(--rule);
+    border-radius: 5px;
+    background: var(--code-bg);
+    min-height: 1.9in;
+    padding: 0.08in 0.12in;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.62rem;
+    color: var(--ink-soft);
+    margin: 0 0 0.08in;
+  }
+  .taskbox .hint { font-style: italic; }
+
+  table.trace, table.cheat {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.74rem;
+    margin: 0 0 0.08in;
+  }
+  table.trace th, table.trace td,
+  table.cheat th, table.cheat td {
+    border: 1px solid var(--rule);
+    padding: 0.06in 0.09in;
+    text-align: left;
+    vertical-align: top;
+  }
+  table.trace th, table.cheat th {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .predictgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.1in;
+    font-size: 0.75rem;
+  }
+  .predictgrid .obj { font-family: "JetBrains Mono", monospace; color: var(--accent); margin-bottom: 0.02in; }
+  .predictgrid dl { margin: 0; }
+  .predictgrid dt { display: inline-block; min-width: 0.6in; color: var(--ink-soft); }
+
+  .footer-rule {
+    position: absolute;
+    bottom: 0.3in;
+    left: 0.62in;
+    right: 0.62in;
+    display: flex;
+    justify-content: space-between;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.68rem;
+    color: var(--ink-soft);
+    border-top: 1px solid var(--rule);
+    padding-top: 0.06in;
+  }
+
+  @page { size: letter; margin: 0; }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .wrap { gap: 0; align-items: stretch; }
+    .sheet {
+      box-shadow: none;
+      width: 8.5in;
+      min-height: 11in;
+      page-break-after: always;
+    }
+  }
+  @media (max-width: 9in) {
+    .sheet { width: 100%; min-width: 8.5in; }
+  }
+  pre, code, .diagram { font-variant-ligatures: none; }   /* show >= and != as typed */
+  .twocol { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }   /* long code lines must not squeeze the other column */
+  .compact table.cheat { font-size: 0.71rem; }   /* cheat-sheet page: tighter tables */
+  .compact table.cheat th, .compact table.cheat td { padding: 0.04in 0.08in; }
+</style>
+
+
+<div class="wrap">
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Advanced Structures &amp; Algorithms</div><h1>Exam 2 Study Guide</h1><div class="tagline">Weeks 7 to 9: what to know, what to be able to write, and practice for each part</div></div></div>
+<div class="snippet"><div class="snippet-head"><span>The exam</span><span>Wednesday, March 31</span></div><table class="trace compact"><tr><th style="width:1.65in">When</th><th>What to bring</th><th>What's on it</th><th style="width:1.6in">What it's worth</th></tr><tr><td><strong>Wednesday, March 31, 3:30 p.m.</strong>, in class (BO 313)</td><td>A pencil. Only the exam and a pencil can be on your desk. <strong>No calculators.</strong></td><td>Weeks 7 to 9: trees. The exam is a <strong>subset</strong> of the topics in this guide.</td><td>The three exams together are 40% of your grade.</td></tr></table></div><p class="copy" style="margin-top:0.08in;"><strong>How to use this guide.</strong> Go down the checklists with a pencil, and only check a box if you could do it <strong>right now, on paper, with no notes</strong>. Study what's left. Then do the practice questions without your notes, and compare with a classmate. For anything you can code, run it and see if you were right. There's nothing to turn in.</p><p class="copy"><strong>Where to start.</strong> Look at what you missed on Quizzes 6 and 7 and on W06 to W08. AVL deletes and tries, from week 9, haven't been on a quiz yet, so give them extra time. You'll still need recursion and Big-O from Exam 1. In this course, <strong>height counts levels</strong>, arrays that hold trees <strong>start at index 1</strong>, and <strong>BF = height(right) &minus; height(left)</strong>.</p><div class="part-head"><span class="part-tag">week 7</span><span class="part-title">Trees, Heaps, Heap Sort</span><span class="part-note">W06</span></div><div class="twocol" style="gap:0.28in;align-items:start;margin-bottom:0.05in;"><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Name the root, leaves, parents, and subtrees, and find the height</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Write the preorder, inorder, postorder, and level order</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Rebuild a tree from its inorder and one other list</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Find parents and children by index, and say what gaps cost</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Write short recursive functions on a tree, and handle an <strong>empty</strong> one</li></ul><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say the two rules of a heap, and spot an array that breaks them</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace <code class="k">push</code> and <code class="k">extract_min</code></li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Build a heap with Floyd's algorithm, and say why it's O(n)</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Trace heap sort, and compare it with merge sort and quicksort</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say what a priority queue costs on an array, a list, and a heap</li></ul></div><div class="part-head"><span class="part-tag">week 8</span><span class="part-title">Search Trees and Balance</span><span class="part-note">W07</span></div><div class="twocol" style="gap:0.28in;align-items:start;margin-bottom:0.05in;"><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say the search tree rule. It's about whole <strong>subtrees</strong>, not only children</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Find and insert, and list the nodes you visit</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Delete a node with no children, one child, or two</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Give the smallest and largest height for n values</li></ul><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say which insertion orders make a tall tree, and which make a short one</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Find the balance factor of every node</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Do a left or a right rotation, and say what stays the same</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Tell LL, RR, LR, and RL apart, and give the rotations for each</li></ul></div><div class="part-head"><span class="part-tag">week 9</span><span class="part-title">AVL Trees and Tries</span><span class="part-note">W08</span></div><div class="twocol" style="gap:0.28in;align-items:start;margin-bottom:0.05in;"><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Build an AVL tree, one insert at a time, repairing as you go</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Delete from an AVL tree, and repair it</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say why the height is always O(log n)</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span><em>If we got to them:</em> the red-black rules, and what a Fibonacci heap is good for</li></ul><ul style="list-style:none;margin:0;padding:0;font-size:0.79rem;line-height:1.36;"><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Build a trie, and count its nodes</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Search a trie: no link, no mark, or found</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>List the words with a prefix, in order</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Remove a word, and say which nodes go away</li><li style="padding-left:1.45em;text-indent:-1.45em;margin-bottom:0.035in;"><span style="display:inline-block;width:0.78em;height:0.78em;border:1.2px solid var(--ink-soft);border-radius:2px;margin-right:0.62em;vertical-align:-0.06em;text-indent:0;"></span>Say what a trie costs in time and in memory</li></ul></div>
+<div class="footer-rule"><span>3013 &middot; Exam 2 study guide &middot; Wed March 31</span><span>page 1 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 2 Study Guide</div></div></div>
+<div class="part-head"><span class="part-tag">words</span><span class="part-title">Words to Know</span><span class="part-note">say what each one means, in your own words</span></div><table class="trace compact"><tr><th style="width:1.05in">Topic</th><th>Words</th></tr><tr><td>Trees</td><td>root, leaf, parent, child &middot; subtree &middot; height, level &middot; preorder, inorder, postorder, level order &middot; full, complete</td></tr><tr><td>Heaps</td><td>min-heap, max-heap &middot; heap order &middot; bubble up, bubble down &middot; Floyd's algorithm &middot; heap sort &middot; priority queue</td></tr><tr><td>Search trees</td><td>search tree rule &middot; inorder successor &middot; balanced &middot; balance factor &middot; rotation &middot; LL, RR, LR, RL &middot; AVL tree</td></tr><tr><td>Tries</td><td>prefix &middot; mark &middot; path &middot; autocomplete</td></tr></table><div class="part-head"><span class="part-tag">code</span><span class="part-title">Write It from Scratch</span><span class="part-note">no notes, on paper</span></div><p class="copy" style="margin-bottom:0.04in;">For each one, write the code, and then trace it on the case in the second column. That's where most mistakes are.</p><table class="trace compact"><tr><th style="width:3.9in">Be able to write</th><th>Then try it on</th></tr><tr><td>The height of a tree, and the number of nodes or leaves</td><td>An empty tree; a tree with one node</td></tr><tr><td>Preorder, inorder, and postorder, with recursion</td><td>A tree with only right children</td></tr><tr><td>Level order, with a queue</td><td>A tree with a gap</td></tr><tr><td><code class="k">push</code>, <code class="k">bubble_down</code>, and <code class="k">extract_min</code> for a min-heap</td><td>The last parent has only one child; a heap with one item</td></tr><tr><td>Find and insert in a search tree</td><td>An empty tree; a value that's already there</td></tr><tr><td>A left rotation and a right rotation</td><td>The middle subtree isn't empty</td></tr><tr><td>Insert and search in a trie</td><td>A word that's only the start of another word</td></tr></table><div class="part-head"><span class="part-tag">practice</span><span class="part-title">Trees</span><span class="part-note">height counts levels</span></div><div class="twocol" style="align-items:center;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);"><div><svg viewBox="0 0 310 158" style="display:block;margin:0 auto;width:3.23in;height:auto;"><line x1="155.0" y1="16.0" x2="77.5" y2="58.0" stroke="#555" stroke-width="1.3"/><line x1="155.0" y1="16.0" x2="232.5" y2="58.0" stroke="#555" stroke-width="1.3"/><line x1="77.5" y1="58.0" x2="38.8" y2="100.0" stroke="#555" stroke-width="1.3"/><line x1="232.5" y1="58.0" x2="193.8" y2="100.0" stroke="#555" stroke-width="1.3"/><line x1="232.5" y1="58.0" x2="271.2" y2="100.0" stroke="#555" stroke-width="1.3"/><line x1="38.8" y1="100.0" x2="58.1" y2="142.0" stroke="#555" stroke-width="1.3"/><line x1="193.8" y1="100.0" x2="174.4" y2="142.0" stroke="#555" stroke-width="1.3"/><line x1="193.8" y1="100.0" x2="213.1" y2="142.0" stroke="#555" stroke-width="1.3"/><circle cx="155.0" cy="16.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="155.0" y="20.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">G</text><circle cx="77.5" cy="58.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="77.5" y="62.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">D</text><circle cx="232.5" cy="58.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="232.5" y="62.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">P</text><circle cx="38.8" cy="100.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="38.8" y="104.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">W</text><circle cx="193.8" cy="100.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="193.8" y="104.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">L</text><circle cx="271.2" cy="100.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="271.2" y="104.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">U</text><circle cx="58.1" cy="142.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="58.1" y="146.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">R</text><circle cx="174.4" cy="142.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="174.4" y="146.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">X</text><circle cx="213.1" cy="142.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="213.1" y="146.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">B</text></svg></div><div class="snippet"><div class="snippet-head"><span>Question 1</span><span>the parts of a tree</span></div><ol class="saq" style="gap:0.1in;"><li>Preorder: <span class="answer-rule" style="height:0.19in;"></span></li><li>Inorder: <span class="answer-rule" style="height:0.19in;"></span></li><li>Postorder: <span class="answer-rule" style="height:0.19in;"></span></li><li>Level order: <span class="answer-rule" style="height:0.19in;"></span></li><li>Height: <span class="blank" style="min-width:0.5in;"></span> &nbsp; Leaves: <span class="blank" style="min-width:0.9in;"></span> </li><li>Null pointers, in all: <span class="blank" style="min-width:0.5in;"></span> </li></ol></div></div>
+<div class="footer-rule"><span>3013 &middot; Exam 2 study guide &middot; Wed March 31</span><span>page 2 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 2 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 2</span><span>work backward</span></div><div class="twocol"><div class="prompt">Draw the tree that has these two lists.<br><br><strong>Postorder:</strong> <code class="k">E O S T I K A M</code><br><strong>Inorder:</strong> <code class="k">E T S O M A I K</code><br><br>Which end of the postorder tells you the root? <span class="blank" style="min-width:0.5in;"></span><br><br>Its preorder: <span class="blank" style="min-width:2.2in;"></span></div><div class="taskbox" style="min-height:1.45in;"><span class="hint">the tree</span></div></div></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 3</span><span>a tree in an array</span></div><div class="prompt" style="margin-bottom:0.04in;">This array holds a search tree, with the root at index 1. An underscore is an empty slot.</div><table class="trace"><tr><th style="width:0.7in">Index</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th></tr><tr><td>Key</td><td>40</td><td>25</td><td>60</td><td>_</td><td>30</td><td>50</td><td>_</td><td>_</td><td>_</td><td>_</td><td>35</td></tr></table><div class="twocol"><div class="taskbox" style="min-height:1.2in;"><span class="hint">draw the tree</span></div><ol class="saq" style="gap:0.1in;"><li>Which index would 55 go in? <span class="blank" style="min-width:0.5in;"></span> And 27? <span class="blank" style="min-width:0.5in;"></span> </li><li>How many slots are wasted, up to index 11? <span class="blank" style="min-width:0.5in;"></span> </li><li>A complete tree has 27 nodes. Which index is the last one with a child? <span class="blank" style="min-width:0.5in;"></span> How many leaves? <span class="blank" style="min-width:0.5in;"></span> </li><li>In that tree, where's the parent of index 22? <span class="blank" style="min-width:0.5in;"></span> Which level is 22 on? <span class="blank" style="min-width:0.5in;"></span> </li></ol></div></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 4 &mdash; Write It</span><span>only one child</span></div><div class="prompt" style="margin-bottom:0.04in;">Write <code class="k">int oneChild(Node *node)</code>, which returns how many nodes in the tree have <strong>exactly one</strong> child. A node has <code class="k">data</code>, <code class="k">left</code>, and <code class="k">right</code>. Use recursion.</div><div class="taskbox" style="min-height:1.35in;"></div><ol class="saq" style="gap:0.1in;"><li>What does it return for the tree in Question 1? <span class="blank" style="min-width:0.5in;"></span> What's its Big-O? <span class="blank" style="min-width:0.7in;"></span> </li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 2 study guide &middot; Wed March 31</span><span>page 3 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 2 Study Guide</div></div></div>
+<div class="part-head"><span class="part-tag">practice</span><span class="part-title">Heaps</span><span class="part-note">use the code from class</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 5</span><span>is it a min-heap?</span></div><table class="trace"><tr><th style="width:2.2in">Array, from index 1</th><th style="width:0.6in">y / n</th><th>If not, which parent and child break the rule?</th></tr><tr><td><code class="k">2 7 4 9 8 5 6</code></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td><code class="k">1 5 3 4 8 6</code></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td><code class="k">3 3 6 10 5 7 6 11</code></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td><code class="k">1 2 9 3 4 8</code></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>Every value in a heap is different. Where can the largest one be? Where can the second smallest be? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 6</span><span>push and extract</span></div><div class="prompt" style="margin-bottom:0.04in;">Write the whole array after each call, and count the swaps.</div><table class="trace"><tr><th style="width:1.3in"></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th style="width:0.7in">Swaps</th></tr><tr><td>start</td><td>3</td><td>8</td><td>5</td><td>12</td><td>9</td><td>7</td><td>10</td><td>&nbsp;</td><td>&nbsp;</td><td>&ndash;</td></tr><tr><td>push(6)</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>push(2)</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>extract_min()</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>extract_min()</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 7</span><span>heap sort</span></div><div class="prompt" style="margin-bottom:0.04in;">Sort <code class="k">5 11 3 8 14 6 9</code> from smallest to largest. First build a <strong>max-heap</strong> with Floyd's algorithm. Then swap the root with the last item, shrink the heap, bubble down, and repeat. Draw a line in front of the sorted part.</div><table class="trace"><tr><th style="width:2.1in">After&hellip;</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th></tr><tr><td>bubble_down(3)</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>bubble_down(2)</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>bubble_down(1): a max-heap</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>the 1st swap</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>the 2nd swap</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr><tr><td>the 3rd swap</td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td><td style="height:0.24in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>A full tree has 31 nodes. At most, how many swaps does Floyd's algorithm make on it? <span class="blank" style="min-width:0.5in;"></span> (Level by level: how many nodes, and how far can each one fall?) <span class="answer-rule" style="height:0.19in;"></span></li><li>Building the heap is O(n). So why is heap sort O(n log n)? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 2 study guide &middot; Wed March 31</span><span>page 4 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 2 Study Guide</div></div></div>
+<div class="part-head"><span class="part-tag">practice</span><span class="part-title">Search Trees</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 8</span><span>build it, then use it</span></div><div class="twocol"><div><div class="prompt" style="margin-bottom:0.04in;">Insert <code class="k">52 31 74 18 40 66 89 35 45 60</code> into an empty search tree, in that order.</div><div class="taskbox" style="min-height:1.6in;"><span class="hint">the tree</span></div></div><ol class="saq" style="gap:0.1in;"><li>Height: <span class="blank" style="min-width:0.5in;"></span> </li><li>A search for 45 visits: <span class="blank" style="min-width:1.3in;"></span> </li><li>A search for 70 visits: <span class="blank" style="min-width:1.3in;"></span> </li><li>Preorder: <span class="answer-rule" style="height:0.19in;"></span></li><li>Postorder: <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div style="height:0.07in;"></div><div class="prompt" style="margin-bottom:0.04in;">Now delete one value. Start from the original tree each time, and use the inorder successor when you need one.</div><table class="trace"><tr><th style="width:0.7in">Delete</th><th style="width:1.4in">How many children?</th><th style="width:1.6in">What takes its place?</th><th>Which link changes?</th></tr><tr><td>89</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>66</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>31</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>52</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr></table></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 9</span><span>short and tall</span></div><table class="trace"><tr><th style="width:1.8in">Insertion order</th><th style="width:0.8in">Height</th><th style="width:0.8in">Root</th><th>What's below the root?</th></tr><tr><td>5 3 7 1 4 8 2 6</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>8 1 7 2 6 3 5 4</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>3 2 1 6 5 4 8 7</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table><ol class="saq" style="gap:0.1in;"><li>With 60 values, the shortest possible height is <span class="blank" style="min-width:0.5in;"></span> and the tallest is <span class="blank" style="min-width:0.5in;"></span> . With 2,000 values, the shortest is <span class="blank" style="min-width:0.5in;"></span> . </li><li>Why is it a problem if your data is already sorted? Name two ways to fix it. <span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 2 study guide &middot; Wed March 31</span><span>page 5 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 2 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 10 &mdash; Write It</span><span>is it really a search tree?</span></div><div class="prompt" style="margin-bottom:0.04in;">Write <code class="k">bool isSearchTree(Node *node, int lo, int hi)</code>. It returns true if the tree follows the search tree rule, and every value is more than lo and less than hi. (Checking each node against only its own children isn't enough.)</div><div class="taskbox" style="min-height:1.45in;"></div><ol class="saq" style="gap:0.1in;"><li>Draw a small tree that passes the &ldquo;only its own children&rdquo; test, but isn't a search tree. <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="part-head"><span class="part-tag">practice</span><span class="part-title">AVL Trees</span><span class="part-note">BF = height(right) &minus; height(left)</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 11</span><span>balance factors</span></div><div class="twocol" style="align-items:center;"><div><svg viewBox="0 0 300 152" style="display:block;margin:0 auto;width:3.12in;height:auto;"><line x1="150.0" y1="16.0" x2="75.0" y2="56.0" stroke="#555" stroke-width="1.3"/><line x1="150.0" y1="16.0" x2="225.0" y2="56.0" stroke="#555" stroke-width="1.3"/><line x1="75.0" y1="56.0" x2="37.5" y2="96.0" stroke="#555" stroke-width="1.3"/><line x1="75.0" y1="56.0" x2="112.5" y2="96.0" stroke="#555" stroke-width="1.3"/><line x1="225.0" y1="56.0" x2="187.5" y2="96.0" stroke="#555" stroke-width="1.3"/><line x1="225.0" y1="56.0" x2="262.5" y2="96.0" stroke="#555" stroke-width="1.3"/><line x1="37.5" y1="96.0" x2="18.8" y2="136.0" stroke="#555" stroke-width="1.3"/><line x1="262.5" y1="96.0" x2="243.8" y2="136.0" stroke="#555" stroke-width="1.3"/><line x1="262.5" y1="96.0" x2="281.2" y2="136.0" stroke="#555" stroke-width="1.3"/><circle cx="150.0" cy="16.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="150.0" y="20.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">50</text><circle cx="75.0" cy="56.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="75.0" y="60.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">30</text><circle cx="225.0" cy="56.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="225.0" y="60.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">70</text><circle cx="37.5" cy="96.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="37.5" y="100.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">20</text><circle cx="112.5" cy="96.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="112.5" y="100.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">40</text><circle cx="187.5" cy="96.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="187.5" y="100.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">60</text><circle cx="262.5" cy="96.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="262.5" y="100.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">80</text><circle cx="18.8" cy="136.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="18.8" y="140.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">10</text><circle cx="243.8" cy="136.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="243.8" y="140.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">75</text><circle cx="281.2" cy="136.0" r="13" fill="#fff" stroke="#1f1f1f" stroke-width="1.4"/><text x="281.2" y="140.4" text-anchor="middle" font-size="12.5" font-weight="600" font-family="inherit" fill="#1f1f1f">90</text></svg></div><ol class="saq" style="gap:0.1in;"><li>Write the balance factor next to every node. </li><li>Is it an AVL tree? <span class="blank" style="min-width:0.5in;"></span> </li><li>Insert 5. Which nodes have a BF of &minus;2 or +2 now? <span class="blank" style="min-width:0.9in;"></span> Which one do you repair? <span class="blank" style="min-width:0.5in;"></span> </li><li>Start over, and insert 77. Which one do you repair now? <span class="blank" style="min-width:0.5in;"></span> What's its case? <span class="blank" style="min-width:0.5in;"></span> </li></ol></div></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 12</span><span>name the case</span></div><div class="prompt" style="margin-bottom:0.04in;">The last insert in each row needs a repair. Sketch the trees on scratch paper.</div><table class="trace"><tr><th style="width:1.7in">Insert, in order</th><th style="width:1in">Unbalanced</th><th style="width:0.5in">BF</th><th style="width:0.6in">Case</th><th>Rotations, in order</th><th style="width:0.8in">New root</th></tr><tr><td>40 60 25 70 50 80</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>40 20 60 10 30 25</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>40 20 60 10 30 5</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>40 20 70 60 80 65</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table></div>
+<div class="footer-rule"><span>3013 &middot; Exam 2 study guide &middot; Wed March 31</span><span>page 6 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 2 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 13</span><span>build one, and delete</span></div><div class="prompt" style="margin-bottom:0.04in;">Insert <code class="k">95 5 23 89 83 38 80 17</code> into an empty AVL tree. Three of the inserts need a repair.</div><div class="twocol" style="align-items:start;"><table class="trace"><tr><th style="width:0.7in">Insert</th><th>Unbalanced</th><th style="width:0.6in">BF</th><th style="width:0.7in">Case</th></tr><tr><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr></table><div class="taskbox" style="min-height:1.4in;"><span class="hint">the tree after all eight</span></div></div><div class="twocol" style="align-items:center;margin-top:0.08in;"><div class="taskbox" style="min-height:1.4in;"><span class="hint">after deleting 95</span></div><ol class="saq" style="gap:0.1in;"><li>Now delete 95. Which node needs a repair? <span class="blank" style="min-width:0.5in;"></span> Its BF: <span class="blank" style="min-width:0.5in;"></span> </li><li>What's the BF of its taller child? <span class="blank" style="min-width:0.5in;"></span> So how many rotations does it take? <span class="blank" style="min-width:0.5in;"></span> </li><li>After an insert, one repair is always enough. Why isn't that true after a delete? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li></ol></div></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 14</span><span>how tall?</span></div><ol class="saq" style="gap:0.1in;"><li>The fewest nodes an AVL tree can have: height 4: <span class="blank" style="min-width:0.5in;"></span> &nbsp; height 5: <span class="blank" style="min-width:0.5in;"></span> &nbsp; height 6: <span class="blank" style="min-width:0.5in;"></span> &nbsp; height 7: <span class="blank" style="min-width:0.5in;"></span> </li><li>An AVL tree has 25 nodes. The tallest it can be is <span class="blank" style="min-width:0.5in;"></span> and the shortest is <span class="blank" style="min-width:0.5in;"></span> . </li><li>Why do we settle for AVL trees, and not always keep the shortest tree possible? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="part-head"><span class="part-tag">practice</span><span class="part-title">Tries</span><span class="part-note">the path spells the word</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 15</span><span>build a trie</span></div><div class="prompt" style="margin-bottom:0.04in;">Insert these words into an empty trie, in this order. How many new nodes does each one make?</div><table class="trace"><tr><th style="width:1in">Word</th><th>MAP</th><th>MAN</th><th>MANY</th><th>MAT</th><th>PA</th><th>PAN</th><th>PANE</th><th>MA</th></tr><tr><td>New nodes</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr></table><div style="height:0.07in;"></div><div class="twocol"><div class="taskbox" style="min-height:1.75in;"><span class="hint">the trie: circle the marked nodes twice</span></div><ol class="saq" style="gap:0.1in;"><li>How many nodes, counting the root? <span class="blank" style="min-width:0.5in;"></span> </li><li>Is PANEL in it? <span class="blank" style="min-width:0.5in;"></span> Is P? <span class="blank" style="min-width:0.5in;"></span> For each one, is it no link, or no mark? <span class="answer-rule" style="height:0.19in;"></span></li><li>List the words that start with MA, in the order autocomplete finds them: <span class="answer-rule" style="height:0.19in;"></span></li><li>From the full trie each time, how many nodes go away if you remove MAN? <span class="blank" style="min-width:0.5in;"></span> MANY? <span class="blank" style="min-width:0.5in;"></span> PANE? <span class="blank" style="min-width:0.5in;"></span> MA? <span class="blank" style="min-width:0.5in;"></span> </li></ol></div></div>
+<div class="footer-rule"><span>3013 &middot; Exam 2 study guide &middot; Wed March 31</span><span>page 7 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 2 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 16</span><span>fill in the blanks</span></div><div class="twocol" style="margin-bottom:0.04in;"><pre style="margin:0;"><code>void insert(const string &amp;word) {
+    Node *n = root;
+    for (char c : word) {
+        int i = c - 'A';
+        if ( ____(1)____ )
+            n-&gt;child[i] = new Node;
+        n = ____(2)____ ;
+    }
+    ____(3)____ ;
+}</code></pre><pre style="margin:0;"><code>bool contains(const string &amp;word) {
+    Node *n = root;
+    for (char c : word) {
+        n = n-&gt;child[c - 'A'];
+        if ( ____(4)____ ) return false;
+    }
+    return ____(5)____ ;
+}</code></pre></div><ol class="saq" style="gap:0.1in;"><li>(1) <span class="blank" style="min-width:1.2in;"></span> (2) <span class="blank" style="min-width:1.2in;"></span> (3) <span class="blank" style="min-width:1.2in;"></span> </li><li>(4) <span class="blank" style="min-width:1.2in;"></span> (5) <span class="blank" style="min-width:1.2in;"></span> What goes wrong if you leave out line (4)? <span class="answer-rule" style="height:0.19in;"></span></li><li>The trie grows from 1,000 words to 1,000,000. Does a search for MANY get slower? <span class="blank" style="min-width:0.5in;"></span> What does get bigger? <span class="answer-rule" style="height:0.19in;"></span></li></ol></div><div class="part-head"><span class="part-tag">practice</span><span class="part-title">Putting It Together</span></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 17</span><span>what does it cost?</span></div><div class="prompt" style="margin-bottom:0.04in;">Give the Big-O for n items, in the worst case. For the trie, use L for the length of a word.</div><table class="trace"><tr><th style="width:1.75in"></th><th>Find any value</th><th>Insert</th><th>Read the smallest</th><th>Remove the smallest</th><th>List in order</th></tr><tr><td>Sorted array</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>Search tree, not balanced</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>AVL tree</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>Binary min-heap</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td style="height:0.25in;"></td></tr><tr><td>Trie</td><td style="height:0.25in;"></td><td style="height:0.25in;"></td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td></tr></table></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 18</span><span>which structure?</span></div><table class="trace"><tr><th style="width:3.2in">You need to&hellip;</th><th style="width:1.3in">Structure</th><th>Why?</th></tr><tr><td>Give the next hospital bed to the most urgent patient</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Suggest city names after someone types 3 letters</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Keep a live list of prices, and find everything from $20 to $50</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Keep the 10 best scores out of a billion, with very little memory</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Look up words in a list that never changes</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr><tr><td>Store a complete tree with no pointers at all</td><td style="height:0.27in;"></td><td style="height:0.27in;"></td></tr></table></div>
+<div class="footer-rule"><span>3013 &middot; Exam 2 study guide &middot; Wed March 31</span><span>page 8 of 9</span></div>
+</section>
+
+<section class="sheet">
+<div class="band"><div><div class="eyebrow">CMPS 3013 &middot; Exam 2 Study Guide</div></div></div>
+<div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 19 &mdash; True or False</span><span>if it's false, fix it</span></div><table class="trace"><tr><th style="width:3.6in"></th><th style="width:0.55in">T / F</th><th>If it's false, what would make it true?</th></tr><tr><td>A tree with n nodes has n + 1 null pointers.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>The postorder of a search tree is sorted.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>You can rebuild any tree from its preorder alone.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>In a min-heap, a left child is always smaller than its right sibling.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>Pushing n items one at a time is always as fast as Floyd's algorithm.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>Find is O(log n) in every search tree.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>The inorder successor never has a left child.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>A rotation changes the inorder.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>If every node's BF is &minus;1, 0, or +1, it's an AVL tree, whatever its values are.</td><td>T / F</td><td style="height:0.25in;"></td></tr><tr><td>A trie gets a different shape if you add the words in a different order.</td><td>T / F</td><td style="height:0.25in;"></td></tr></table></div><div class="snippet" style="margin-top:0.08in;"><div class="snippet-head"><span>Question 20</span><span>in your own words</span></div><ol class="saq" style="gap:0.1in;"><li>A heap and a search tree both put order into a tree. What's the difference between the two rules, and what is each one good at? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li><li>You can sort by inserting everything into a search tree and reading the inorder. What does that cost on random data, and in the worst case? How would you fix the worst case? <span class="answer-rule" style="height:0.19in;"></span><span class="answer-rule" style="height:0.19in;"></span></li><li><em>Only if we covered red-black trees:</em> insert 50, 20, 70, 10, and 5 into an empty red-black tree. Give the color of each node at the end. <span class="answer-rule" style="height:0.19in;"></span></li></ol></div>
+<div class="footer-rule"><span>3013 &middot; Exam 2 study guide &middot; Wed March 31</span><span>page 9 of 9</span></div>
+</section>
+
+</div>
