@@ -310,4 +310,5 @@ For questions 1 to 5, use 7 slots and h(k) = k mod 7. Insert `9, 16, 4, 23, 11, 
 npm ci
 npm run figures     # only if you change a figure
 npm run build       # writes the HTML and PDF for all three decks
+npm run handout     # writes handouts/hash-functions.pdf from the .md
 ```

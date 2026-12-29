@@ -30,7 +30,7 @@ The avalanche effect is a desirable property of hash functions that enhances the
 
 The following functions map a single integer key `(k)` to a small integer bucket value `h(k)`. `m` is the size of the hash table (number of buckets).
 
-### Division method (Cormen)
+### Multiplication Method (Cormen)
 
 The Multiplication Method for hashing is a technique presented by Thomas H. Cormen and his co-authors in the widely recognized textbook, "Introduction to Algorithms". This method is designed to distribute a set of keys uniformly into hash table slots using a simple multiplication operation. Here's a brief overview of how it works:
 
@@ -49,7 +49,7 @@ Given a key $(k)$, the hash function $(h(k))$ is computed as follows:
 
 Mathematically, this can be expressed as:
 
-\[ h(k) = \lfloor m(kA \mod 1) \rfloor \]
+$h(k) = \lfloor m(kA \mod 1) \rfloor$
 
 where $(\mod 1)$ means to take the fractional part of $(kA)$, and $(\lfloor \cdot \rfloor)$ denotes the floor operation, which rounds the number down to the nearest integer.
 
@@ -74,7 +74,7 @@ This hashing method's effectiveness and its ability to be easily adapted to diff
 - $h(k) = k(k+3)\ mod\ m$.
 - Supposedly works much better than the raw division method.
 
-### Multiplication Method (Cormen)
+### Division Method (Cormen)
 
 The Division Method for hashing is another approach described by Thomas H. Cormen and his co-authors in the textbook "Introduction to Algorithms." This method is a straightforward technique to map a universe of keys into the slots of a hash table. Here's a concise overview of how the Division Method works:
 
@@ -154,7 +154,7 @@ This example demonstrates that choosing a table size $(m)$ that is a simple roun
 
 The key takeaway should be the choice of a hash table size and hash function directly impacts the efficiency of data retrieval and storage in the hash table. By choosing a prime number for the table size and designing hash functions that distribute keys uniformly, we can minimize collisions and maximize the performance of hash-based data structures. This lesson is critical for understanding how to implement effective hash tables that perform well under various data conditions.
 
-## Polynomomial Hash
+## Polynomial Hash
 
 A polynomial hash function is a method of generating a hash value from a string (or generally, a sequence of characters) by treating each character as a coefficient in a polynomial of some fixed degree, evaluated at a certain point. This approach is widely used in string hashing and has applications in string matching algorithms, data storage, and retrieval systems.
 
@@ -525,7 +525,8 @@ The ELF hash function is a good example of a hash algorithm that combines simple
      b. **Calculate High Order Bits**: Determine the high-order bits of `h` (those beyond the 28th bit) by performing a bitwise AND operation between `h` and `0xf0000000L`. This extracts the top four bits of `h`, stored in `g`.
      c. **Conditional Mixing**:
      - If `g` is not zero (meaning there were significant high-order bits in `h`), mix these bits back into the hash by XORing `h` with `g` shifted right 24 places (`g >> 24`). This step disperses the influence of the high-order bits back into the rest of the hash value to ensure even distribution.
-       d. **Clear High Order Bits**: Clear the high-order bits in `h` that were stored in `g`. This is achieved by ANDing `h` with the negation of `g` (`h &= ~g`), effectively setting the top four bits to zero and preventing overflow in subsequent iterations.
+
+     d. **Clear High Order Bits**: Clear the high-order bits in `h` that were stored in `g`. This is achieved by ANDing `h` with the negation of `g` (`h &= ~g`), effectively setting the top four bits to zero and preventing overflow in subsequent iterations.
 
 3. **Return Hash**: After processing all characters in the string, return the accumulated hash value `h`.
 
@@ -654,8 +655,8 @@ using namespace std;
 
 int hashFunction(int key, int tableSize) {
   const double A = 0.6180339887; // A fractional constant (commonly used)
-  double fractionalPart = key _ A - int(key _ A);
-  return int(tableSize \* fractionalPart);
+  double fractionalPart = key * A - int(key * A);
+  return int(tableSize * fractionalPart);
 }
 
 int main() {
@@ -667,8 +668,8 @@ int main() {
 }
 ```
 
-✅ Pros: Works well for non-uniform data, spreads keys better than modulo.
-❌ Cons: Slightly more computation than modulo.
+- ✅ Pros: Works well for non-uniform data, spreads keys better than modulo.
+- ❌ Cons: Slightly more computation than modulo.
 
 ## ✨ 3. String Hashing (Polynomial Rolling Hash)
 
@@ -676,7 +677,7 @@ When hashing strings, each character contributes to the final value.
 
 **Formula:**
 
-$text{hash} = (c_1 \times p^0 + c_2 \times p^1 + c_3 \times p^2 + \dots) \mod M$
+$\text{hash} = (c_1 \times p^0 + c_2 \times p^1 + c_3 \times p^2 + \dots) \mod M$
 
 **Where:**
 
@@ -722,7 +723,7 @@ Universal hashing chooses a random hash function at runtime from a set of hash f
 
 **Formula:**
 
-$text{hash} = ((a \times key + b) \mod p) \mod N$
+$\text{hash} = ((a \times key + b) \mod p) \mod N$
 
 **Where:**
 
@@ -739,9 +740,9 @@ using namespace std;
 
 int universalHash(int key, int tableSize) {
   const int p = 101; // Large prime number
-  int a = rand() % p + 1; // Random number in range [1, p-1]
+  int a = rand() % (p - 1) + 1; // Random number in range [1, p-1]
   int b = rand() % p; // Random number in range [0, p-1]
-  return ((a \* key + b) % p) % tableSize;
+  return ((a * key + b) % p) % tableSize;
 }
 
 int main() {
@@ -760,7 +761,7 @@ int main() {
 
 | **Hashing Method**     | **Pros**                    | **Cons**                    | **Best Used For**          |
 | :--------------------- | :-------------------------- | :-------------------------- | :------------------------- |
-| Modulo Hashing         | Fast, simple                | Prone to clustering Small   | integers                   |
+| Modulo Hashing         | Fast, simple                | Prone to clustering         | Small integers             |
 | Multiplication Hashing | More uniform spread         | Requires floating-point ops | Large key spaces           |
 | Polynomial Hashing     | Works well for strings      | Requires prime modulus      | Text search, dictionaries  |
 | Universal Hashing      | Prevents worst-case attacks | Needs randomness            | Cryptographic applications |

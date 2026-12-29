@@ -16,7 +16,8 @@ labels can wrap onto a second line. This makes those boxes wide enough.
 Marp also leaves out the pictures' descriptions, which screen readers need. This
 copies them from the PDF beside the deck, so rebuild the PDF first. They come from
 the ![description](picture) lines in the .md. Backgrounds, boxes, and lines are
-marked as decoration.
+marked as decoration. Each slide's heading becomes its title, which is how a
+PowerPoint says what its headings are.
 
 It replaces the .pptx beside the .md, including any changes made in PowerPoint.
 Needs marp, LibreOffice, and the Arial font, and: pip install pikepdf pdfplumber
@@ -39,6 +40,7 @@ FONT_FOLDERS = ["/System/Library/Fonts/Supplemental", "/Library/Fonts", "C:/Wind
 FONT_FILES = {False: ["Arial.ttf", "arial.ttf"], True: ["Arial Bold.ttf", "arialbd.ttf", "Arial_Bold.ttf"]}
 EMU_PER_POINT = 12700
 SLIDE = re.compile(r"ppt/slides/slide\d+\.xml")
+PLACE = r'<a:off x="(-?\d+)" y="(-?\d+)"/>\s*<a:ext cx="(\d+)" cy="(\d+)"/>'
 DECORATION = ('<a:extLst><a:ext uri="{C183D7F6-B498-43B3-948B-1728B52AA6E4}"><adec:decorative '
               'xmlns:adec="http://schemas.microsoft.com/office/drawing/2017/decorative" val="1"/></a:ext></a:extLst>')
 SKIP = {"node_modules", ".archive", ".profzone"}
@@ -145,60 +147,83 @@ def rewrite(path, edit):
         temporary.unlink(missing_ok=True)
 
 
-def figures(pdf_path):
-    """The PDF's title, and each page's pictures: (description, box), with the page as 1 by 1."""
+def read_pdf(pdf_path):
+    """The PDF's title, and each page's pictures and heading: (words, box), with the page as 1 by 1."""
     logging.getLogger("pdfminer").setLevel(logging.ERROR)
-    pdf, found = pikepdf.open(pdf_path), []
+    pdf, found, headings = pikepdf.open(pdf_path), [], []
     pages = {page.obj.objgen: n for n, page in enumerate(pdf.pages)}
 
-    def walk(element, page):
-        page = element.get("/Pg", page)
+    def kids_of(element):
         kids = element.get("/K", [])
-        kids = list(kids) if isinstance(kids, pikepdf.Array) else [kids]
-        if element.get("/S") == "/Figure":
-            pieces = [(page, k) if isinstance(k, int) else (k.get("/Pg", page), int(k.MCID))
-                      for k in kids if isinstance(k, int) or "/MCID" in k]
-            if pieces:
-                found.append((str(element.get("/Alt", "")).strip(), pages[pieces[0][0].objgen], {i for _, i in pieces}))
-        for kid in kids:
+        return list(kids) if isinstance(kids, pikepdf.Array) else [kids]
+
+    def pieces(element, page):
+        page, out = element.get("/Pg", page), []
+        for k in kids_of(element):
+            if isinstance(k, int):
+                out.append((pages[page.objgen], k))
+            elif "/MCID" in k:
+                out.append((pages[k.get("/Pg", page).objgen], int(k.MCID)))
+            elif "/S" in k:
+                out += pieces(k, page)
+        return out
+
+    def walk(element, page):
+        page, kind = element.get("/Pg", page), str(element.get("/S", ""))
+        heading = re.fullmatch("/H([1-6])", kind)
+        if heading or kind == "/Figure":
+            mine = pieces(element, page)
+            if mine and heading:
+                headings.append((mine[0][0], int(heading[1]), {i for _, i in mine}))
+            elif mine:
+                found.append((str(element.get("/Alt", "")).strip(), mine[0][0], {i for _, i in mine}))
+        for kid in kids_of(element):
             if isinstance(kid, pikepdf.Dictionary) and "/S" in kid:
                 walk(kid, page)
 
     walk(pdf.Root.StructTreeRoot, None)
-    out = [[] for _ in pdf.pages]
+    pictures, titles = [[] for _ in pdf.pages], [None for _ in pdf.pages]
     with pdfplumber.open(pdf_path) as document:
-        for description, n, pieces in found:
+        def box(n, pieces):
             page = document.pages[n]
             drawn = [d for d in page.chars + page.images + page.curves + page.rects + page.lines if d.get("mcid") in pieces]
-            if drawn:
-                w, h = float(page.width), float(page.height)
-                out[n].append((description, (min(d["x0"] for d in drawn) / w, min(d["top"] for d in drawn) / h,
-                                             max(d["x1"] for d in drawn) / w, max(d["bottom"] for d in drawn) / h)))
-    return str(pdf.docinfo.get("/Title", "")), out
+            w, h = float(page.width), float(page.height)
+            return drawn and (min(d["x0"] for d in drawn) / w, min(d["top"] for d in drawn) / h,
+                              max(d["x1"] for d in drawn) / w, max(d["bottom"] for d in drawn) / h)
+
+        for description, n, pieces_here in found:
+            if place := box(n, pieces_here):
+                pictures[n].append((description, place))
+        for n in range(len(titles)):
+            # The biggest heading on the slide. A small line above it, such as "PART 1 OF 3", isn't the title.
+            here = sorted((h[1:] for h in headings if h[0] == n), key=lambda h: h[0])
+            if here and (place := box(n, here[0][1])):
+                titles[n] = ("".join(c["text"] for c in document.pages[n].chars if c.get("mcid") in here[0][1]), place)
+    return str(pdf.docinfo.get("/Title", "")), pictures, titles
 
 
 def describe(path):
-    """Give each picture its description, and mark other drawing as decoration. Returns a report."""
+    """Add picture descriptions and slide titles, and mark other drawing as decoration. Returns a report."""
     path, pdf = Path(path), Path(path).with_suffix(".pdf")
     if not pdf.exists():
         return "no PDF beside it, so no picture descriptions were added"
-    title, pictures = figures(pdf)
+    title, pictures, headings = read_pdf(pdf)
     with zipfile.ZipFile(path) as z:
         slides = sum(bool(SLIDE.fullmatch(name)) for name in z.namelist())
         w, h = map(int, re.search(r'<p:sldSz cx="(\d+)" cy="(\d+)"', z.read("ppt/presentation.xml").decode()).groups())
     if slides != len(pictures):
         raise ValueError(f"the PDF has {len(pictures)} pages, but there are {slides} slides. Rebuild the PDF first")
-    added, problems = 0, []
+    added, titled, problems = 0, 0, []
 
     def edit(name, text):
-        nonlocal added
+        nonlocal added, titled
         if name == "docProps/core.xml":
             return re.sub(r"<dc:title>\s*</dc:title>|<dc:title/>", lambda _: f"<dc:title>{html.escape(title, quote=False)}</dc:title>", text)
         number = int(re.search(r"(\d+)\.xml", name)[1])
         shapes = list(re.finditer(r"<p:(sp|pic|cxnSp)>.*?</p:\1>", text, re.S))
         boxes = []
         for shape in shapes:
-            m = re.search(r'<a:off x="(-?\d+)" y="(-?\d+)"/>\s*<a:ext cx="(\d+)" cy="(\d+)"/>', shape[0])
+            m = re.search(PLACE, shape[0])
             x, y, wide, high = map(int, m.groups()) if m else (0, 0, w, h)
             boxes.append((x / w, y / h, (x + wide) / w, (y + high) / h))
         words = [bool(re.search(r"<a:t>[^<]*\S[^<]*</a:t>", s[0])) for s in shapes]
@@ -213,15 +238,60 @@ def describe(path):
             else:
                 given[best] = description
                 added += 1
+        heading = title_boxes(shapes, boxes, words, headings[number - 1])
+        if heading:
+            titled += 1
+        else:
+            problems.append(f"slide {number}: no title found")
         out, end = [], 0
         for i, shape in enumerate(shapes):
             out.append(text[end:shape.start()])
             end = shape.end()
-            out.append(shape[0] if words[i] else label(shape[0], given.get(i)))
+            if i in heading:
+                out.append(make_title([shapes[k][0] for k in heading]) if i == heading[0] else "")
+            else:
+                out.append(shape[0] if words[i] else label(shape[0], given.get(i)))
         return "".join(out) + text[end:]
 
     rewrite(path, edit)
-    return f"described {added} pictures" + "".join(f"\n  CHECK {p}" for p in problems)
+    return f"described {added} pictures, titled {titled} of {slides} slides" + "".join(f"\n  CHECK {p}" for p in problems)
+
+
+def title_boxes(shapes, boxes, words, heading):
+    """Which text boxes hold the slide's heading, in reading order. Usually it's one."""
+    if not heading:
+        return []
+    said, (x0, y0, x1, y1) = heading
+    inside = [i for i, b in enumerate(boxes) if words[i] and x0 - .01 <= b[0] <= x1 + .005 and y0 - .01 <= (b[1] + b[3]) / 2 <= y1 + .01]
+    text = lambda i: html.unescape("".join(re.findall(r"<a:t>([^<]*)</a:t>", shapes[i][0])))
+    letters = lambda t: re.sub(r"\W", "", t)
+    return inside if inside and letters("".join(map(text, inside))) == letters(said) else []
+
+
+def make_title(shapes):
+    """Turn a heading's text box into the slide's title, looking the same and in the same place."""
+    if '<p:ph type="title"/>' in shapes[0]:
+        return shapes[0]  # done on an earlier run
+    place = [tuple(map(int, re.search(PLACE, s).groups())) for s in shapes]
+    first, spacing = shapes[0], '<a:spcPct val="100000"/>'
+    if len(shapes) > 1:
+        # A heading that was split up, because it has code in it or takes two lines.
+        runs, last = "", place[0]
+        for shape, at in zip(shapes, place):
+            if at[1] > last[1] + last[3] / 2:
+                runs, spacing, last = runs + "<a:br/>", f'<a:spcPts val="{round((at[1] - last[1]) / 127)}"/>', at
+            runs += "".join(re.findall(r"<a:r>.*?</a:r>", shape, re.S))
+        x, y = min(p[0] for p in place), min(p[1] for p in place)
+        wide, high = max(p[0] + p[2] for p in place) - x, max(p[1] + p[3] for p in place) - y
+        first = re.sub(r"<a:r>.*</a:r>", lambda _: runs, first, flags=re.S)
+        first = re.sub(PLACE, f'<a:off x="{x}" y="{y}"/><a:ext cx="{wide}" cy="{high}"/>', first, count=1)
+    # Say everything that a title would otherwise take from the master slide.
+    look = ('<a:pPr marL="0" indent="0" algn="l"><a:lnSpc>' + spacing + '</a:lnSpc><a:spcBef><a:spcPts val="0"/></a:spcBef>'
+            '<a:spcAft><a:spcPts val="0"/></a:spcAft><a:buNone/></a:pPr>')
+    first = re.sub(r"<a:pPr[^>]*/>|<a:pPr.*?</a:pPr>", look, first, count=1, flags=re.S)
+    first = re.sub(r'(<p:cNvPr id="\d+" name=)"[^"]*"', r'\1"Title"', first, count=1)
+    first = re.sub(r"<p:cNvSpPr[^>]*/>|<p:cNvSpPr.*?</p:cNvSpPr>", '<p:cNvSpPr><a:spLocks noGrp="1"/></p:cNvSpPr>', first, count=1, flags=re.S)
+    return re.sub(r"<p:nvPr/>|<p:nvPr>.*?</p:nvPr>", '<p:nvPr><p:ph type="title"/></p:nvPr>', first, count=1, flags=re.S)
 
 
 def label(shape, description):
