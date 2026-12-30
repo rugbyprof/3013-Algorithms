@@ -69,11 +69,6 @@ The Multiplication Method is well-suited for situations where the distribution o
 
 This hashing method's effectiveness and its ability to be easily adapted to different scenarios make it a popular choice in various applications, from database indexing to in-memory data structures.
 
-### Knuth Variant on Division
-
-- $h(k) = k(k+3)\ mod\ m$.
-- Supposedly works much better than the raw division method.
-
 ### Division Method (Cormen)
 
 The Division Method for hashing is another approach described by Thomas H. Cormen and his co-authors in the textbook "Introduction to Algorithms." This method is a straightforward technique to map a universe of keys into the slots of a hash table. Here's a concise overview of how the Division Method works:
@@ -114,6 +109,11 @@ The Division Method is particularly useful for constructing hash functions when 
 #### Conclusion
 
 While the Division Method is celebrated for its simplicity, the choice of the hash table size $(m)$ is crucial for its success in minimizing collisions and achieving an even distribution of keys. This method provides a solid foundation for hash function design, especially in applications where simplicity and efficiency are prioritized.
+
+### Knuth Variant on Division
+
+- $h(k) = k(k+3)\ mod\ m$.
+- Supposedly works much better than the raw division method.
 
 ## Table Size
 
